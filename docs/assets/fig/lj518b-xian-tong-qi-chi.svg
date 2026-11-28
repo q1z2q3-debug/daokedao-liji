@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">先同其尺</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="110" y1="130" x2="110" y2="400" stroke="#994433" stroke-width="1.2"/>
+<rect x="110" y="146" width="320" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="110" y1="146" x2="110" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="150" y1="146" x2="150" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="190" y1="146" x2="190" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="230" y1="146" x2="230" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="270" y1="146" x2="270" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="310" y1="146" x2="310" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="350" y1="146" x2="350" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="390" y1="146" x2="390" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="430" y1="146" x2="430" y2="168" stroke="#7C6D5C" stroke-width="0.7"/>
+<text x="438" y="162" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">古步：周尺八尺</text>
+<rect x="110" y="194" width="256" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="110" y1="194" x2="110" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="142" y1="194" x2="142" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="174" y1="194" x2="174" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="206" y1="194" x2="206" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="238" y1="194" x2="238" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="270" y1="194" x2="270" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="302" y1="194" x2="302" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="334" y1="194" x2="334" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<line x1="366" y1="194" x2="366" y2="216" stroke="#7C6D5C" stroke-width="0.7"/>
+<text x="374" y="210" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">今步：周尺六尺四寸</text>
+<rect x="110" y="262" width="200" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="210" y="322" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一块田</text>
+<line x1="316" y1="316" x2="372" y2="316" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="382" y="306" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">古百亩</text>
+<text x="382" y="326" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">今百四十六亩三十步</text>
+<text x="380" y="404" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">步变则亩变，里亦随之</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">先同其尺，再论其数：尺不同，则数不同</text>
+</svg>
