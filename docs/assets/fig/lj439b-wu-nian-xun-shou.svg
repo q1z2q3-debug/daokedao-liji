@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五年之数，取于天时</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="380" cy="236" r="112" fill="none" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="380.0" y1="130.0" x2="380.0" y2="112.0" stroke="#994433" stroke-width="1.4"/>
+<line x1="279.1880092727137" y1="203.24419859625556" x2="262.06899197940095" y2="197.6818926975065" stroke="#994433" stroke-width="1.4"/>
+<line x1="317.6947632569978" y1="321.7558014037444" x2="307.1146287157333" y2="336.31810730249344" stroke="#994433" stroke-width="1.4"/>
+<line x1="442.3052367430021" y1="321.75580140374444" x2="452.8853712842666" y2="336.3181073024935" stroke="#994433" stroke-width="1.4"/>
+<line x1="480.8119907272863" y1="203.24419859625561" x2="497.93100802059905" y2="197.68189269750656" stroke="#994433" stroke-width="1.4"/>
+<rect x="354" y="216" width="52" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="96" y1="150" x2="172" y2="150" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="120" y1="166" x2="148" y2="166" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="590" y1="150" x2="730" y2="150" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="614" y1="166" x2="706" y2="166" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="120" y1="400" x2="660" y2="400" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">不煩不疏，期合於天</text>
+</svg>

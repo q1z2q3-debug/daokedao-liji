@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四岳一周，归告一牛</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="346" y="186" width="68" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<path d="M170,266 L200,232 L230,266" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M530,266 L560,232 L590,266" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M350,136 L380,102 L410,136" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M350,330 L380,296 L410,330" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="352" y1="200" x2="232" y2="254" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="408" y1="200" x2="528" y2="254" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="380" y1="186" x2="380" y2="152" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="128.0" y1="412" x2="128.0" y2="366" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="208.0" y1="412" x2="208.0" y2="366" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M120,366 L168,350 L216,366" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="240" y1="412" x2="240" y2="372" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="231" y1="380" x2="249" y2="380" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="240" cy="368" r="3" fill="#25211D"/>
+<rect x="504" y="388" width="64" height="24" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="484" y="392" width="20" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="488" y1="392" x2="482" y2="382" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="498" y1="392" x2="502" y2="382" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="512" y1="412" x2="512" y2="422" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="532" y1="412" x2="532" y2="422" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="556" y1="412" x2="556" y2="422" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="80" y1="412" x2="660" y2="412" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">出告歸告，一禮兩端</text>
+</svg>

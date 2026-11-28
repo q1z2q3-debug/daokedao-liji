@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">考、定、同、正</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="356" y="168" width="28" height="152" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="340" y1="168" x2="400" y2="168" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="340" y1="320" x2="400" y2="320" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="370" y1="198" x2="370" y2="290" stroke="#994433" stroke-width="1.4"/>
+<circle cx="226" cy="244" r="44" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="264.0" y1="244.0" x2="274.0" y2="244.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="258.9089653438087" y1="225.0" x2="267.56921938165306" y2="220.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="245.0" y1="211.09103465619134" x2="250.0" y2="202.43078061834694" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="226.0" y1="206.0" x2="226.0" y2="196.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="207.0" y1="211.0910346561913" x2="202.0" y2="202.43078061834694" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="193.0910346561913" y1="225.0" x2="184.43078061834694" y2="220.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="188.0" y1="244.0" x2="178.0" y2="244.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="193.09103465619134" y1="263.0" x2="184.43078061834694" y2="268.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="206.99999999999997" y1="276.90896534380863" x2="201.99999999999997" y2="285.56921938165306" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="226.0" y1="282.0" x2="226.0" y2="292.0" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="245.0" y1="276.9089653438087" x2="250.0" y2="285.56921938165306" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="258.90896534380863" y1="263.0" x2="267.56921938165306" y2="268.0" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="466" y="232" width="32" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<path d="M508,250 L534,250 L530,228 L512,228 Z" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="552" y="230" width="28" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<path d="M592,236 L600,230 L618,230 L626,236 L632,248 L620,252 L618,264 L600,264 L598,252 L586,248 Z" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="448" y1="300" x2="660" y2="300" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">正者校而歸正，非改作</text>
+</svg>

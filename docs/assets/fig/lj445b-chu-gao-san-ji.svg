@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">天子三告，诸侯二告</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M278,130 Q289,118 300,130" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M300,130 Q311,118 322,130" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<rect x="276" y="196" width="48" height="24" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="300" cy="208" r="2" fill="#25211D"/>
+<path d="M290,196 L296,184 L302,196" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="268.0" y1="330" x2="268.0" y2="290" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="332.0" y1="330" x2="332.0" y2="290" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M260,290 L300,274 L340,290" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="300" y1="142" x2="300" y2="192" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="300" y1="224" x2="300" y2="272" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<path d="M490,130 Q500,118 510,130" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M510,130 Q520,118 530,130" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="492" y1="132" x2="528" y2="132" stroke="#994433" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="486" y="196" width="48" height="24" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="510" cy="208" r="2" fill="#25211D"/>
+<line x1="478.0" y1="330" x2="478.0" y2="290" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="542.0" y1="330" x2="542.0" y2="290" stroke="#7C6D5C" stroke-width="1.1"/>
+<path d="M470,290 L510,274 L550,290" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="510" y1="224" x2="510" y2="272" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<line x1="410" y1="96" x2="410" y2="360" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="6,5"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">告有次，差有等</text>
+</svg>
