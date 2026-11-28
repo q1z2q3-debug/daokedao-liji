@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">正、明、听</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="190" width="120" height="110" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<rect x="320" y="190" width="120" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<rect x="530" y="190" width="120" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="236" y1="245" x2="314" y2="245" stroke="#7C6D5C" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="446" y1="245" x2="524" y2="245" stroke="#7C6D5C" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="130" y1="220" x2="210" y2="220" stroke="#9A9186" stroke-width="0.9"/>
+<line x1="130" y1="240" x2="210" y2="240" stroke="#9A9186" stroke-width="0.9"/>
+<path d="M356,246 q24,-28 48,0 q-24,28 -48,0" fill="none" stroke="#7C6D5C" stroke-width="1.2"/>
+<circle cx="380" cy="246" r="7" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M566,240 q30,-14 52,10" fill="none" stroke="#7C6D5C" stroke-width="1.2"/>
+<path d="M572,256 q22,-6 40,8" fill="none" stroke="#9A9186" stroke-width="0.9"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">正者定其条，明者昭其断，听者施于事；三序不可倒</text>
+</svg>
