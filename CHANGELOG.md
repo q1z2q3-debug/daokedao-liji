@@ -9,6 +9,7 @@
 - **图二十张（图一故事图十、图二义理图十）**：489 `lj489a-xi-yan-po-lv`／`lj489b-san-luan-yi-sha`；490 `lj490a-yin-sheng-yi-fu`／`lj490b-si-wu-liang-lu`；491 `lj491a-si-zhuang-yi-ren`／`lj491b-cai-sheng-cheng-jian`；492 `lj492a-jia-yu-gui-shen`／`lj492b-san-jia-yi-zhong`；493 `lj493a-si-zhu-bu-ting`／`lj493b-chang-ting-si-duan`；494 `lj494a-zhi-jin-qi-zhong`／`lj494b-jin-wei-zai-bi`；495 `lj495a-wu-wu-bu-yu`／`lj495b-zun-wu-bu-ru-shi`；496 `lj496a-du-liang-zheng-shi`／`lj496b-du-xian-yu-yi`；497 `lj497a-jin-wen-zhu-yu`／`lj497b-shi-ji-shi-jiao`；498 `lj498a-wu-gu-bu-shi`／`lj498b-wei-cheng-bu-ru-shi`。
 - **故事图则**：一图一场景，人形圆首直身两腿两臂为定式；赭不过三处（489 刀与析线、490 管与宽袖与机枢、491 牌脊与口、492 一线牵众、493 刑器、494 旗与越线、495 市门、496 尺、497 帷幕与背向之口、498 镰）；不作文字，说明归 `figcaption`。
 - **义理图则**：本批十图为三带汇一框、两格四物、四带渐长压一竖、三弧汇点环、三阶与四牌虚席、一线众点一叉、门外五牌、尺度四器、肆陈帷幕与示众视线、三条时带断口与市门。
+- **故事图返工**：491 首牌初作交叉线，读成「叉」而失「坚」义，改一竖；493 下排四牌贴地成桩、四端另加叉，改四箭头直落，刑具只留一赭刃；494 旗初压门柱，执旗者左移、旗竿另立；496 尺初横穿人身，改人移左、尺自 160 至 620；498 镰初长过竿，缩短。五帧改后逐张放大复核。
 - **返工记录**：493 听席虚线原压箭头且牌下有无所属短竖，删短竖、留「穿席」之势；496 原以虚线套框标「不合度」，与矩器相压成乱，改为逾度长框单标一叉；497 赭箭头初自众指市，义为「民指市」，改为市示众。
 - **口径**：图一自 v0.1.69 起仍用站内 HTML 故事图（`book/story/*.html`），本批不增外供提示词档；图二手写 SVG，画具取技能 `runze-daokedao-yili-fig`。
 - **站点**：`docs/` 重建，已刊 498 课；页脚 v0.1.72。
