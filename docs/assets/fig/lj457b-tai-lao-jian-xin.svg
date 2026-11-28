@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">牢有等，荐有时，杀有故</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M120,208 L184,208 L174,168 L130,168 L120,208" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="130" y1="168" x2="120" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="174" y1="168" x2="184" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="120" y1="150" x2="128" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="184" y1="150" x2="192" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="142" cy="186" r="2.2" fill="#25211D"/>
+<circle cx="164" cy="186" r="2.2" fill="#25211D"/>
+<line x1="120" y1="216" x2="190" y2="216" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M300,208 L364,208 L354,168 L310,168 L300,208" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="310" y1="168" x2="300" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="354" y1="168" x2="364" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="300" y1="150" x2="326" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="364" y1="150" x2="390" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="322" cy="186" r="2.2" fill="#25211D"/>
+<circle cx="344" cy="186" r="2.2" fill="#25211D"/>
+<line x1="300" y1="216" x2="370" y2="216" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M490,208 L554,208 L544,168 L500,168 L490,208" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="500" y1="168" x2="490" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="544" y1="168" x2="554" y2="150" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="490" y1="150" x2="540" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="554" y1="150" x2="604" y2="140" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="512" cy="186" r="2.2" fill="#25211D"/>
+<circle cx="534" cy="186" r="2.2" fill="#25211D"/>
+<line x1="490" y1="216" x2="560" y2="216" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="126" y1="246" x2="606" y2="246" stroke="#7C6D5C" stroke-width="1.1"/>
+<rect x="126" y="262" width="96" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="242" y="262" width="96" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="358" y="262" width="96" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="474" y="262" width="96" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="140" y1="274" x2="142" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="145" y1="274" x2="147" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="150" y1="274" x2="152" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<circle cx="178" cy="296" r="8" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="256" y1="274" x2="258" y2="302" stroke="#7C6D5C" stroke-width="0.9"/>
+<path d="M282,296 Q300,282 318,296" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<path d="M318,296 L326,290 L322,300" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="372" y1="274" x2="374" y2="300" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="378" y1="274" x2="380" y2="300" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="384" y1="274" x2="386" y2="300" stroke="#9A9186" stroke-width="1.0"/>
+<rect x="406" y="286" width="34" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="412" y1="304" x2="412" y2="312" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="432" y1="304" x2="432" y2="312" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="488" y1="274" x2="490" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="494" y1="274" x2="496" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="500" y1="274" x2="502" y2="302" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M524,292 Q540,278 556,292" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<path d="M556,292 L566,286" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="126" y1="246" x2="126" y2="258" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="606" y1="246" x2="606" y2="258" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="96" y1="356" x2="700" y2="356" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">有田则祭，无田则荐</text>
+</svg>

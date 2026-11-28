@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">上通下达，葬仪从杀</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="150" y1="118" x2="150" y2="386" stroke="#7C6D5C" stroke-width="1.4"/>
+<rect x="136" y="144" width="28" height="20" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="139" y="230" width="22" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="150" cy="340" r="3" fill="#25211D"/>
+<line x1="122" y1="154" x2="136" y2="154" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="122" y1="238" x2="139" y2="238" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="122" y1="340" x2="136" y2="340" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="524" y1="262" x2="524" y2="380" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="608" y1="262" x2="608" y2="380" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="512" y1="262" x2="620" y2="262" stroke="#7C6D5C" stroke-width="1.3"/>
+<line x1="548" y1="268" x2="548" y2="306" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="584" y1="268" x2="584" y2="306" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="540" y="306" width="52" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="548" y1="330" x2="584" y2="330" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="524" y1="244" x2="532" y2="252" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="534" y1="241" x2="542" y2="249" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="544" y1="238" x2="552" y2="246" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="554" y1="235" x2="562" y2="243" stroke="#9A9186" stroke-width="1.0"/>
+<line x1="474" y1="380" x2="704" y2="380" stroke="#7C6D5C" stroke-width="1.3"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">丧期通，葬仪杀</text>
+</svg>
