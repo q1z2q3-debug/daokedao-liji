@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">兼三代</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="100" y="140" width="230" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="342" y="155" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">燕·亲</text>
+<rect x="100" y="190" width="180" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="292" y="205" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">飨·敬</text>
+<rect x="100" y="240" width="140" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="252" y="255" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">食·实</text>
+<text x="100" y="300" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼有厚薄</text>
+<rect x="430" y="136" width="230" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="545" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春夏：燕、飨</text>
+<line x1="545" y1="232" x2="545" y2="264" stroke="#994433" stroke-width="1.2" marker-end="url(#ah)"/>
+<rect x="430" y="268" width="230" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="545" y="322" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋冬：食</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">兼者非并施，各用其时：饮养阳，食养阴</text>
+</svg>

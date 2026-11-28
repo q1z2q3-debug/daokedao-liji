@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">学有东西</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="250" y="104" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西</text>
+<text x="520" y="104" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东</text>
+<line x1="380" y1="108" x2="380" y2="418" stroke="#994433" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="110" y="148" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">虞</text>
+<rect x="175" y="120" width="130" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="240" cy="140" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="470" y="128" width="110" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="110" y="228" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夏</text>
+<rect x="175" y="208" width="130" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<rect x="470" y="200" width="110" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="525" cy="220" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="110" y="308" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">殷</text>
+<rect x="175" y="280" width="130" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="240" cy="300" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="470" y="288" width="110" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="110" y="388" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">周</text>
+<rect x="175" y="368" width="130" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0"/>
+<rect x="470" y="360" width="110" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="525" cy="380" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="412" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">圈：国老所在（大学）</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">质者贵西，文者贵东；名变而用同</text>
+</svg>
