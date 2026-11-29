@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">先报罪　后论人</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="140" y="120" width="380" height="280" fill="#F7F4EE" stroke="#25211D" stroke-width="1.2"/>
+<text x="330" y="108" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">狱成　有司谳于公</text>
+<rect x="190" y="170" width="280" height="46" fill="#F7F4EE" stroke="#25211D" stroke-width="1"/>
+<text x="330" y="198" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">某之罪在大辟</text>
+<rect x="190" y="262" width="280" height="46" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="330" y="290" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">某之罪在小辟</text>
+<text x="330" y="360" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">罪在辟中，无可出</text>
+<rect x="580" y="208" width="80" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="620" y="232" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">其人</text>
+<line x1="520" y1="248" x2="570" y2="235" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="4 4"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">说罪，不先说人；称某，留一个余地。</text>
+</svg>
