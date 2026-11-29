@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一季三居：由北而南</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="180" y="195" width="400" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="200" y1="176" x2="550" y2="176" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="239" y="195" width="2" height="40" fill="#DCD5C8" stroke="#DCD5C8" stroke-width="0.6" stroke-dasharray="3,3"/>
+<rect x="379" y="195" width="2" height="40" fill="#DCD5C8" stroke="#DCD5C8" stroke-width="0.6" stroke-dasharray="3,3"/>
+<rect x="519" y="195" width="2" height="40" fill="#DCD5C8" stroke="#DCD5C8" stroke-width="0.6" stroke-dasharray="3,3"/>
+<circle cx="240" cy="215" r="4" fill="#25211D"/>
+<circle cx="380" cy="215" r="4" fill="#25211D"/>
+<circle cx="520" cy="215" r="4" fill="#25211D"/>
+<text x="180" y="186" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">北</text>
+<text x="580" y="186" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">南</text>
+<text x="240" y="258" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">左个</text>
+<text x="380" y="258" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大庙</text>
+<text x="520" y="258" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">右个</text>
+<text x="380" y="290" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东堂·春三月</text>
+<line x1="180" y1="320" x2="580" y2="320" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="380" y="344" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">路·马·旗·衣·玉·食·器　七事不改</text>
+<text x="380" y="372" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">可移者：身所处；不可移者：身所服</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一季三居，由北而南</text>
+</svg>
