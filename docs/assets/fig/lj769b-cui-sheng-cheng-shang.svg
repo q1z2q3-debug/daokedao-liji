@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">早至不是恩，是亏</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="120" y="150" width="500" height="24" fill="#F7F4EE" stroke="#25211D" stroke-width="1.1"/>
+<text x="36" y="166" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">足月</text>
+<text x="636" y="166" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">足其性</text>
+<rect x="120" y="240" width="200" height="24" fill="#F7F4EE" stroke="#25211D" stroke-width="1.1"/>
+<rect x="350" y="240" width="270" height="24" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5 4"/>
+<line x1="336" y1="232" x2="336" y2="272" stroke="#994433" stroke-width="1.8"/>
+<text x="36" y="256" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">早至</text>
+<text x="636" y="256" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不充其性</text>
+<text x="120" y="300" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">生气早至，生未足月就成了伤</text>
+<text x="120" y="322" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">故胎夭多伤，国多固疾</text>
+<text x="120" y="396" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春令用在冬，催的不是生，是未熟的命</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">催生用在冬天，生就成了伤</text>
+</svg>
