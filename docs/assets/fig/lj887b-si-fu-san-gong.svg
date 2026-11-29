@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四辅三公：宁阙勿滥</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="380" cy="180" r="20" fill="none" stroke="#25211D" stroke-width="1.0"/>
+<text x="380" y="185" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子</text>
+<line x1="380" y1="158" x2="380" y2="146" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="380" y1="200" x2="380" y2="232" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="305" y1="180" x2="358" y2="180" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="402" y1="180" x2="455" y2="180" stroke="#7C6D5C" stroke-width="0.8"/>
+<rect x="320" y="110" width="120" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="132" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">前·疑</text>
+<rect x="320" y="232" width="120" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="254" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">后·丞</text>
+<rect x="215" y="163" width="90" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="260" y="185" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">左·辅</text>
+<rect x="455" y="163" width="90" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="500" y="185" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">右·弼</text>
+<text x="380" y="298" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四辅皆以「责」为职</text>
+<rect x="140" y="326" width="105" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="192" y="350" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阙·可</text>
+<rect x="300" y="326" width="110" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="355" y="350" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三公</text>
+<rect x="465" y="326" width="135" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="532" y="350" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无可任则虚</text>
+<text x="380" y="392" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不必备；小人处其位，不如且阙</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">宁可空着，不许错人</text>
+</svg>
