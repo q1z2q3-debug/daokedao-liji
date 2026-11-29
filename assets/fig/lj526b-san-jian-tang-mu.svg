@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">爵禄分定</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="150" y="130" width="96" height="130" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="198" y="172" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">次国</text>
+<text x="198" y="196" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">之君</text>
+<text x="198" y="246" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵</text>
+<rect x="150" y="280" width="96" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="198" y="318" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯</text>
+<text x="198" y="342" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">之卿</text>
+<text x="198" y="360" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禄</text>
+<rect x="330" y="180" width="96" height="120" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="378" y="236" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三监</text>
+<text x="378" y="258" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子大夫</text>
+<line x1="430" y1="236" x2="486" y2="180" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="430" y1="250" x2="486" y2="320" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="560" y="168" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵视次国之君</text>
+<text x="560" y="336" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禄视诸侯之卿</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">爵可视其高，禄可比其平：位与食，分而定之</text>
+</svg>
