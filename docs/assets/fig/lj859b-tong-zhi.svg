@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">通职：一人兼两时</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="120" y="130" width="200" height="90" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="220" y="160" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春夏·干戈</text>
+<text x="220" y="192" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">动</text>
+<rect x="440" y="130" width="200" height="90" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="540" y="160" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋冬·羽籥</text>
+<text x="540" y="192" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">静</text>
+<line x1="320" y1="178" x2="360" y2="220" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="440" y1="178" x2="400" y2="220" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="330" y="222" width="100" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="380" y="243" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一人</text>
+<text x="380" y="290" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">职守随季走，身份不动</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">季换了，人不必换</text>
+</svg>
