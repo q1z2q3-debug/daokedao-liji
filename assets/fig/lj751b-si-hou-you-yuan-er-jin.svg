@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四候由远而近</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="200" y1="150" x2="200" y2="322" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5 4"/>
+<text x="200" y="140" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">家</text>
+<rect x="200" y="168" width="400" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="208" y="208" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">雁　转北</text>
+<text x="208" y="222" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">候鸟·最远</text>
+<rect x="200" y="216" width="300" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="208" y="256" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鹊　始巢</text>
+<text x="208" y="270" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">留鸟</text>
+<rect x="200" y="264" width="200" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="208" y="304" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">雉　雊</text>
+<text x="208" y="318" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">野禽</text>
+<rect x="200" y="312" width="110" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="208" y="352" font-size="9" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鸡　乳</text>
+<text x="208" y="366" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">家禽·至近</text>
+<circle cx="310" cy="320" r="3.2" fill="#994433"/>
+<text x="36" y="396" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">由野而家，由远而近：观物有次第，不是罗列。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">冬之末，四候全是动</text>
+</svg>
