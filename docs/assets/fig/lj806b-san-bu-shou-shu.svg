@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">告　奠　藏：三步才算收好</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="90" y="290" width="130" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
+<text x="155" y="314.0" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">告</text>
+<text x="155" y="314" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">陈于祖祢主前</text>
+<rect x="250" y="256" width="130" height="74" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
+<text x="315" y="297.0" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奠</text>
+<text x="315" y="280" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">脯醢礼神</text>
+<rect x="410" y="222" width="130" height="108" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
+<text x="475" y="280.0" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">藏</text>
+<text x="475" y="246" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">两阶之间</text>
+<line x1="226" y1="300" x2="244" y2="300" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="386" y1="300" x2="404" y2="300" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="600" y="300" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反必告</text>
+<text x="600" y="326" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乃出</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一件事没有「做完」，只有「收好」。</text>
+</svg>
