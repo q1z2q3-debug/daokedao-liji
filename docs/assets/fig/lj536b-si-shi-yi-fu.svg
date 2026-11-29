@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四时异服</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="112" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">居处、车马、旗衣、玉食、器：七事皆随气而变</text>
+<rect x="64" y="146" width="92" height="150" fill="#F7F4EE" stroke="#994433" stroke-width="1.6"/>
+<rect x="90" y="168" width="40" height="74" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="110" y="210" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">青</text>
+<text x="110" y="288" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春</text>
+<text x="110" y="262" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东</text>
+<rect x="244" y="146" width="92" height="150" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<rect x="270" y="168" width="40" height="74" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="290" y="210" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朱</text>
+<text x="290" y="288" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夏</text>
+<text x="290" y="262" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">南</text>
+<rect x="424" y="146" width="92" height="150" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<rect x="450" y="168" width="40" height="74" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="470" y="210" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">白</text>
+<text x="470" y="288" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋</text>
+<text x="470" y="262" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西</text>
+<rect x="604" y="146" width="92" height="150" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<rect x="630" y="168" width="40" height="74" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="650" y="210" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玄</text>
+<text x="650" y="288" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">冬</text>
+<text x="650" y="262" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">北</text>
+<text x="380" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春言鸾，冬夏言色，互文见义</text>
+<text x="380" y="366" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">周礼朝祀戎猎各以其事，不以四时为异</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">顺时者不待言说，唯使身先到其方</text>
+</svg>

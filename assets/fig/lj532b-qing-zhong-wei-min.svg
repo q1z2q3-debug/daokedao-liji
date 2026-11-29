@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">清浊中民</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="112" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五音之数：宫八十一·商七十二·角六十四·徵五十四·羽四十八</text>
+<rect x="120" y="150" width="324" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="132" y="165" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">81</text>
+<text x="460" y="165" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宫　君</text>
+<rect x="120" y="188" width="288" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="132" y="203" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">72</text>
+<text x="424" y="203" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">商　臣</text>
+<rect x="120" y="226" width="256" height="22" fill="#F7F4EE" stroke="#994433" stroke-width="1.5"/>
+<text x="132" y="241" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">64</text>
+<text x="392" y="241" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">角　民</text>
+<rect x="120" y="264" width="216" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="132" y="279" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">54</text>
+<text x="352" y="279" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">徵　事</text>
+<rect x="120" y="302" width="192" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="132" y="317" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">48</text>
+<text x="328" y="317" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">羽　物</text>
+<line x1="120" y1="140" x2="120" y2="332" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="300" y="372" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">数多者浊，数少者清；角居其中，故为民</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">清浊居其中者为民：民不安，则声先乱</text>
+</svg>

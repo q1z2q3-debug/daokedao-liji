@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">生数成数</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="112" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天奇地偶，孤阳不生，独阴不成</text>
+<line x1="160" y1="306" x2="620" y2="306" stroke="#DCD5C8" stroke-width="1.0"/>
+<circle cx="178" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="174" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="190" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="206" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="222" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="174" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="190" cy="234" r="3.0" fill="#7C6D5C"/>
+<line x1="200" y1="286" x2="200" y2="268" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="200" y="226" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">6</text>
+<text x="200" y="316" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">1</text>
+<text x="200" y="362" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">水</text>
+<circle cx="268" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="283" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="264" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="280" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="296" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="312" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="264" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="280" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="296" cy="234" r="3.0" fill="#7C6D5C"/>
+<line x1="290" y1="286" x2="290" y2="268" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="290" y="226" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">7</text>
+<text x="290" y="316" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">2</text>
+<text x="290" y="362" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">火</text>
+<circle cx="358" cy="296" r="3.0" fill="#994433"/>
+<circle cx="373" cy="296" r="3.0" fill="#994433"/>
+<circle cx="388" cy="296" r="3.0" fill="#994433"/>
+<circle cx="354" cy="248" r="3.0" fill="#994433"/>
+<circle cx="370" cy="248" r="3.0" fill="#994433"/>
+<circle cx="386" cy="248" r="3.0" fill="#994433"/>
+<circle cx="402" cy="248" r="3.0" fill="#994433"/>
+<circle cx="354" cy="234" r="3.0" fill="#994433"/>
+<circle cx="370" cy="234" r="3.0" fill="#994433"/>
+<circle cx="386" cy="234" r="3.0" fill="#994433"/>
+<circle cx="402" cy="234" r="3.0" fill="#994433"/>
+<line x1="380" y1="286" x2="380" y2="268" stroke="#994433" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="380" y="226" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">8</text>
+<text x="380" y="316" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3</text>
+<text x="380" y="362" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">木</text>
+<circle cx="448" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="463" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="478" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="448" cy="282" r="3.0" fill="#7C6D5C"/>
+<circle cx="444" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="460" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="476" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="492" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="444" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="460" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="476" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="492" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="444" cy="220" r="3.0" fill="#7C6D5C"/>
+<line x1="470" y1="286" x2="470" y2="268" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="470" y="226" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">9</text>
+<text x="470" y="316" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">4</text>
+<text x="470" y="362" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">金</text>
+<circle cx="538" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="553" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="568" cy="296" r="3.0" fill="#7C6D5C"/>
+<circle cx="538" cy="282" r="3.0" fill="#7C6D5C"/>
+<circle cx="553" cy="282" r="3.0" fill="#7C6D5C"/>
+<circle cx="534" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="550" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="566" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="582" cy="248" r="3.0" fill="#7C6D5C"/>
+<circle cx="534" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="550" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="566" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="582" cy="234" r="3.0" fill="#7C6D5C"/>
+<circle cx="534" cy="220" r="3.0" fill="#7C6D5C"/>
+<circle cx="550" cy="220" r="3.0" fill="#7C6D5C"/>
+<line x1="560" y1="286" x2="560" y2="268" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="560" y="226" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">10</text>
+<text x="560" y="316" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">5</text>
+<text x="560" y="362" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">土</text>
+<text x="140" y="216" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">成数</text>
+<text x="140" y="300" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">生数</text>
+<text x="380" y="400" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三与八并，而木乃成；举八者，举其已成</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">孤阳不生，独阴不成：三与八并，而木乃成</text>
+</svg>
