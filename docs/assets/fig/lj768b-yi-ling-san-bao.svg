@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一令三报：天、地、人各得其一</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="180" y="160" width="440" height="60" fill="#F7F4EE" stroke="#25211D" stroke-width="1.1"/>
+<text x="200" y="196" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天　白露蚤降</text>
+<rect x="180" y="240" width="440" height="60" fill="#F7F4EE" stroke="#25211D" stroke-width="1.1"/>
+<text x="200" y="276" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">地　介虫为妖</text>
+<rect x="180" y="320" width="440" height="60" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="200" y="356" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">人　四鄙入保</text>
+<circle cx="540" cy="190" r="2.6" fill="#7C6D5C"/>
+<circle cx="566" cy="190" r="2.6" fill="#7C6D5C"/>
+<circle cx="592" cy="190" r="2.6" fill="#7C6D5C"/>
+<circle cx="540" cy="270" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="566" cy="270" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="592" cy="270" r="4" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="560" y="340" width="30" height="26" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="36" y="396" font-size="10" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">灾不在有无，在迟早：该迟的早了，就是警报。</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三报落在天、地、人，最后一报最重</text>
+</svg>
