@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">要合　先不给自己留格外的位</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="200" cy="130" r="6" fill="#7C6D5C"/>
+<circle cx="560" cy="130" r="6" fill="#9A9186"/>
+<circle cx="200" cy="186" r="6" fill="#7C6D5C"/>
+<circle cx="560" cy="186" r="6" fill="#9A9186"/>
+<circle cx="200" cy="242" r="6" fill="#7C6D5C"/>
+<circle cx="560" cy="242" r="6" fill="#9A9186"/>
+<circle cx="200" cy="298" r="6" fill="#7C6D5C"/>
+<circle cx="560" cy="298" r="6" fill="#9A9186"/>
+<text x="200" y="108" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同姓</text>
+<text x="560" y="108" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">异姓</text>
+<text x="380" y="130" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不另立格</text>
+<line x1="216" y1="130" x2="356" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="544" y1="130" x2="404" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="216" y1="186" x2="356" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="544" y1="186" x2="404" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="216" y1="242" x2="356" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="544" y1="242" x2="404" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="216" y1="298" x2="356" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="544" y1="298" x2="404" y2="200" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="330" y="220" width="100" height="120" fill="#F7F4EE" stroke="#25211D" stroke-width="1.2"/>
+<text x="380" y="234" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一体</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">对自家人最严的场合，是公共的那个。</text>
+</svg>
