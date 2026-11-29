@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">金火之间：土之位在建未</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="190" cy="250" r="54" fill="none" stroke="#7C6D5C" stroke-width="1.3"/>
+<circle cx="380" cy="250" r="54" fill="none" stroke="#994433" stroke-width="1.6"/>
+<circle cx="570" cy="250" r="54" fill="none" stroke="#7C6D5C" stroke-width="1.3"/>
+<text x="190" y="256" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">火</text>
+<text x="380" y="256" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">土</text>
+<text x="570" y="256" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">金</text>
+<line x1="248" y1="250" x2="318" y2="250" stroke="#7C6D5C" stroke-width="1.1" marker-end="url(#ah)"/>
+<line x1="438" y1="250" x2="508" y2="250" stroke="#7C6D5C" stroke-width="1.1" marker-end="url(#ah)"/>
+<text x="190" y="182" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夏</text>
+<text x="380" y="182" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">建未之月</text>
+<text x="570" y="182" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋</text>
+<text x="380" y="330" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">土寄王四季，而本位在火金之间：故气欲静</text>
+<text x="380" y="356" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">欲者，将然而未定——所顺者在其将成未成之际</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">气欲静，故凡动者皆禁</text>
+</svg>
