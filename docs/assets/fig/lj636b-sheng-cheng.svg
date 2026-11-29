@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">土取生数五，不取成数十</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="170" cy="210" r="3.4" fill="#25211D"/>
+<text x="170" y="240" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">1</text>
+<circle cx="225" cy="210" r="3.4" fill="#25211D"/>
+<text x="225" y="240" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">2</text>
+<circle cx="280" cy="210" r="3.4" fill="#25211D"/>
+<text x="280" y="240" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3</text>
+<circle cx="335" cy="210" r="3.4" fill="#25211D"/>
+<text x="335" y="240" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">4</text>
+<circle cx="390" cy="210" r="3.4" fill="#25211D"/>
+<text x="390" y="240" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">5</text>
+<circle cx="320" cy="300" r="3.4" fill="#9A9186"/>
+<text x="320" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">6</text>
+<circle cx="375" cy="300" r="3.4" fill="#9A9186"/>
+<text x="375" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">7</text>
+<circle cx="430" cy="300" r="3.4" fill="#9A9186"/>
+<text x="430" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">8</text>
+<circle cx="485" cy="300" r="3.4" fill="#9A9186"/>
+<text x="485" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">9</text>
+<circle cx="540" cy="300" r="3.4" fill="#9A9186"/>
+<text x="540" y="330" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">10</text>
+<circle cx="390" cy="210" r="11" fill="none" stroke="#994433" stroke-width="1.2"/>
+<text x="390" y="186" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五</text>
+<text x="380" y="370" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四时取成数（八七九六），中央取生数（五）</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">取生数，正取其为本</text>
+</svg>
