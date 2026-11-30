@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">多为贵</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="112" y="144" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天子</text>
+<rect x="150" y="130" width="420" height="20" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="582" y="144" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">7</text>
+<text x="112" y="174" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯</text>
+<rect x="150" y="160" width="300" height="20" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="462" y="174" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">5</text>
+<text x="112" y="204" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夫</text>
+<rect x="150" y="190" width="180" height="20" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="342" y="204" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3</text>
+<text x="112" y="234" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">士</text>
+<rect x="150" y="220" width="60" height="20" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="222" y="234" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">1</text>
+<text x="112" y="293" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豆</text>
+<rect x="150" y="280" width="96" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="258" y="293" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">6</text>
+<text x="112" y="319" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豆</text>
+<rect x="150" y="306" width="128" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="290" y="319" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">8</text>
+<text x="112" y="345" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豆</text>
+<rect x="150" y="332" width="192" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="354" y="345" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">12</text>
+<text x="112" y="371" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豆</text>
+<rect x="150" y="358" width="416" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="578" y="371" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">26</text>
+<text x="380" y="396" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼数的加法，加的是承受力</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">多不是奢侈，是把尊翻译成数</text>
+</svg>
