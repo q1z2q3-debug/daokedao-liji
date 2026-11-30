@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">二车二饰：君能分，臣合一</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="145" y="150" width="170" height="110" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="145" y="132" width="170" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="210" cy="204" r="5" fill="#994433"/>
+<circle cx="250" cy="204" r="5" fill="#994433"/>
+<text x="230" y="122" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君</text>
+<text x="230" y="278" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">羔幦虎犆</text>
+<circle cx="180" cy="288" r="14" fill="none" stroke="#9A9186" stroke-width="0.9"/>
+<circle cx="280" cy="288" r="14" fill="none" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="445" y="150" width="170" height="110" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="445" y="132" width="170" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="510" cy="204" r="5" fill="#994433"/>
+<text x="530" y="122" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">臣</text>
+<text x="530" y="278" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鹿幦豹犆</text>
+<circle cx="480" cy="288" r="14" fill="none" stroke="#9A9186" stroke-width="0.9"/>
+<circle cx="580" cy="288" r="14" fill="none" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="340" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君：斋车、朝车各一饰；臣：二车同饰</text>
+<text x="380" y="372" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">等级不在饰多，在「能不能分」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">同是覆轼之皮，君分二等、臣合为一——等差写在「可分与否」上</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">席与三界：前、下、豆</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="200" y="118" width="300" height="230" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="191" y1="118" x2="209" y2="118" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="200" y1="109" x2="200" y2="127" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="491" y1="118" x2="509" y2="118" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="500" y1="109" x2="500" y2="127" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="191" y1="348" x2="209" y2="348" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="200" y1="339" x2="200" y2="357" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="491" y1="348" x2="509" y2="348" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="500" y1="339" x2="500" y2="357" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="200" y1="158" x2="500" y2="158" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="4,4"/>
+<text x="350" y="148" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">前：徒坐不尽一尺</text>
+<line x1="350" y1="344" x2="350" y2="210" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="338" y="300" font-size="9" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">升必由下</text>
+<rect x="430" y="246" width="60" height="30" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="460" y="266" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">坐</text>
+<circle cx="576" cy="240" r="7" fill="#25211D"/>
+<text x="576" y="266" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豆</text>
+<line x1="500" y1="240" x2="566" y2="240" stroke="#994433" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="534" y="230" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去席一尺</text>
+<text x="380" y="392" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">近前有由，退后有守</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一席之上，前留一尺、升由下首、豆隔一尺——近前皆有由</text>
+</svg>
