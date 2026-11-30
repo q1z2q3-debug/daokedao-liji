@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四字　四伦</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="150" y="116" width="44" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="172" y="142" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正</text>
+<text x="230" y="142" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君臣</text>
+<text x="330" y="142" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">位</text>
+<line x1="140" y1="160" x2="420" y2="160" stroke="#DCD5C8" stroke-width="0.8"/>
+<rect x="150" y="174" width="44" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="172" y="200" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">笃</text>
+<text x="230" y="200" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父子</text>
+<text x="330" y="200" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情</text>
+<line x1="140" y1="218" x2="420" y2="218" stroke="#DCD5C8" stroke-width="0.8"/>
+<rect x="150" y="232" width="44" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="172" y="258" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">睦</text>
+<text x="230" y="258" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">兄弟</text>
+<text x="330" y="258" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲</text>
+<line x1="140" y1="276" x2="420" y2="276" stroke="#DCD5C8" stroke-width="0.8"/>
+<rect x="150" y="290" width="44" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="172" y="316" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">齐</text>
+<text x="230" y="316" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上下</text>
+<text x="330" y="316" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">等</text>
+<line x1="140" y1="334" x2="420" y2="334" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="460" y1="110" x2="460" y2="340" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="530" y="140" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">门外：疑于君</text>
+<text x="530" y="176" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">门内：全于臣</text>
+<text x="530" y="212" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父北面事尸</text>
+<text x="530" y="248" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">昭昭穆穆各齿</text>
+<text x="530" y="284" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五献卿，七献大夫</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">和睦常是秩序的结果。</text>
+</svg>

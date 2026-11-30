@@ -78,18 +78,18 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets", "fig"), dst)
 
     ver = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
-    files = sorted(f for f in os.listdir(BOOK) if re.match(r"LJ\d{3}-.+\.md$", f))
+    files = sorted(f for f in os.listdir(BOOK) if re.match(r"LJ\d{3,4}-.+\.md$", f))
     entries = []
     for f in files:
-        num = int(re.match(r"LJ(\d{3})", f).group(1))
-        title = re.sub(r"^LJ\d{3}-", "", f)[:-3]
+        num = int(re.match(r"LJ(\d{3,4})", f).group(1))
+        title = re.sub(r"^LJ\d{3,4}-", "", f)[:-3]
         raw = open(os.path.join(BOOK, f), encoding="utf-8").read()
         lines = raw.strip().split("\n")
         pian = ""
         l3 = lines[2] if len(lines) > 2 else ""
         if re.search(r"第\s*\d+\s*课", l3) and "·" in l3:
             pian = l3.strip().lstrip(">").split("·")[0].strip()
-        key = "lj%03d" % num
+        key = "lj%d" % num
         page = SHELL.format(
             title="%s · 道可道之礼记" % title,
             desc="《礼记》%s · 第 %d 课：解题、经文、字义、今译、章旨、礼义、分寸、存疑、跨典与图。" % (pian, num),

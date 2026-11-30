@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">六号　尊神显物</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="250" y="130" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尊神</text>
+<text x="520" y="130" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">显物</text>
+<rect x="180" y="152" width="140" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="250" y="175" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">神号</text>
+<rect x="180" y="204" width="140" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="250" y="227" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼号</text>
+<rect x="180" y="256" width="140" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="250" y="279" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祇号</text>
+<rect x="450" y="152" width="140" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="520" y="175" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">牲号</text>
+<rect x="450" y="204" width="140" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="520" y="227" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">齍号</text>
+<rect x="450" y="256" width="140" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="520" y="279" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">币号</text>
+<text x="380" y="300" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">牛不叫牛，叫一元大武</text>
+<text x="380" y="332" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">称呼一改，物的身份就改</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">礼的语言，先给万物一个尊称。</text>
+</svg>
