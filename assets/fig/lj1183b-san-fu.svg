@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">敬之三级：服、服之甚、服之尽</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="200" y="140" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">再拜</text>
+<rect x="222" y="128" width="24" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<text x="348" y="140" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服</text>
+<text x="200" y="180" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">稽首</text>
+<rect x="222" y="168" width="24" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="252" y="168" width="24" height="16" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<text x="348" y="180" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服之甚</text>
+<text x="200" y="220" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">肉袒</text>
+<rect x="222" y="208" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<rect x="252" y="208" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<rect x="282" y="208" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="348" y="220" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服之尽</text>
+<text x="200" y="260" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲割</text>
+<rect x="222" y="248" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<rect x="252" y="248" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<rect x="282" y="248" width="24" height="16" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="348" y="260" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">敬之至</text>
+<text x="380" y="320" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去饰，才交得出自己</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">敬有刻度，不是表态</text>
+</svg>
