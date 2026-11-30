@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">爵定次序　服定深浅</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="120" y="112" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵：一律</text>
+<rect x="120" y="126" width="60" height="90" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<rect x="210" y="126" width="60" height="90" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<rect x="300" y="126" width="60" height="90" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<text x="120" y="248" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同一位次，不分亲疏</text>
+<text x="120" y="282" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服：各别</text>
+<rect x="120" y="290" width="60" height="100" fill="#F7F4EE" stroke="#994433" stroke-width="1"/>
+<rect x="210" y="316" width="60" height="74" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<rect x="300" y="334" width="60" height="56" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<rect x="390" y="350" width="60" height="40" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<text x="120" y="410" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">本亲之旧恩，各各不同</text>
+<line x1="520" y1="130" x2="520" y2="400" stroke="#25211D" stroke-width="1.2"/>
+<text x="560" y="200" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵不进来</text>
+<text x="560" y="232" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">替人定</text>
+<text x="560" y="264" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哭的深浅</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">爵能定次序，不能定一个人该哭多深。</text>
+</svg>

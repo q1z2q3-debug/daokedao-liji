@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">渐　不是绝</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="130" y="150" width="90" height="230" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1"/>
+<text x="175" y="138" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一世</text>
+<rect x="260" y="180" width="90" height="200" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<text x="305" y="168" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二世</text>
+<rect x="390" y="210" width="90" height="170" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<text x="435" y="198" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三世</text>
+<rect x="520" y="240" width="90" height="140" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1"/>
+<text x="565" y="228" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四世</text>
+<line x1="100" y1="380" x2="660" y2="380" stroke="#25211D" stroke-width="1.2"/>
+<text x="380" y="412" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">十降一等：减，不是断</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">亲的尽头不是绝，是一条慢慢往下走的坡。</text>
+</svg>
