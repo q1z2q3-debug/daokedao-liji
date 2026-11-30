@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一朝四节：入、视、听、退</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="145" y="260" width="90" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<text x="190" y="250" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">辨色</text>
+<text x="190" y="322" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">臣入</text>
+<rect x="255" y="230" width="90" height="70" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<text x="300" y="220" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日出</text>
+<text x="300" y="322" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君视朝</text>
+<rect x="365" y="200" width="90" height="100" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<text x="410" y="190" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朝毕</text>
+<text x="410" y="322" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">路寝听政</text>
+<rect x="475" y="170" width="90" height="130" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="520" y="160" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夫退</text>
+<text x="520" y="322" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">释服</text>
+<line x1="120" y1="300" x2="620" y2="300" stroke="#9A9186" stroke-width="0.8"/>
+<text x="380" y="366" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">先劳后逸，次序不可倒</text>
+<text x="380" y="396" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">内朝见・路寝办・小寝息</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">臣先到、君后出、君后息——迟一步是敬，早一步是勤</text>
+</svg>
