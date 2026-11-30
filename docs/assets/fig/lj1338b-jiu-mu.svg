@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">庙饰九目：一庙之细</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="136" y="126" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="200" y="148" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">山节</text>
+<text x="200" y="168" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">斗拱刻山</text>
+<rect x="296" y="126" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="360" y="148" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">藻棁</text>
+<text x="360" y="168" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">短柱画藻</text>
+<rect x="456" y="126" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="520" y="148" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">复庙</text>
+<text x="520" y="168" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上下重屋</text>
+<rect x="136" y="198" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="200" y="220" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">重檐</text>
+<text x="200" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">再安板檐</text>
+<rect x="296" y="198" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="360" y="220" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刮楹</text>
+<text x="360" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">密石摩柱</text>
+<rect x="456" y="198" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="520" y="220" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">达乡</text>
+<text x="520" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">户牖相对</text>
+<rect x="136" y="270" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="200" y="292" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反坫</text>
+<text x="200" y="312" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反爵之坫</text>
+<rect x="296" y="270" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="360" y="292" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">崇坫</text>
+<text x="360" y="312" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">高台举圭</text>
+<rect x="456" y="270" width="128" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="520" y="292" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏屏</text>
+<text x="520" y="312" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">屏刻云气</text>
+<text x="380" y="392" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">自山节以下，皆天子之庙饰</text>
+<text x="380" y="424" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">数得清，就瞒不过</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">等级刻在木石上：看得见的等，才守得住</text>
+</svg>
