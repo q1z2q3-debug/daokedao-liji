@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">器物即等级：一祭六件</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="180" cy="196" r="6" fill="#994433"/>
+<text x="180" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">牲</text>
+<text x="180" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">白牡</text>
+<line x1="180" y1="206" x2="180" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<circle cx="280" cy="196" r="6" fill="#994433"/>
+<text x="280" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尊</text>
+<text x="280" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">牺・象・山罍</text>
+<line x1="280" y1="206" x2="280" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<circle cx="380" cy="196" r="6" fill="#994433"/>
+<text x="380" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">郁尊</text>
+<text x="380" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">黄目</text>
+<line x1="380" y1="206" x2="380" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<circle cx="470" cy="196" r="6" fill="#994433"/>
+<text x="470" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">灌</text>
+<text x="470" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玉瓒大圭</text>
+<line x1="470" y1="206" x2="470" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<circle cx="550" cy="196" r="6" fill="#994433"/>
+<text x="550" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">荐</text>
+<text x="550" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玉豆雕篹</text>
+<line x1="550" y1="206" x2="550" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<circle cx="630" cy="196" r="6" fill="#994433"/>
+<text x="630" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵</text>
+<text x="630" y="250" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玉盏仍雕</text>
+<line x1="630" y1="206" x2="630" y2="240" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="140" y1="282" x2="680" y2="282" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="306" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">俎：梡（四足）・嶡（横距）</text>
+<text x="380" y="336" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">每一件都在回答：这是第几等的祭</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">等级写在清单上：几件、几寸、几层，逐条可数</text>
+</svg>
