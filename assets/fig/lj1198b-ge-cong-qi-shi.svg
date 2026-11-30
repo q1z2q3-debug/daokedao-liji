@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">共时而不共事</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="110" y1="190" x2="650" y2="190" stroke="#25211D" stroke-width="1.1"/>
+<circle cx="110" cy="190" r="4.0" fill="#994433"/>
+<text x="110" y="176" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鸡初鸣</text>
+<line x1="200" y1="190" x2="200" y2="226" stroke="#9A9186" stroke-width="0.9"/>
+<text x="200" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">盥漱</text>
+<line x1="290" y1="190" x2="290" y2="226" stroke="#9A9186" stroke-width="0.9"/>
+<text x="290" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">敛枕簟</text>
+<line x1="380" y1="190" x2="380" y2="226" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">洒扫</text>
+<line x1="470" y1="190" x2="470" y2="226" stroke="#9A9186" stroke-width="0.9"/>
+<text x="470" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">布席</text>
+<line x1="560" y1="190" x2="560" y2="226" stroke="#9A9186" stroke-width="0.9"/>
+<text x="560" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">各从其事</text>
+<rect x="240" y="276" width="280" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="298" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">孺子：蚤寝晏起</text>
+<text x="380" y="318" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">唯所欲，食无时</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">礼统一的是时刻，不是动作</text>
+</svg>
