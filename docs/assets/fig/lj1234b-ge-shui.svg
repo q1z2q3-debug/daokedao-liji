@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">汤毋灭鼎：隔水有隔水的纪律</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="130" y="110" width="260" height="230" fill="#F7F4EE" stroke="#25211D" stroke-width="1.2"/>
+<text x="260" y="138" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">钜镬・汤</text>
+<rect x="180" y="160" width="160" height="150" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="260" y="190" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">小鼎</text>
+<text x="260" y="218" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">芗脯三日三夜</text>
+<text x="260" y="252" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">汤在鼎外</text>
+<line x1="410" y1="150" x2="410" y2="300" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="390" y1="230" x2="344" y2="230" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="430" y="160" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">膏必灭之</text>
+<text x="430" y="190" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">——煎时量要够</text>
+<text x="430" y="240" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">汤毋灭鼎</text>
+<text x="430" y="270" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">——一进水，全功尽弃</text>
+<text x="430" y="322" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">毋绝火：火要微，势不绝</text>
+<text x="260" y="372" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">后调以醯醢——先成其体，后调其味</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三日三夜不断火，火还要微：古人炖的是一段时间，不是一个温度</text>
+</svg>

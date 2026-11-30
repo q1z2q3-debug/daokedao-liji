@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">捣珍：必脄——取材先取美处</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="112" width="64" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="142" y="133" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">牛</text>
+<rect x="110" y="158" width="64" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="142" y="179" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">羊</text>
+<rect x="110" y="204" width="64" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="142" y="225" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">麋</text>
+<rect x="110" y="250" width="64" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="142" y="271" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鹿</text>
+<rect x="110" y="296" width="64" height="32" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="142" y="317" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">麕</text>
+<line x1="216" y1="226" x2="246" y2="226" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="220" y1="128" x2="220" y2="340" stroke="#9A9186" stroke-width="0.9"/>
+<line x1="178" y1="226" x2="214" y2="226" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="250" y="170" width="150" height="82" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="325" y="200" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">脄＝脊侧肉</text>
+<text x="325" y="226" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">美处</text>
+<text x="430" y="150" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">每物与牛若一</text>
+<text x="430" y="178" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">捶・反侧之　两面都打到</text>
+<text x="430" y="206" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去其饵＝筋腱</text>
+<text x="430" y="234" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去其皽＝皮上薄膜</text>
+<text x="430" y="262" font-size="10" fill="#7C6D5C" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">柔其肉＝以汁和</text>
+<text x="380" y="300" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去两样硬的，才谈得上柔</text>
+<text x="380" y="350" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五种同法：一法可通数物</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">「必脄」两个字，是这道珍馐的全部讲究：部位不对，功夫白费</text>
+</svg>
