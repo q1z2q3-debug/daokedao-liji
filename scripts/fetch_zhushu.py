@@ -22,7 +22,7 @@ import urllib.request
 BASE = "http://ssjdd.snnu.edu.cn/sbw/info/1034/{n}.htm"
 
 # 卷次 → 页号
-PAGES = {3: 2144, 4: 2143, 5: 2142, 6: 2141, 7: 2140, 8: 2139, 9: 2138}
+PAGES = {3: 2144, 4: 2143, 5: 2142, 6: 2141, 7: 2140, 8: 2139, 9: 2138, 10: 2137, 11: 2136, 12: 2135, 13: 2134, 14: 2133, 15: 2132, 16: 2131, 17: 2130, 18: 2129, 19: 2128, 20: 2127, 21: 2126, 22: 2125}
 # 卷次 → 存档文件名
 NAMES = {
     3: "卷三-曲礼上-2144.txt",
@@ -32,6 +32,8 @@ NAMES = {
     7: "卷七-檀弓上-2140.txt",
     8: "卷八-檀弓上-2139.txt",
     9: "卷九-檀弓下-2138.txt",
+    21: "卷二十一-礼运-2126.txt",
+    22: "卷二十二-礼运-2125.txt",
 }
 
 
@@ -46,7 +48,7 @@ def strip_html(raw: str) -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--juan", type=int, required=True, help="卷次（3–9）")
+    ap.add_argument("--juan", type=int, required=True, help="卷次（3–22，已接线部分）")
     ap.add_argument("--out", default=None, help="输出路径，默认 sources/<卷名>.txt")
     ap.add_argument("--keep-html", action="store_true", help="同时保留原始 html 到 /tmp")
     a = ap.parse_args()
