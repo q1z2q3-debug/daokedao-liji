@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">去害与治择</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="90" y1="110" x2="90" y2="330" stroke="#25211D" stroke-width="1.3"/>
+<text x="90" y="100" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去</text>
+<text x="110" y="140" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">狼肠</text>
+<text x="110" y="162" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">狗肾</text>
+<text x="110" y="184" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">狸脊</text>
+<text x="110" y="206" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">兔尻</text>
+<text x="110" y="228" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">狐首</text>
+<text x="110" y="250" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豚脑</text>
+<text x="110" y="272" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鱼乙</text>
+<text x="110" y="294" font-size="8" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鳖丑</text>
+<line x1="400" y1="110" x2="400" y2="330" stroke="#994433" stroke-width="1.3"/>
+<text x="400" y="100" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">择</text>
+<text x="420" y="145" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">肉</text>
+<text x="470" y="145" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">脱</text>
+<line x1="462" y1="142" x2="462" y2="148" stroke="#DCD5C8" stroke-width="2"/>
+<text x="420" y="175" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鱼</text>
+<text x="470" y="175" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">作</text>
+<line x1="462" y1="172" x2="462" y2="178" stroke="#DCD5C8" stroke-width="2"/>
+<text x="420" y="205" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">枣</text>
+<text x="470" y="205" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">新</text>
+<line x1="462" y1="202" x2="462" y2="208" stroke="#DCD5C8" stroke-width="2"/>
+<text x="420" y="235" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">栗</text>
+<text x="470" y="235" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">撰</text>
+<line x1="462" y1="232" x2="462" y2="238" stroke="#DCD5C8" stroke-width="2"/>
+<text x="420" y="265" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">桃</text>
+<text x="470" y="265" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">胆</text>
+<line x1="462" y1="262" x2="462" y2="268" stroke="#DCD5C8" stroke-width="2"/>
+<text x="420" y="295" font-size="9" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">梨</text>
+<text x="470" y="295" font-size="10" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">攒</text>
+<line x1="462" y1="292" x2="462" y2="298" stroke="#DCD5C8" stroke-width="2"/>
+<text x="380" y="360" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">皆为不利人也——九条归一个理由</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">去害有由，治择有专名</text>
+</svg>
