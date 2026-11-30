@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">六尸旅酬</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="380" cy="250" r="7" fill="#994433"/>
+<text x="380" y="282" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">后稷：发爵不受旅</text>
+<circle cx="380.0" cy="140.0" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="492.583302491977" cy="195.0" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="492.58330249197707" cy="305.0" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="380.0" cy="360.0" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="267.416697508023" cy="305.00000000000006" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="267.416697508023" cy="195.0" r="9" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="389.88363828417874" y1="144.8284256510291" x2="482.69966420779826" y2="190.1715743489709" stroke="#DCD5C8" stroke-width="1.0"/>
+<line x1="492.583302491977" y1="206.0" x2="492.58330249197707" y2="294.0" stroke="#DCD5C8" stroke-width="1.0"/>
+<line x1="482.6996642077983" y1="309.82842565102914" x2="389.88363828417874" y2="355.17157434897086" stroke="#DCD5C8" stroke-width="1.0"/>
+<line x1="370.11636171582126" y1="355.17157434897086" x2="277.30033579220174" y2="309.8284256510292" stroke="#DCD5C8" stroke-width="1.0"/>
+<line x1="267.416697508023" y1="294.00000000000006" x2="267.416697508023" y2="206.0" stroke="#DCD5C8" stroke-width="1.0"/>
+<line x1="277.30033579220174" y1="190.1715743489709" x2="370.11636171582126" y2="144.8284256510291" stroke="#DCD5C8" stroke-width="1.0"/>
+<text x="380" y="400" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">聚群庙之主於太祖庙，更相次序以酬</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">文不是更繁，是更均</text>
+</svg>
