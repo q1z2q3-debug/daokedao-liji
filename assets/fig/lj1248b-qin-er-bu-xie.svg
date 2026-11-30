@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">亲而不亵：两轴同时到顶</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="180" y1="120" x2="180" y2="350" stroke="#25211D" stroke-width="1.2"/>
+<line x1="430" y1="120" x2="430" y2="350" stroke="#994433" stroke-width="1.2"/>
+<text x="180" y="104" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">关切</text>
+<text x="430" y="104" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">界限</text>
+<circle cx="180" cy="150" r="2.6" fill="#25211D"/>
+<text x="196" y="154" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日再问</text>
+<circle cx="180" cy="200" r="2.6" fill="#25211D"/>
+<text x="196" y="204" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">作而自问</text>
+<circle cx="180" cy="250" r="2.6" fill="#25211D"/>
+<text x="196" y="254" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子生复问</text>
+<circle cx="180" cy="300" r="2.6" fill="#25211D"/>
+<text x="196" y="304" font-size="10" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夫齐不入</text>
+<circle cx="430" cy="150" r="2.6" fill="#994433"/>
+<text x="414" y="154" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">居侧室</text>
+<circle cx="430" cy="200" r="2.6" fill="#994433"/>
+<text x="414" y="204" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妻不敢见</text>
+<circle cx="430" cy="250" r="2.6" fill="#994433"/>
+<text x="414" y="254" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">使姆对</text>
+<circle cx="430" cy="300" r="2.6" fill="#994433"/>
+<text x="414" y="304" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不入其门</text>
+<text x="305" y="230" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="380" y="386" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">越是紧要，越看得出一家的教养</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">最关切的时候，也守最严的界限——亲与敬，在这里同时到顶</text>
+</svg>
