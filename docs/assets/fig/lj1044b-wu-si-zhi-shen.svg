@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五祀　生　制度</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="140" y="112" width="80" height="36" fill="#F7F4EE" stroke="#25211D" stroke-width="0.8"/>
+<text x="180" y="136" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">中霤</text>
+<rect x="240" y="112" width="80" height="36" fill="#F7F4EE" stroke="#25211D" stroke-width="0.8"/>
+<text x="280" y="136" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">门</text>
+<rect x="340" y="112" width="80" height="36" fill="#F7F4EE" stroke="#25211D" stroke-width="0.8"/>
+<text x="380" y="136" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">户</text>
+<rect x="440" y="112" width="80" height="36" fill="#F7F4EE" stroke="#25211D" stroke-width="0.8"/>
+<text x="480" y="136" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">灶</text>
+<rect x="540" y="112" width="80" height="36" fill="#F7F4EE" stroke="#25211D" stroke-width="0.8"/>
+<text x="580" y="136" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行</text>
+<line x1="380" y1="152" x2="380" y2="182" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="300" y="186" width="160" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="380" y="212" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宫室制度</text>
+<text x="380" y="250" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「始」：制度有起点</text>
+<text x="380" y="282" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">取法度于鬼神：尺寸也有根据</text>
+<text x="380" y="316" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">先有家室之序，才有国之序</text>
+<text x="380" y="348" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讲不到门坎的道理，是没讲完的</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">最日常的五个位置，定下怎么住。</text>
+</svg>
