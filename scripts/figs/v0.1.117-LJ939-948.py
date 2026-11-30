@@ -1,0 +1,175 @@
+# -*- coding: utf-8 -*-
+import sys
+sys.path.insert(0, "/home/user/.doubao/agent_mode/workspace/.user_skills/runze-daokedao-yili-fig/scripts")
+from figkit import Fig, P, INK, OCH, BR, LINE, LG
+OUT = "/home/user/Doubao/chats/38456306325807874/daokedao-liji/assets/fig"
+
+# 939b 隐不是偏
+f = Fig("地隐　议不起", "lj939b-yin-bu-pian")
+f.rect(110, 120, 250, 110, stroke=LINE, lw=1.0)
+f.t(235, 146, "刑：有定处", size=9, color=BR)
+f.t(235, 176, "甸师隐僻", size=10)
+f.t(235, 202, "非市朝，非私室", size=9, color=LG)
+f.rect(440, 120, 220, 110, stroke=INK, lw=1.0)
+f.t(550, 146, "议：不生", size=9, color=BR)
+f.t(550, 176, "不与国人虑", size=10)
+f.t(550, 202, "不见，则不必评", size=9, color=LG)
+f.line(370, 175, 432, 175, color=OCH, lw=1.4, dash="5 4")
+f.t(110, 262, "异姓：市　示众以警", size=9, color=LG, anchor='start')
+f.t(110, 288, "同姓：甸师　避议以护", size=9, color=LG, anchor='start')
+f.t(110, 314, "同一部法，两处行", size=9, color=BR, anchor='start')
+f.concl("隐，是为了让议论起不来；不是让罪不见了。")
+f.save(OUT)
+
+# 940b 忝在祖名
+f = Fig("忝在祖名", "lj940b-tian-zu")
+f.rect(290, 112, 180, 52, stroke=OCH, lw=1.3)
+f.t(380, 136, "祖先之名", size=11, color=OCH)
+f.t(380, 158, "一个人犯法，一族蒙评", size=9, color=LG)
+for i, lab in enumerate(("吊", "服", "哭")):
+    x = 130 + i * 170
+    f.rect(x, 216, 110, 74, stroke=INK, lw=1.0)
+    f.t(x + 55, 242, lab, size=11)
+    if i < 2:
+        f.xmark(x + 55, 268, 8, OCH)
+    else:
+        f.t(x + 55, 272, "异姓之庙", size=8, color=BR)
+f.line(380, 166, 380, 186, color=LINE, lw=1.0)
+for x in (185, 355, 525):
+    f.line(380, 186, x, 212, color=LINE, lw=0.9)
+f.t(380, 314, "远的不是人，是位置", size=9, color=BR)
+f.concl("罪落在身上，耻辱落在祖名上。")
+f.save(OUT)
+
+# 941b 骨肉无绝
+f = Fig("位可尽　亲不尽", "lj941b-gu-rou-wu-jue")
+f.line(120, 150, 640, 150, color=BR, lw=2.2)
+f.t(380, 132, "公法：位", size=10, color=BR)
+f.line(120, 236, 640, 236, color=INK, lw=2.2)
+f.t(380, 218, "私恩：亲", size=10, color=INK)
+f.dot(150, 150, 5, BR)
+f.dot(610, 150, 5, OCH)
+f.t(150, 176, "始", size=9, color=BR)
+f.t(610, 176, "刑", size=9, color=OCH)
+f.t(150, 262, "始", size=9, color=LG)
+f.t(610, 262, "终", size=9, color=LG)
+f.t(380, 196, "两条并行，互不代替", size=9, color=OCH)
+f.t(120, 300, "素服、居外、不听乐：把日子调低", size=9, color=LG, anchor='start')
+f.concl("刑能断一条命，断不了那一层血缘。")
+f.save(OUT)
+
+# 942b 刑有替法
+f = Fig("刑有替法", "lj942b-ku-you-gu")
+f.rect(110, 170, 130, 90, stroke=LINE, lw=1.0)
+f.t(175, 194, "宫", size=11, color=LG)
+f.t(175, 222, "断其嗣", size=9, color=LG)
+f.xmark(175, 248, 8, OCH)
+f.arr(252, 215, 292, 215, color=BR, lw=1.1)
+f.rect(300, 170, 130, 90, stroke=INK, lw=1.1)
+f.t(365, 194, "髡", size=11)
+f.t(365, 222, "去其发", size=9, color=LG)
+f.arr(442, 215, 482, 215, color=BR, lw=1.1)
+f.rect(490, 170, 150, 90, stroke=BR, lw=1.1)
+f.t(565, 194, "守积", size=11, color=BR)
+f.t(565, 222, "仍服役", size=9, color=LG)
+f.t(110, 300, "刑不免，名可易；一根不断，一枝可剪", size=9, color=BR, anchor='start')
+f.concl("改的是刑的形状，不改「有罪」二字。")
+f.save(OUT)
+
+# 943b 鼓先于众
+f = Fig("鼓先　然后众起", "lj943b-gu-xian-yu-zhong")
+f.line(110, 230, 650, 230, color=INK, lw=1.3)
+for x, lab, sub in ((160, "鼓", "初明"), (380, "众至", "学士"), (600, "天子至", "尊者后动")):
+    f.line(x, 216, x, 244, color=BR, lw=1.8)
+    f.t(x, 200, lab, size=10, color=BR)
+    f.t(x, 264, sub, size=9, color=LG)
+f.arr(176, 230, 360, 230, color=LINE, lw=0.9)
+f.arr(396, 230, 584, 230, color=LINE, lw=0.9)
+f.t(110, 150, "大昕＝初明，不是盛明", size=9, color=LG, anchor='start')
+f.t(380, 306, "次序：先叫醒，再聚齐，最后尊者到", size=9, color=OCH)
+f.concl("礼从把人叫起来开始。")
+f.save(OUT)
+
+# 944b 摄事非轻
+f = Fig("摄事非轻", "lj944b-bu-qin-ji")
+f.rect(110, 130, 230, 100, stroke=LINE, lw=1.0)
+f.t(225, 154, "亲祭", size=10, color=LG)
+f.t(225, 180, "人不到，礼不立", size=9, color=LG)
+f.t(225, 208, "此礼不用", size=9, color=OCH)
+f.rect(400, 130, 240, 100, stroke=BR, lw=1.2)
+f.t(520, 154, "摄事", size=10, color=BR)
+f.t(520, 180, "有司（诗书礼乐之官）", size=9, color=LG)
+f.t(520, 208, "本职所在", size=9, color=BR)
+f.line(110, 250, 650, 250, color=LINE, lw=1.0)
+f.t(110, 276, "兴秩节＝举常礼：天子在场，章程不改", size=9, color=BR, anchor='start')
+f.t(110, 302, "非为彼报：祭先师不是还人情", size=9, color=LG, anchor='start')
+f.concl("不越位，是一种尊重。")
+f.save(OUT)
+
+# 945b 一句回话
+f = Fig("命—事—反命—移处", "lj945b-gao-ji-bi")
+pts = ((200, 170, "命"), (560, 170, "事"), (560, 300, "反命"), (200, 300, "移处"))
+for x, y, lab in pts:
+    f.rect(x - 52, y - 26, 104, 52, stroke=(BR if lab == "反命" else INK), lw=(1.2 if lab == "反命" else 1.0))
+    f.t(x, y + 6, lab, size=10, color=(BR if lab == "反命" else INK))
+f.arr(258, 170, 502, 170, color=LINE, lw=1.0)
+f.arr(560, 202, 560, 268, color=LINE, lw=1.0)
+f.arr(504, 300, 258, 300, color=BR, lw=1.1)
+f.arr(200, 268, 200, 202, color=LINE, lw=0.9)
+f.t(560, 240, "办完", size=8, color=LG, anchor='start')
+f.t(380, 286, "回来讲一句", size=8, color=BR)
+f.t(380, 196, "受命而行", size=8, color=LG)
+f.concl("长篇大礼，是靠一句句「回话」串起来的。")
+f.save(OUT)
+
+# 946b 始立学
+f = Fig("寻常视学　始立学", "lj946b-shi-li-xue")
+f.line(110, 170, 650, 170, color=LINE, lw=0.9)
+f.t(150, 148, "寻常", size=9, color=LG, anchor='start')
+f.t(150, 196, "东胶：唯行养老", size=10)
+f.t(150, 222, "不释奠于先老", size=9, color=LG)
+f.line(110, 268, 650, 268, color=LINE, lw=0.9)
+f.t(150, 246, "始立学", size=9, color=BR, anchor='start')
+f.t(150, 294, "先释奠于先老", size=10, color=BR)
+f.t(150, 320, "然后设三老五更群老之席", size=9, color=BR)
+f.line(400, 150, 400, 322, color=OCH, lw=1.0, dash="6 4")
+f.t(430, 340, "一字「始」，划出一条界线", size=9, color=OCH, anchor='start')
+f.concl("懂得什么时候不行，才算懂这条礼。")
+f.save(OUT)
+
+# 947b 亲奠之故
+f = Fig("常职摄　己事亲", "lj947b-qin-dian")
+f.rect(120, 130, 210, 110, stroke=LINE, lw=1.0)
+f.t(225, 154, "先师之祭", size=10, color=LG)
+f.t(225, 182, "有司摄", size=10)
+f.t(225, 210, "常职", size=9, color=LG)
+f.rect(410, 130, 210, 110, stroke=BR, lw=1.2)
+f.t(515, 154, "先老之奠", size=10, color=BR)
+f.t(515, 182, "天子亲", size=10, color=BR)
+f.t(515, 210, "己事", size=9, color=BR)
+f.t(380, 276, "发起的人，必须到场", size=9, color=OCH)
+f.t(120, 316, "先敬已不在的，再敬还在的", size=9, color=LG, anchor='start')
+f.concl("谁开头，谁落地。")
+f.save(OUT)
+
+# 948b 三五取象
+f = Fig("三五取象　宾介定位", "lj948b-san-wu-xiang")
+for i in range(3):
+    f.ring(200 + i * 40, 140, 7, OCH, 1.2)
+f.t(240, 116, "三辰", size=9, color=OCH)
+for i in range(5):
+    f.dot(430 + i * 34, 140, 4.5, LG)
+f.t(498, 116, "五星", size=9, color=LG)
+f.line(120, 200, 650, 200, color=INK, lw=1.2)
+f.t(380, 224, "名以数，义以位", size=9, color=LG)
+f.rect(180, 250, 140, 80, stroke=BR, lw=1.2)
+f.t(250, 276, "三老·宾", size=10, color=BR)
+f.rect(380, 250, 140, 80, stroke=OCH, lw=1.1)
+f.t(450, 276, "五更·介", size=10, color=OCH)
+f.rect(580, 250, 120, 80, stroke=LINE, lw=1.0)
+f.t(640, 276, "群老·众宾", size=9, color=LG)
+f.t(250, 348, "一位", size=8, color=LG)
+f.concl("尊位之所以尊，一半因为少。")
+f.save(OUT)
+
+print("done")
