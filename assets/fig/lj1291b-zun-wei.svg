@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">尊有位：最淡者居上</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="280" y="100" width="110" height="22" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="335" y="115" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玄酒</text>
+<rect x="262" y="126" width="146" height="72" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="262" y="126" width="146" height="16" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="335" y="176" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">酒</text>
+<line x1="408" y1="150" x2="520" y2="150" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="464" y="138" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">面尊</text>
+<circle cx="548" cy="150" r="6.5" fill="#9A9186"/>
+<text x="548" y="176" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君</text>
+<line x1="262" y1="210" x2="408" y2="210" stroke="#9A9186" stroke-width="0.8"/>
+<text x="335" y="232" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君尊面向君・自尊</text>
+<rect x="262" y="288" width="76" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="262" y="288" width="76" height="12" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="300" y="278" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">棜</text>
+<text x="300" y="372" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夫</text>
+<rect x="432" y="288" width="76" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="0.9"/>
+<rect x="432" y="288" width="76" height="12" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="448" y1="328" x2="448" y2="348" stroke="#25211D" stroke-width="0.9"/>
+<line x1="492" y1="328" x2="492" y2="348" stroke="#25211D" stroke-width="0.9"/>
+<text x="470" y="278" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禁</text>
+<text x="470" y="372" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">士</text>
+<text x="385" y="250" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">侧尊：偶而不孤</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">尊无二上：玄酒最淡而居上，故礼之尊不在厚味</text>
+</svg>
