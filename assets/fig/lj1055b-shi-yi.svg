@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">七情　十义</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="200" cy="126" r="6" fill="#25211D"/>
+<text x="200" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">喜</text>
+<circle cx="260" cy="126" r="6" fill="#25211D"/>
+<text x="260" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">怒</text>
+<circle cx="320" cy="126" r="6" fill="#25211D"/>
+<text x="320" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哀</text>
+<circle cx="380" cy="126" r="6" fill="#25211D"/>
+<text x="380" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">惧</text>
+<circle cx="440" cy="126" r="6" fill="#25211D"/>
+<text x="440" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爱</text>
+<circle cx="500" cy="126" r="6" fill="#25211D"/>
+<text x="500" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">恶</text>
+<circle cx="560" cy="126" r="6" fill="#25211D"/>
+<text x="560" y="152" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">欲</text>
+<text x="380" y="180" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">七者弗学而能：不先分善恶</text>
+<text x="380" y="212" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父慈 · 子孝 · 兄良 · 弟悌 · 夫义</text>
+<text x="380" y="240" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妇听 · 长惠 · 幼顺 · 君仁 · 臣忠</text>
+<line x1="130" y1="266" x2="630" y2="266" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="380" y="292" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">十义两两成对，非单方义务</text>
+<text x="380" y="324" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">由亲及疏：伦理强度随距离递减</text>
+<text x="380" y="356" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讲信脩睦为人利，争夺相杀为人患</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">把天然的东西先判为恶，就永远治不好它。</text>
+</svg>
