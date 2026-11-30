@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">负　戴</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="124" y="118" width="92" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="170" y="143" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春木</text>
+<rect x="264" y="118" width="92" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="310" y="143" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夏火</text>
+<rect x="404" y="118" width="92" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="450" y="143" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">秋金</text>
+<rect x="544" y="118" width="92" height="40" fill="#F7F4EE" stroke="#25211D" stroke-width="1.0"/>
+<text x="590" y="143" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">冬水</text>
+<line x1="228" y1="138" x2="300" y2="138" stroke="#9A9186" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="408" y1="138" x2="444" y2="138" stroke="#9A9186" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="196" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">王在前负，谢在后戴</text>
+<text x="380" y="228" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四时只举四王：土无正位，分寄四时</text>
+<line x1="130" y1="254" x2="630" y2="254" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="380" y="282" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">更相为始：在一个循环里找第一因，是站错了地方</text>
+<text x="380" y="314" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">继承不是清算，是把前人的重量接过来</text>
+<text x="380" y="346" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">注用负戴而不用克，语气全不同</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">没有一气能独自当令。</text>
+</svg>
