@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">童子之减：六事皆不全</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="130" y="112" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="205" y="140" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">裘</text>
+<text x="205" y="164" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不裘</text>
+<text x="205" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">温则伤壮气</text>
+<rect x="330" y="112" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="405" y="140" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">帛</text>
+<text x="405" y="164" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不帛</text>
+<text x="405" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">温则伤壮气</text>
+<rect x="530" y="112" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="605" y="140" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">絇</text>
+<text x="605" y="164" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不屦絇</text>
+<text x="605" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不尽其饰</text>
+<rect x="130" y="214" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="205" y="242" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">緦</text>
+<text x="205" y="266" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无緦服</text>
+<text x="205" y="286" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不当室者</text>
+<rect x="330" y="214" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="405" y="242" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">麻</text>
+<text x="405" y="266" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">听事不麻</text>
+<text x="405" y="286" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">但往给役</text>
+<rect x="530" y="214" width="150" height="78" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8" stroke-dasharray="5,4"/>
+<text x="605" y="242" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">独礼</text>
+<text x="605" y="266" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从人而入</text>
+<text x="605" y="286" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不能独行礼</text>
+<text x="380" y="340" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">减的是名分，留的是差使</text>
+<text x="380" y="370" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼对幼者，先减去一半，再交给他一件事</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">把「不能」写成「不必」——这才是对未成人的体恤</text>
+</svg>
