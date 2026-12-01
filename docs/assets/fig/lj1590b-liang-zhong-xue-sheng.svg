@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">功过在心，不在师</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="88" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">善学者师逸而功倍，又从而庸之；不善学者师勤而功半，又从而怨之</text>
+<rect x="105" y="110" width="235" height="86" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="222" y="134" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">善学</text>
+<text x="222" y="158" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">聪敏易入</text>
+<text x="222" y="180" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">归功于师</text>
+<rect x="420" y="110" width="235" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="537" y="134" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不善学</text>
+<text x="537" y="158" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">闇钝不入</text>
+<text x="537" y="180" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反怨於师</text>
+<text x="380" y="216" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同一师，同一法，两个方向</text>
+<rect x="150" y="240" width="460" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="262" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏：不自责己不明，乃反怨师不尽意</text>
+<text x="380" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">庸者，功之，记师之功在己心</text>
+<line x1="120" y1="312" x2="640" y2="312" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：学不好，先问己入不入，不问师勤不勤</text>
+</svg>
