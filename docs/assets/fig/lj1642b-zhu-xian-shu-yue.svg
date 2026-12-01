@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">弦浊音迟</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="86" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">《清庙》之瑟，朱弦而疏越</text>
+<rect x="150" y="112" width="200" height="58" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="250" y="136" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朱弦</text>
+<text x="250" y="158" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">练朱丝为弦</text>
+<rect x="410" y="112" width="200" height="58" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="510" y="136" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏越</text>
+<text x="510" y="158" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">瑟底孔画疏之</text>
+<line x1="250" y1="172" x2="300" y2="192" stroke="#DCD5C8" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="510" y1="172" x2="460" y2="192" stroke="#DCD5C8" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="300" y="192" width="160" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="214" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">声浊　音迟</text>
+<text x="380" y="232" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">质素之声</text>
+<text x="380" y="268" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏：非要妙之响</text>
+<rect x="150" y="286" width="460" height="48" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="308" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是做不好听，是故意不做好听</text>
+<text x="380" y="326" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祭文王，要的不是耳朵</text>
+<text x="380" y="364" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">浊是不清亮，迟是不迅疾</text>
+<text x="380" y="392" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">把声音弄粗一点、慢一点，才是敬</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：非不能，是不为</text>
+</svg>
