@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">几百条服制，一部可推算的法</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="88" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服术有六：亲亲・尊尊・名・出入・长幼・从服</text>
+<rect x="110" y="112" width="150" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="185" y="134" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲亲</text>
+<text x="185" y="156" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父母为首</text>
+<rect x="270" y="112" width="150" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="345" y="134" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尊尊</text>
+<text x="345" y="156" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君为首</text>
+<rect x="430" y="112" width="150" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="505" y="134" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名</text>
+<text x="505" y="156" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">世母叔母之属</text>
+<rect x="110" y="196" width="150" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="185" y="218" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">出入</text>
+<text x="185" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">嫁・在室</text>
+<rect x="270" y="196" width="150" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="345" y="218" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">长幼</text>
+<text x="345" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">成人・殇</text>
+<rect x="430" y="196" width="150" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="505" y="218" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从服</text>
+<text x="505" y="240" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从其所从</text>
+<text x="600" y="138" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以己起</text>
+<text x="600" y="222" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亦以人起</text>
+<line x1="120" y1="282" x2="640" y2="282" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="380" y="308" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">六术一列，零碎规定变成可推算的算法</text>
+<text x="380" y="340" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">凡复杂之制，先立其术</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：礼之繁，背后是六条算法</text>
+</svg>
