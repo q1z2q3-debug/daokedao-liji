@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">立地与离地：承重之变</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="100" y="176" width="160" height="150" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="116" y1="306" x2="244" y2="306" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="310" y="176" width="160" height="150" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="326" y1="306" x2="454" y2="306" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="520" y="176" width="160" height="150" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="536" y1="306" x2="664" y2="306" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="134" y="214" width="92" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="148" y1="258" x2="138" y2="306" stroke="#25211D" stroke-width="1.2"/>
+<line x1="212" y1="258" x2="222" y2="306" stroke="#25211D" stroke-width="1.2"/>
+<line x1="162" y1="258" x2="166" y2="306" stroke="#9A9186" stroke-width="0.9"/>
+<line x1="198" y1="258" x2="194" y2="306" stroke="#9A9186" stroke-width="0.9"/>
+<text x="180" y="346" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">夏：鼓足（四足立地）</text>
+<line x1="390" y1="206" x2="390" y2="306" stroke="#25211D" stroke-width="2.2"/>
+<rect x="346" y="226" width="88" height="42" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<circle cx="390" cy="206" r="3.2" fill="#994433"/>
+<text x="390" y="346" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">殷：楹鼓（柱贯中）</text>
+<rect x="528" y="196" width="144" height="8" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="528" y1="204" x2="528" y2="306" stroke="#25211D" stroke-width="1.1"/>
+<line x1="672" y1="204" x2="672" y2="306" stroke="#25211D" stroke-width="1.1"/>
+<line x1="566" y1="204" x2="566" y2="250" stroke="#9A9186" stroke-width="1.0" stroke-dasharray="3 3"/>
+<line x1="634" y1="204" x2="634" y2="250" stroke="#9A9186" stroke-width="1.0" stroke-dasharray="3 3"/>
+<rect x="554" y="250" width="92" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="600" y="346" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">周：县鼓（悬于簨虡）</text>
+<text x="390" y="386" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">立地者质，贯柱者中，悬空者文</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">礼之进步，常在承重之法：离地一寸，即进一文</text>
+</svg>
