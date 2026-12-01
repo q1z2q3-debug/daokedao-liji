@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三退而不弃</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="88" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">必也其听语乎……虽舍之可也</text>
+<rect x="110" y="110" width="175" height="80" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="197" y="136" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">听语</text>
+<text x="197" y="160" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">依问而答</text>
+<text x="197" y="180" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">正法</text>
+<rect x="292" y="110" width="175" height="80" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="136" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">力不能问</text>
+<text x="380" y="160" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">才力不足</text>
+<text x="380" y="180" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">然后语之</text>
+<rect x="474" y="110" width="175" height="80" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="561" y="136" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">语之不知</text>
+<text x="561" y="160" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讲了不懂</text>
+<text x="561" y="180" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">虽舍之可也</text>
+<text x="380" y="214" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一步退一步，三退皆有分寸</text>
+<rect x="150" y="238" width="460" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="260" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">注「舍之须后」</text>
+<text x="380" y="280" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏「且舍住，待后别更语之」——舍非弃</text>
+<line x1="120" y1="310" x2="640" y2="310" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：教者要能忍，忍得住不抢讲、不硬灌</text>
+</svg>

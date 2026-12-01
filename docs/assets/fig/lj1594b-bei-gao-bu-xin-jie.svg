@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">记的是别人的解</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="88" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">记问之学，不足以为人师</text>
+<rect x="110" y="112" width="180" height="80" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="200" y="138" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">记问</text>
+<text x="200" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">豫诵杂难杂说</text>
+<text x="200" y="182" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">搬出来示人</text>
+<rect x="300" y="112" width="180" height="80" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="390" y="138" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">心解</text>
+<text x="390" y="162" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">自己解开</text>
+<text x="390" y="182" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乃可为人师</text>
+<rect x="490" y="112" width="180" height="80" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="580" y="138" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">两头空</text>
+<text x="580" y="162" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">师不心解</text>
+<text x="580" y="182" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">学者未能问</text>
+<text x="380" y="216" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">能讲不等于能解——这一句是师的底线</text>
+<rect x="150" y="240" width="460" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="262" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">左为他人之解，右为己之解，中间差一步</text>
+<text x="380" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏斥：先述其所记而示人，是传声</text>
+<line x1="120" y1="312" x2="640" y2="312" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：背课件、背标准答案，正落此戒</text>
+</svg>
