@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">九族：一个中心的三向递减</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="272" y="213" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="300" y="230" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父</text>
+<rect x="272" y="181" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="300" y="198" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祖</text>
+<rect x="272" y="149" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="300" y="166" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">曾祖</text>
+<rect x="272" y="117" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="300" y="134" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">高祖</text>
+<rect x="272" y="261" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="300" y="278" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子</text>
+<rect x="272" y="293" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="300" y="310" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">孙</text>
+<rect x="272" y="325" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="300" y="342" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">曾孙</text>
+<rect x="272" y="357" width="56" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7" stroke-dasharray="3 3"/>
+<text x="300" y="374" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玄孙</text>
+<circle cx="300" cy="250" r="4" fill="#7C6D5C"/>
+<text x="300" y="270" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">己</text>
+<rect x="350" y="237" width="60" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="380" y="254" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">昆弟</text>
+<rect x="422" y="237" width="60" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="452" y="254" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从父</text>
+<rect x="494" y="237" width="60" height="26" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.7"/>
+<text x="524" y="254" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从祖</text>
+<text x="300" y="112" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上杀：服渐轻</text>
+<text x="300" y="400" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">下杀：服渐轻</text>
+<text x="660" y="220" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">旁杀</text>
+<text x="380" y="426" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">九族只是三条线：上、下、旁，各走几步就减几等</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">亲等不是名单，是距离：距己几步，服即几等</text>
+</svg>
