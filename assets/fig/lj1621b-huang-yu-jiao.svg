@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">散：收不住</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="86" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宫乱则荒，其君骄</text>
+<rect x="260" y="110" width="120" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="320" y="142" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宫乱</text>
+<line x1="270.5" y1="114.0" x2="230" y2="96" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="230" cy="90" r="2" fill="#9A9186"/>
+<line x1="287.0" y1="105.19999999999999" x2="260" y2="80" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="260" cy="74" r="2" fill="#9A9186"/>
+<line x1="353.0" y1="105.19999999999999" x2="380" y2="80" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="380" cy="74" r="2" fill="#9A9186"/>
+<line x1="369.5" y1="114.0" x2="410" y2="96" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="410" cy="90" r="2" fill="#9A9186"/>
+<line x1="254.0" y1="141.5" x2="200" y2="146" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="200" cy="140" r="2" fill="#9A9186"/>
+<line x1="386.0" y1="141.5" x2="440" y2="146" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="440" cy="140" r="2" fill="#9A9186"/>
+<line x1="276.0" y1="163.5" x2="240" y2="186" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="240" cy="180" r="2" fill="#9A9186"/>
+<line x1="364.0" y1="163.5" x2="400" y2="186" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="400" cy="180" r="2" fill="#9A9186"/>
+<text x="380" y="196" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">荒：注「犹散也」——不是荒芜，是散</text>
+<rect x="200" y="224" width="360" height="52" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="246" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">星散之声，其来处：其君骄</text>
+<text x="380" y="266" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君一自满，声先收不住</text>
+<rect x="200" y="290" width="360" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="312" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">崔氏：君骄则万物荒散</text>
+<text x="380" y="356" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">听声之法：由声之散，倒推君之骄</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：头一个乱的，总是最上面那个</text>
+</svg>
