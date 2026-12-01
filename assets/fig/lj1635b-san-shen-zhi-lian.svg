@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四级一条链</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="86" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">审声知音，审音知乐，审乐知政</text>
+<rect x="60" y="112" width="125" height="56" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="122" y="146" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">声</text>
+<line x1="189" y1="140" x2="210" y2="140" stroke="#DCD5C8" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="215" y="112" width="125" height="56" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="277" y="146" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">音</text>
+<line x1="344" y1="140" x2="365" y2="140" stroke="#DCD5C8" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="370" y="112" width="125" height="56" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="432" y="146" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐</text>
+<line x1="499" y1="140" x2="520" y2="140" stroke="#DCD5C8" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="525" y="112" width="125" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="587" y="146" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">政</text>
+<text x="380" y="196" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">审：一级一级看，不可躐等</text>
+<rect x="150" y="214" width="460" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="236" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">音由声生，乐由音生，政由乐生</text>
+<text x="380" y="256" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三者相生，故三者相审</text>
+<rect x="150" y="278" width="460" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="380" y="300" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">审乐知善恶，行善去恶，以之化民</text>
+<text x="380" y="318" font-size="7.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">政不是从乐直接长出，是从辨善恶转过去</text>
+<text x="380" y="356" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治道备：政善乐和，音声皆善，人事无邪僻</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一断：四级是一条链，不能跳</text>
+</svg>
