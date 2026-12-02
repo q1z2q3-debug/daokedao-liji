@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">过者误也，非过量也</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="96" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">制礼作乐，识合天地则不误</text>
+<rect x="150" y="110" width="460" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="136" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">过 = 误 = 差错，不是「做多了」</text>
+<rect x="240" y="166" width="280" height="34" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="188" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">惟圣人识合天地，则不误</text>
+<line x1="380" y1="200" x2="380" y2="222" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="380" y1="222" x2="220" y2="250" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="380" y1="222" x2="540" y2="250" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="90" y="250" width="260" height="76" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="220" y="274" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">误制 → 乱</text>
+<text x="220" y="298" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尊卑淫乱</text>
+<text x="220" y="316" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">犹地体误则高下倒</text>
+<rect x="410" y="250" width="260" height="76" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="540" y="274" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">误作 → 暴</text>
+<text x="540" y="298" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失文武之意</text>
+<text x="540" y="316" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">文乐武乐杂乱</text>
+<rect x="140" y="348" width="480" height="40" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="372" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">方案错了，做得越认真，乱得越彻底</text>
+<text x="380" y="394" font-size="1" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif"></text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">过制则乱，过作则暴：过犹误也</text>
+</svg>

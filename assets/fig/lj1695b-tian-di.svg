@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">乐者天地之和，礼者天地之序</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="96" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天地</text>
+<line x1="80" y1="110" x2="680" y2="110" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="80" y="132" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天：气</text>
+<text x="680" y="132" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">地：位</text>
+<rect x="80" y="150" width="270" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="215" y="174" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐　和</text>
+<path d="M110,224 L114,226 L118,229 L122,231 L126,233 L130,234 L134,235 L138,236 L142,236 L146,236 L150,235 L154,233 L158,232 L162,230 L166,228 L170,225 L174,223 L178,220 L182,218 L186,216 L190,215 L194,213 L198,212 L202,212 L206,212 L210,213 L214,214 L218,215 L222,217 L226,219 L230,222 L234,224 L238,226 L242,229 L246,231 L250,233 L254,234 L258,235 L262,236 L266,236 L270,236 L274,235 L278,234 L282,232 L286,230 L290,228 L294,225 L298,223 L302,220 L306,218 L310,216 L314,215 L318,213" fill="none" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="215" y="256" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">调畅阴阳</text>
+<rect x="410" y="150" width="270" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="545" y="174" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼　序</text>
+<line x1="440" y1="234" x2="610" y2="234" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="450" y1="224" x2="620" y2="224" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="460" y1="214" x2="630" y2="214" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="470" y1="204" x2="640" y2="204" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="545" y="256" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">明贵贱，有次</text>
+<text x="380" y="296" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">和与序，不是两种美德，是天地本有的两态</text>
+<rect x="120" y="312" width="520" height="42" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="338" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">气要交，位要次：礼乐只是把这两态接引到人间</text>
+<text x="380" y="374" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一套乐使气更郁、一套礼使位更乱，都不叫礼乐</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">乐者天地之和，礼者天地之序</text>
+</svg>
