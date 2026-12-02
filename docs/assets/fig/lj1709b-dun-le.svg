@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">厚而知道停，全而不觉累</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="200" y="116" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">敦：厚而知止</text>
+<rect x="100" y="140" width="200" height="28" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="100" y="140" width="156" height="28" fill="#994433" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="256" y1="132" x2="256" y2="176" stroke="#7C6D5C" stroke-width="1.6"/>
+<text x="256" y="196" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">止</text>
+<text x="200" y="224" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">厚非多，厚而知足</text>
+<text x="560" y="116" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">备：委曲皆到</text>
+<rect x="470" y="140" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="474" y="144" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="532" y="140" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="536" y="144" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="594" y="140" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="598" y="144" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="470" y="174" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="474" y="178" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="532" y="174" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="536" y="178" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="594" y="174" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="598" y="178" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="470" y="208" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="474" y="212" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="532" y="208" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="536" y="212" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="594" y="208" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="598" y="212" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="470" y="242" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="474" y="246" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="532" y="242" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="536" y="246" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<rect x="594" y="242" width="54" height="26" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9"/>
+<rect x="598" y="246" width="46" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.8"/>
+<text x="560" y="296" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">细处无缺，而行之不累</text>
+<text x="380" y="340" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一靠知止，一靠安静</text>
+<rect x="150" y="356" width="460" height="40" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="380" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">此非勉强可至，故曰其唯大圣乎</text>
+<text x="380" y="414" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">停不住、行不动，就还在两端里打转</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">敦乐而无忧，礼备而不偏</text>
+</svg>
