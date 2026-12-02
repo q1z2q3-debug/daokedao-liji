@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">情绪可以有，收场得有个样子</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="100" y1="240" x2="600" y2="240" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="600" y1="240" x2="640" y2="240" stroke="#7C6D5C" stroke-width="1.2" marker-end="url(#ah)"/>
+<circle cx="200" cy="240" r="4" fill="#9A9186"/>
+<text x="200" y="220" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情起</text>
+<line x1="340" y1="240" x2="340" y2="220" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="340" y1="240" x2="340" y2="260" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="340" y="206" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">分</text>
+<circle cx="520" cy="240" r="4.5" fill="#994433"/>
+<text x="520" y="220" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼终</text>
+<text x="380" y="300" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情为之始，礼为之终</text>
+<text x="380" y="326" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情自己收不住，礼替它收</text>
+<rect x="180" y="342" width="400" height="30" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="362" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哭有卒哭，喜有撤俎</text>
+<text x="380" y="396" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼不劝你想开，它给你一个「完」的形状</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">哀乐之分，皆以礼终</text>
+</svg>

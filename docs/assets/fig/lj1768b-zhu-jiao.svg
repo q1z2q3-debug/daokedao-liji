@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">风气可以改，但要有人长期去做</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="280" y="130" width="200" height="44" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="380" y="158" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">司乐 · 著其教</text>
+<line x1="380" y1="174" x2="380" y2="200" stroke="#7C6D5C" stroke-width="1.0"/>
+<path d="M140,244 L144,242 L148,240 L152,238 L156,236 L160,234 L164,232 L168,230 L172,229 L176,227 L180,226 L184,224 L188,223 L192,222 L196,221 L200,221 L204,220 L208,220 L212,220 L216,220 L220,220 L224,221 L228,221 L232,222 L236,223 L240,224 L244,225 L248,227 L252,228 L256,230 L260,232 L264,234 L268,236 L272,238 L276,240 L280,242 L284,244 L288,246 L292,248 L296,250 L300,252 L304,254 L308,256 L312,258 L316,259 L320,261 L324,262 L328,263 L332,265 L336,266 L340,266 L344,267 L348,268 L352,268 L356,268 L360,268 L364,268 L368,267 L372,267 L376,266 L380,265 L384,264 L388,263" fill="None" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="264" y="284" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">风：水土之气，数代乃移</text>
+<line x1="130" y1="316" x2="620" y2="316" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="5,4"/>
+<path d="M390,331 L400,349 L410,331 L420,349 L430,331 L440,349 L450,331 L460,349 L470,331 L480,349 L490,331 L500,349 L510,331 L520,349 L530,331 L540,349 L550,331 L560,349 L570,331 L580,349 L590,331 L600,349 L610,331 L620,349" fill="None" stroke="#994433" stroke-width="1.2"/>
+<text x="504" y="372" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">俗：君上之情，一年可变</text>
+<text x="380" y="400" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">感人不难，难在使之常</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">其感人深，其移风易俗，故先王著其教焉</text>
+</svg>
