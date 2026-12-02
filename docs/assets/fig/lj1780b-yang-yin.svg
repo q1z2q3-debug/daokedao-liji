@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">好气质走到头，就是病</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="230" cy="236" r="56" fill="none" stroke="#7C6D5C" stroke-width="1.2"/>
+<line x1="288.0" y1="236.0" x2="314.0" y2="236.0" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="271.01219330881975" y1="277.01219330881975" x2="289.39696961967" y2="295.39696961967" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="230.0" y1="294.0" x2="230.0" y2="320.0" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="188.98780669118025" y1="277.01219330881975" x2="170.60303038033" y2="295.39696961967" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="172.0" y1="236.0" x2="146.0" y2="236.0" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="188.98780669118023" y1="194.98780669118025" x2="170.60303038032998" y2="176.60303038033" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="230.0" y1="178.0" x2="229.99999999999997" y2="152.0" stroke="#DCD5C8" stroke-width="0.9"/>
+<line x1="271.01219330881975" y1="194.98780669118023" x2="289.39696961966996" y2="176.60303038032998" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="230" y="242" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阳</text>
+<text x="230" y="330" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">散：一放而尽</text>
+<circle cx="530" cy="236" r="56" fill="none" stroke="#7C6D5C" stroke-width="1.2"/>
+<circle cx="530" cy="236" r="34" fill="none" stroke="#DCD5C8" stroke-width="0.9"/>
+<circle cx="530" cy="236" r="16" fill="none" stroke="#DCD5C8" stroke-width="0.9"/>
+<text x="530" y="242" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阴</text>
+<text x="530" y="330" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">密：收而不通</text>
+<line x1="380" y1="190" x2="380" y2="292" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="3,4"/>
+<text x="380" y="168" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">各有其失</text>
+<text x="380" y="372" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是善恶上分阴阳，是过与不及上用力</text>
+<text x="380" y="398" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">热情过头是耗，沉静过头是滞</text>
+<rect x="180" y="414" width="400" height="30" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="434" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">修养不是选边站，是两边都留一条通路</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">使之阳而不散，阴而不密</text>
+</svg>
