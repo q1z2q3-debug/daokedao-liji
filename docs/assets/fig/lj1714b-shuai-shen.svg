@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">顺着气走，不要硬拽</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M140,330 L144,328 L148,327 L152,325 L156,323 L160,321 L164,320 L168,318 L172,316 L176,315 L180,313 L184,311 L188,310 L192,308 L196,306 L200,305 L204,303 L208,301 L212,300 L216,298 L220,296 L224,295 L228,293 L232,291 L236,290 L240,288 L244,287 L248,285 L252,283 L256,282 L260,280 L264,279 L268,277 L272,276 L276,274 L280,273 L284,271 L288,269 L292,268 L296,266 L300,265 L304,264 L308,262 L312,261 L316,259 L320,258 L324,256 L328,255 L332,254 L336,252 L340,251 L344,250 L348,248 L352,247 L356,246 L360,244 L364,243 L368,242 L372,241 L376,239 L380,238 L384,237 L388,236 L392,235 L396,233 L400,232 L404,231 L408,230 L412,229 L416,228 L420,227 L424,226 L428,225 L432,224 L436,223 L440,222 L444,221 L448,220 L452,219 L456,218 L460,217 L464,217 L468,216 L472,215 L476,214 L480,213 L484,213 L488,212 L492,211 L496,211 L500,210 L504,209 L508,209 L512,208 L516,207 L520,207 L524,206 L528,206 L532,205 L536,205 L540,204 L544,204 L548,204 L552,203 L556,203 L560,202 L564,202 L568,202 L572,202 L576,201 L580,201 L584,201 L588,201 L592,201 L596,200 L600,200 L604,200 L608,200 L612,200 L616,200 L620,200" fill="none" stroke="#7C6D5C" stroke-width="1.3"/>
+<circle cx="190" cy="308.82358845870345" r="3.5" fill="#994433"/>
+<circle cx="280" cy="272.50247027152983" r="3.5" fill="#994433"/>
+<circle cx="370" cy="241.13300073702675" r="3.5" fill="#994433"/>
+<circle cx="460" cy="217.416697508023" r="3.5" fill="#994433"/>
+<circle cx="550" cy="203.39599269394662" r="3.5" fill="#994433"/>
+<text x="140" y="356" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">气</text>
+<text x="620" y="214" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天</text>
+<text x="380" y="130" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">循而不驱</text>
+<text x="380" y="392" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">厚其和同，气顺了，神自己跟上来</text>
+<text x="380" y="366" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">率者循也：非以气逼神，是调气而神自循</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">乐者敦和，率神而从天</text>
+</svg>
