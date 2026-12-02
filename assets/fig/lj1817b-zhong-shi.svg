@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">循环不是重复</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="200" cy="240" r="60" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="260.0" cy="240.0" r="2.2" fill="#7C6D5C"/>
+<circle cx="200.0" cy="300.0" r="2.2" fill="#7C6D5C"/>
+<circle cx="140.0" cy="240.0" r="2.2" fill="#7C6D5C"/>
+<circle cx="200.0" cy="180.0" r="2.2" fill="#7C6D5C"/>
+<text x="200" y="330" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">环:终而复始</text>
+<path d="M570.0,210.0 L570.7,211.9 L571.1,214.0 L571.0,216.3 L570.4,218.7 L569.3,221.1 L567.7,223.3 L565.6,225.3 L563.0,226.9 L560.0,228.1 L556.7,228.7 L553.2,228.7 L549.6,228.0 L546.1,226.6 L542.7,224.5 L539.6,221.8 L537.1,218.3 L535.1,214.4 L533.8,210.0 L533.3,205.3 L533.7,200.4 L535.0,195.5 L537.2,190.8 L540.3,186.5 L544.2,182.6 L548.9,179.5 L554.2,177.1 L560.0,175.7 L566.1,175.3 L572.3,176.1 L578.5,178.0 L584.4,181.0 L589.7,185.1 L594.4,190.2 L598.2,196.1 L600.9,202.8 L602.4,210.0 L602.6,217.5 L601.5,225.1 L599.1,232.5 L595.2,239.6 L590.1,245.9 L583.9,251.4 L576.7,255.8 L568.6,258.8 L560.0,260.5 L551.1,260.6 L542.1,259.1 L533.4,256.1 L525.2,251.4 L517.9,245.4 L511.6,237.9 L506.6,229.4 L503.2,220.0 L501.4,210.0 L501.4,199.7 L503.2,189.3 L506.9,179.4 L512.4,170.0 L519.4,161.7 L528.0,154.6 L537.8,149.0 L548.6,145.2 L560.0,143.3 L571.7,143.4 L583.4,145.6 L594.7,149.9 L605.2,156.1 L614.5,164.2 L622.4,174.0" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="560" y="330" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">螺:每圈不同</text>
+<text x="380" y="362" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四时终而复始，而每一年不是前一年</text>
+<text x="380" y="388" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">把循环做成照抄，是原地打转</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">终始象四时，周还象风雨</text>
+</svg>
