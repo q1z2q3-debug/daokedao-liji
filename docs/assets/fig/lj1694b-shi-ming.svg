@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">事称其时，名称其功</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="190" y="96" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">事与时并</text>
+<line x1="70" y1="118" x2="330" y2="118" stroke="#7C6D5C" stroke-width="1.4"/>
+<line x1="70" y1="118" x2="70" y2="108" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="330" y1="118" x2="330" y2="108" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="70" y="138" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">淳和</text>
+<text x="330" y="138" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">浇薄</text>
+<text x="112" y="168" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">揖让</text>
+<text x="288" y="168" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">干戈</text>
+<text x="190" y="218" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">时变则事变</text>
+<text x="590" y="96" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名与功偕</text>
+<text x="470" y="118" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尧</text>
+<rect x="500" y="106" width="60" height="22" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="530" y="122" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大章</text>
+<text x="470" y="160" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">舜</text>
+<rect x="500" y="148" width="60" height="22" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="530" y="164" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大韶</text>
+<text x="470" y="202" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禹</text>
+<rect x="500" y="190" width="60" height="22" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="530" y="206" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夏</text>
+<text x="470" y="244" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">汤</text>
+<rect x="500" y="232" width="60" height="22" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="530" y="248" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大濩</text>
+<text x="590" y="290" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名各副其功</text>
+<text x="380" y="322" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">情同而文异：同一份敬爱，换个做法做出来</text>
+<rect x="120" y="338" width="520" height="42" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4 3"/>
+<text x="380" y="364" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名与功不偕，就是虚的</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">故事与时并，名与功偕：一明礼，一明乐</text>
+</svg>

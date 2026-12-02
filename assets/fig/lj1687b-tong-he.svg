@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">同和者同其气，同节者同其数</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="150" y="100" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐</text>
+<text x="610" y="100" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<text x="380" y="100" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天地</text>
+<text x="380" y="128" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">气</text>
+<rect x="120" y="136" width="520" height="60" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<path d="M120,164 L124,166 L128,168 L132,171 L136,172 L140,174 L144,176 L148,177 L152,177 L156,178 L160,178 L164,178 L168,177 L172,176 L176,175 L180,173 L184,171 L188,170 L192,167 L196,165 L200,163 L204,161 L208,159 L212,157 L216,155 L220,153 L224,152 L228,151 L232,150 L236,150 L240,150 L244,151 L248,151 L252,152 L256,154 L260,156 L264,157 L268,160 L272,162 L276,164 L280,166 L284,168 L288,170 L292,172 L296,174 L300,175 L304,177 L308,177 L312,178 L316,178 L320,178 L324,177 L328,176 L332,175 L336,173 L340,172 L344,170 L348,167 L352,165 L356,163 L360,161 L364,159 L368,157 L372,155 L376,153 L380,152 L384,151 L388,150 L392,150 L396,150 L400,151 L404,151 L408,152 L412,154 L416,156 L420,157 L424,159 L428,162 L432,164 L436,166 L440,168 L444,170 L448,172 L452,174 L456,175 L460,177 L464,177 L468,178 L472,178 L476,178 L480,177 L484,176 L488,175 L492,173 L496,172 L500,170 L504,167 L508,165 L512,163 L516,161 L520,159 L524,157 L528,155 L532,153 L536,152 L540,151 L544,150 L548,150 L552,150 L556,151 L560,151 L564,152 L568,154 L572,155 L576,157 L580,159 L584,162 L588,164 L592,166 L596,168 L600,170 L604,172 L608,174 L612,175 L616,177 L620,177 L624,178 L628,178 L632,178 L636,177" fill="none" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="380" y="214" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">阴阳律吕，生养万物</text>
+<text x="380" y="216" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">数</text>
+<line x1="120" y1="236" x2="640" y2="236" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="120" y1="228" x2="120" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="160" y1="228" x2="160" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="200" y1="228" x2="200" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="240" y1="228" x2="240" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="280" y1="228" x2="280" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="320" y1="228" x2="320" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="360" y1="228" x2="360" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="400" y1="228" x2="400" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="440" y1="228" x2="440" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="480" y1="228" x2="480" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="520" y1="228" x2="520" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="560" y1="228" x2="560" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="600" y1="228" x2="600" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<line x1="640" y1="228" x2="640" y2="244" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="268" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">高下大小，各有其限</text>
+<text x="380" y="296" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同，不是「像」，是同其气、同其数</text>
+<rect x="120" y="312" width="520" height="42" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="340" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐不合律吕，便不同和；礼不分高下，便不同节</text>
+<text x="380" y="386" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同和、同节，是可以验的</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">大乐与天地同和，大礼与天地同节：顺气与其数</text>
+</svg>
