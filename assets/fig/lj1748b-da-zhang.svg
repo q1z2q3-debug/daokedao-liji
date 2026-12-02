@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">名字要配得上里面装的东西</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="70" y1="300" x2="690" y2="300" stroke="#7C6D5C" stroke-width="1.3"/>
+<path d="M298.0,300.0 L298.3,292.9 L299.2,285.8 L300.8,278.8 L302.9,272.0 L305.7,265.3 L309.0,259.0 L312.8,253.0 L317.2,247.3 L322.0,242.0 L327.3,237.2 L333.0,232.8 L339.0,229.0 L345.3,225.7 L352.0,222.9 L358.8,220.8 L365.8,219.2 L372.9,218.3 L380.0,218.0 L387.1,218.3 L394.2,219.2 L401.2,220.8 L408.0,222.9 L414.7,225.7 L421.0,229.0 L427.0,232.8 L432.7,237.2 L438.0,242.0 L442.8,247.3 L447.2,253.0 L451.0,259.0 L454.3,265.3 L457.1,272.0 L459.2,278.8 L460.8,285.8 L461.7,292.9 L462.0,300.0" fill="None" stroke="#994433" stroke-width="1.4"/>
+<text x="380" y="246" font-size="20" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">章</text>
+<text x="380" y="272" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">明也</text>
+<text x="380" y="330" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尧德章明于天下</text>
+<rect x="96" y="168" width="176" height="54" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="3,3"/>
+<text x="184" y="190" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名：大章</text>
+<text x="184" y="210" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">义：章明</text>
+<rect x="96" y="344" width="176" height="54" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="3,3"/>
+<text x="184" y="366" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名不副实</text>
+<text x="184" y="386" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">则乐为空名</text>
+<text x="380" y="396" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">郑云「《周礼》阙之，或作《大卷》」：对上不上的，就记着对不上</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">《大章》，章之也</text>
+</svg>
