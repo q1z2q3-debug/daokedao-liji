@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">三分之步，渐而非骤</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="250" y1="250" x2="262" y2="232" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="262" y1="232" x2="274" y2="250" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="290" y1="250" x2="302" y2="232" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="302" y1="232" x2="314" y2="250" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="330" y1="250" x2="342" y2="232" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="342" y1="232" x2="354" y2="250" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="292" y="274" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三步：只示向</text>
+<rect x="430" y="220" width="150" height="40" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="505" y="246" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">舞：渐而将至</text>
+<line x1="350" y1="240" x2="424" y2="240" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="320" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">渐者，积次而进，非一跃而至</text>
+<text x="380" y="346" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三步即止：多则拖，少则不觉</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">三步以见方</text>
+</svg>
