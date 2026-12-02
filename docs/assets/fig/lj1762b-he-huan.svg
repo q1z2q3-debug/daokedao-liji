@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">聚在一起的高兴，要有规矩才合得起来</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="210" cy="190" r="32" fill="none" stroke="#9A9186" stroke-width="1.1"/>
+<text x="210" y="195" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宾</text>
+<line x1="240.5143772496656" y1="202.56474357339172" x2="357.80772563660685" y2="250.86200467389693" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<circle cx="380" cy="146" r="32" fill="none" stroke="#9A9186" stroke-width="1.1"/>
+<text x="380" y="151" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">主</text>
+<line x1="380.0" y1="179.0" x2="380.0" y2="236.0" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<circle cx="550" cy="190" r="32" fill="none" stroke="#9A9186" stroke-width="1.1"/>
+<text x="550" y="195" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">众</text>
+<line x1="519.4856227503344" y1="202.56474357339172" x2="402.19227436339315" y2="250.86200467389693" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<circle cx="380" cy="260" r="22" fill="none" stroke="#994433" stroke-width="1.2"/>
+<text x="380" y="265" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">合</text>
+<text x="380" y="320" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一个人的欢不需要酒，众人的欢才需要</text>
+<text x="380" y="346" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">人各有欢，合在一处就容易撞</text>
+<text x="380" y="372" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">忘了合，只剩喝：「合」就没了</text>
+<rect x="180" y="382" width="400" height="30" fill="#F7F4EE" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,3"/>
+<text x="380" y="402" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">酒食只是引子，礼才是合的法子</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">故酒食者，所以合欢也</text>
+</svg>
