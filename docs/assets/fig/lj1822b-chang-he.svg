@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">定一宫则乐穷</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="380" cy="250" r="96" fill="none" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="380.0" cy="154.0" r="3" fill="#994433"/>
+<text x="380.0" y="140.0" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宫</text>
+<circle cx="471.30142556433475" cy="220.33436854000504" r="3" fill="#994433"/>
+<text x="488.4204428576475" y="218.77206264125599" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">商</text>
+<circle cx="436.42738422007744" cy="327.665631459995" r="3" fill="#994433"/>
+<text x="447.00751876134194" y="346.22793735874404" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">角</text>
+<circle cx="323.57261577992256" cy="327.665631459995" r="3" fill="#994433"/>
+<text x="312.99248123865806" y="346.22793735874404" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">徵</text>
+<circle cx="288.69857443566525" cy="220.33436854000507" r="3" fill="#994433"/>
+<text x="271.5795571423525" y="218.772062641256" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">羽</text>
+<text x="380" y="254" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">还相</text>
+<text x="380" y="372" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">十二律更相为常，非常在一宫</text>
+<text x="380" y="396" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">制度之常，在能轮转</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">倡和清浊，迭相为经</text>
+</svg>
