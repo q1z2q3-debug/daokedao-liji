@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">本竭则末无所生</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="120" y="300" width="520" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="120" y1="300" x2="120" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="146" y1="300" x2="146" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="172" y1="300" x2="172" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="198" y1="300" x2="198" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="224" y1="300" x2="224" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="250" y1="300" x2="250" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="276" y1="300" x2="276" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="302" y1="300" x2="302" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="328" y1="300" x2="328" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="354" y1="300" x2="354" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="380" y1="300" x2="380" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="406" y1="300" x2="406" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="432" y1="300" x2="432" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="458" y1="300" x2="458" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="484" y1="300" x2="484" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="510" y1="300" x2="510" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="536" y1="300" x2="536" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="562" y1="300" x2="562" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="588" y1="300" x2="588" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<line x1="614" y1="300" x2="614" y2="306" stroke="#9A9186" stroke-width="0.7"/>
+<path d="M190,300 C186,282 198,272 204,278" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<path d="M300,300 C296,282 308,272 314,278" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<path d="M410,300 C406,282 418,272 424,278" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<path d="M520,300 C516,282 528,272 534,278" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="356" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">土还在，稼不起</text>
+<text x="380" y="386" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">敝不是贫，是用尽了：连年不休，肥力先竭</text>
+<text x="380" y="412" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">只取不予，是本竭的常形</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">土敝则草木不长</text>
+</svg>

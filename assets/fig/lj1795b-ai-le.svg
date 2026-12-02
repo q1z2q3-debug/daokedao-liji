@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">缺的从来不是情，是节</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="150" y1="210" x2="610" y2="210" stroke="#9A9186" stroke-width="0.9" stroke-dasharray="5,4"/>
+<text x="380" y="194" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">节</text>
+<path d="M250,206 C258,224 256,238 250,248 C244,238 242,224 250,206" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M226,222 C232,236 230,246 226,254 C222,246 220,236 226,222" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<path d="M274,222 C280,236 278,246 274,254 C270,246 268,236 274,222" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="250" y="312" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哀：涕泗旁沱</text>
+<text x="250" y="336" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而不庄</text>
+<circle cx="528.0" cy="236.0" r="1.6" fill="#994433"/>
+<circle cx="530.2851346985256" cy="237.41040465134606" r="1.6" fill="#994433"/>
+<circle cx="531.6549082257378" cy="239.40836354582558" r="1.6" fill="#994433"/>
+<circle cx="531.7416882425429" cy="241.81474496925847" r="1.6" fill="#994433"/>
+<circle cx="530.2891494238618" cy="244.38986023425701" r="1.6" fill="#994433"/>
+<circle cx="527.182423009839" cy="246.85344977007725" r="1.6" fill="#994433"/>
+<circle cx="522.4668717331166" cy="248.9088942018802" r="1.6" fill="#994433"/>
+<circle cx="516.3536647548462" cy="250.26976287056604" r="1.6" fill="#994433"/>
+<circle cx="509.2113301096217" cy="250.68659225633792" r="1.6" fill="#994433"/>
+<circle cx="501.54354307801634" cy="249.97172349285535" r="1.6" fill="#994433"/>
+<circle cx="493.95448893395474" cy="248.0201283011383" r="1.6" fill="#994433"/>
+<circle cx="487.1041379054505" cy="244.82441118486412" r="1.6" fill="#994433"/>
+<circle cx="481.6566140512348" cy="240.4825760540309" r="1.6" fill="#994433"/>
+<circle cx="478.2254634306018" cy="235.19766057080952" r="1.6" fill="#994433"/>
+<circle cx="477.31998070033865" cy="229.26893577094887" r="1.6" fill="#994433"/>
+<circle cx="479.29680602213136" cy="223.075" r="1.6" fill="#994433"/>
+<circle cx="484.3207459032029" cy="217.04971965387855" r="1.6" fill="#994433"/>
+<circle cx="492.3382144070267" cy="211.652539159349" r="1.6" fill="#994433"/>
+<circle cx="503.0658687082529" cy="207.33515659886407" r="1.6" fill="#994433"/>
+<circle cx="515.9959784070871" cy="204.50690293329734" r="1.6" fill="#994433"/>
+<circle cx="530.4188906600158" cy="203.50134415059713" r="1.6" fill="#994433"/>
+<circle cx="545.4617138565451" cy="204.54662989336524" r="1.6" fill="#994433"/>
+<circle cx="560.141128191233" cy="207.74193437566296" r="1.6" fill="#994433"/>
+<circle cx="573.4271290945358" cy="213.0419835851062" r="1.6" fill="#994433"/>
+<circle cx="584.3136002180391" cy="220.25115718010503" r="1.6" fill="#994433"/>
+<circle cx="591.8909659698912" cy="229.02802566667273" r="1.6" fill="#994433"/>
+<text x="520" y="312" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐：俾昼作夜</text>
+<text x="520" y="336" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而不安</text>
+<text x="380" y="378" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">哀与乐本来都不是病，病在「而」后二字</text>
+<text x="380" y="404" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">坏了的时代不缺少情，情反而更浓更滥</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">其声哀而不庄，乐而不安</text>
+</svg>
