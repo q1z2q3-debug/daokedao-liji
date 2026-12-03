@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">自内生</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="220" y1="300" x2="540" y2="300" stroke="#DCD5C8" stroke-width="1.0"/>
+<path d="M270,300 C261,265 266,236 270,230" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.6"/>
+<path d="M270,240 C282,236 290,238 292,244 C286,244 278,244 270,240" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M270,256 C282,252 290,254 292,260 C286,260 278,260 270,256" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M340,300 C331,252 336,210 340,204" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.6"/>
+<path d="M340,214 C352,210 360,212 362,218 C356,218 348,218 340,214" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M340,230 C352,226 360,228 362,234 C356,234 348,234 340,230" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M420,300 C411,256 416,218 420,212" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.6"/>
+<path d="M420,222 C432,218 440,220 442,226 C436,226 428,226 420,222" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M420,238 C432,234 440,236 442,242 C436,242 428,242 420,238" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M490,300 C481,269 486,244 490,238" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.6"/>
+<path d="M490,248 C502,244 510,246 512,252 C506,252 498,252 490,248" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<path d="M490,264 C502,260 510,262 512,268 C506,268 498,268 490,264" fill="#994433" stroke="#994433" stroke-width="0.8"/>
+<text x="270" y="322" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">易</text>
+<text x="340" y="322" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">直</text>
+<text x="420" y="322" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">子</text>
+<text x="490" y="322" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">谅</text>
+<text x="380" y="356" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四善从里长出来，不从外贴上去</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">易直子谅之心油然生矣</text>
+</svg>
