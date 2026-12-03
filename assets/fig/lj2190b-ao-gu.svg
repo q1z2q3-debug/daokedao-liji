@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">熬谷：替尸身防虫</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="300" y="110" width="90" height="64" fill="#F7F4EE" stroke="#25211D" stroke-width="1.2"/>
+<text x="345" y="140" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">棺</text>
+<text x="345" y="162" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">将涂</text>
+<text x="345" y="96" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">熬：火熬其谷使香</text>
+<rect x="80" y="210" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="114" y="210" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="148" y="210" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="182" y="210" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="80" y="234" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="114" y="234" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="148" y="234" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="182" y="234" width="26" height="18" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="135" y="282" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君四种八筐</text>
+<rect x="290" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="324" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="358" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="392" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="290" y="234" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="324" y="234" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="345" y="282" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夫三种六筐</text>
+<rect x="500" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="534" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="568" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<rect x="602" y="210" width="26" height="18" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="555" y="282" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">士二种四筐</text>
+<line x1="70" y1="300" x2="690" y2="300" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="326" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">感蚍蜉，使不至棺也</text>
+<text x="380" y="360" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼在这里很朴素：它替一具尸身防虫</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">最小的那件事，也得做</text>
+</svg>
