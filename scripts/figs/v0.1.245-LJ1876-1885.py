@@ -1,0 +1,128 @@
+# -*- coding: utf-8 -*-
+import sys, math
+sys.path.insert(0, "/home/user/.doubao/agent_mode/workspace/.user_skills/runze-daokedao-yili-fig/scripts")
+from figkit import Fig, P, INK, OCH, BR, LINE, LG
+FIG = "/home/user/Doubao/chats/38456306325807874/daokedao-liji/assets/fig"
+
+f = Fig("不齐则无节", "lj1876b-bu-qi")
+for i in range(4):
+    f.path("M%d,200 q12,26 0,52" % (240 + i * 50), BR, P, 1.2)
+    f.path("M%d,270 q12,26 0,52" % (240 + i * 50), LG, P, 1.0, "5,3")
+f.t(380, 186, "各曲其曲", 8.5, LG)
+f.t(380, 350, "曲非罪，众曲不一才是病", 9.5, BR)
+f.t(380, 376, "古乐之齐在直身俱进俱退", 9, LG)
+f.concl("进俯退俯")
+f.save(FIG)
+
+f = Fig("无器则不止", "lj1877b-ni-er")
+f.path("M180,240 Q280,190 380,240 Q480,290 580,240", BR, P, 1.3)
+f.path("M180,240 Q280,190 380,240 Q480,290 580,240", BR, P, 1.3, "3,3")
+f.rect(230, 300, 300, 40, LINE, P, 1.0)
+f.t(380, 326, "无相、无雅：没有可止之器", 8.5, LG)
+f.t(380, 200, "声自泛而人不自持", 8.5, LG)
+f.t(380, 366, "不是意志薄，是物里没有「止」", 9.5, BR)
+f.concl("溺而不止")
+f.save(FIG)
+
+f = Fig("场乱则伦亡", "lj1878b-za")
+f.rect(200, 180, 360, 90, LINE, P, 1.0)
+for i in range(3):
+    f.ring(260 + i * 100, 210, 12, BR if i < 2 else OCH, 1.0)
+f.t(380, 246, "优·侏·獶：男女无别", 8, LG)
+f.arr(380, 276, 380, 320, BR, 0.9)
+f.rect(300, 326, 160, 44, OCH, P, 1.0)
+f.t(380, 354, "不知父子", 9, OCH)
+f.t(380, 396, "伦不因场乱而崩，只是无处可住", 8.5, LG)
+f.concl("及优、侏、獶杂子女")
+f.save(FIG)
+
+f = Fig("终了才判", "lj1879b-bu-ke")
+f.line(180, 250, 580, 250, BR, 1.0)
+f.ring(250, 250, 22, BR, 1.0)
+f.t(250, 256, "终", 9, INK)
+f.ring(510, 250, 22, OCH, 1.0)
+f.t(510, 256, "终", 9, OCH)
+f.arr(250, 282, 250, 326, BR, 0.8)
+f.arr(510, 282, 510, 326, OCH, 0.8)
+f.t(250, 348, "可语·可道古", 8, BR)
+f.t(510, 348, "无可语·无可溯", 8, OCH)
+f.t(380, 392, "热闹不判，散场之后才判", 9.5, BR)
+f.concl("乐终，不可以语")
+f.save(FIG)
+
+f = Fig("名与实", "lj1880b-yin-yue")
+f.rect(210, 190, 140, 50, BR, P, 1.0)
+f.t(280, 220, "问：乐", 9, INK)
+f.rect(420, 190, 140, 50, OCH, P, 1.0)
+f.t(490, 220, "好：音", 9, OCH)
+f.line(280, 256, 280, 310, BR, 0.8, "4,3")
+f.line(490, 256, 490, 310, OCH, 0.8, "4,3")
+f.t(280, 330, "名", 8, BR)
+f.t(490, 330, "实", 8, OCH)
+f.t(380, 374, "名高而实下，则终身问乐而好音", 9.5, BR)
+f.concl("所问者乐也，所好者音也")
+f.save(FIG)
+
+f = Fig("材料同，根上不同", "lj1881b-jin-er-bu-tong")
+f.rect(200, 190, 150, 100, BR, P, 1.0)
+f.t(275, 220, "音", 9.5, INK)
+f.t(275, 248, "心邪声乱", 8, LG)
+f.rect(410, 190, 150, 100, OCH, P, 1.0)
+f.t(485, 220, "乐", 9.5, OCH)
+f.t(485, 248, "德正声和", 8, LG)
+f.line(352, 240, 408, 240, LINE, 0.8, "3,3")
+f.t(380, 226, "同", 7.5, LG)
+f.t(380, 330, "同一套律吕，两种立与不立", 9.5, BR)
+f.t(380, 356, "相近故易混，不同故须辨", 9, LG)
+f.concl("与音相近而不同")
+f.save(FIG)
+
+f = Fig("大当六目", "lj1882b-da-dang")
+for i, nm in enumerate(["顺", "时当", "有德", "谷昌", "无疫", "无妖祥"]):
+    x = 180 + (i % 3) * 130
+    y = 190 + (i // 3) * 66
+    f.rect(x, y, 110, 44, BR if i < 3 else OCH, P, 1.0)
+    f.t(x + 55, y + 28, nm, 8, INK if i < 3 else OCH)
+f.t(380, 344, "六件俱到，乐才有可载之物", 9.5, BR)
+f.t(380, 370, "乐在最末，不最先", 9, LG)
+f.concl("此之谓大当")
+f.save(FIG)
+
+f = Fig("位立则和", "lj1883b-ji-gang")
+f.line(220, 180, 540, 180, BR, 1.0)
+for i, nm in enumerate(["父", "子", "君", "臣"]):
+    f.ring(240 + i * 93, 270, 20, BR, 1.0)
+    f.t(240 + i * 93, 276, nm, 9, INK)
+    f.line(240 + i * 93, 192, 240 + i * 93, 248, LINE, 0.8, "4,3")
+f.t(380, 340, "纲举目张，各得其位", 9.5, BR)
+f.t(380, 366, "位不正，和是假和", 9, LG)
+f.concl("纪纲既正，天下大定")
+f.save(FIG)
+
+f = Fig("律·声·诗·德", "lj1884b-de-yin")
+for i, (nm, sub) in enumerate([("律", "正"), ("声", "和"), ("诗", "颂")]):
+    f.rect(190 + i * 110, 180, 90, 70, BR if i < 2 else OCH, P, 1.0)
+    f.t(235 + i * 110, 212, nm, 10, INK if i < 2 else OCH)
+    f.t(235 + i * 110, 236, sub, 8, LG)
+    if i < 2:
+        f.arr(282 + i * 110, 215, 296 + i * 110, 215, BR, 0.8)
+f.arr(380, 258, 380, 300, BR, 0.9)
+f.rect(300, 306, 160, 44, OCH, P, 1.0)
+f.t(380, 334, "德音 → 乐", 9, OCH)
+f.t(380, 384, "所载者德，才是乐；否则只是音", 9.5, BR)
+f.concl("德音之谓乐")
+f.save(FIG)
+
+f = Fig("七目自莫出", "lj1885b-ke-ming")
+f.ring(280, 250, 34, OCH, 1.2)
+f.t(280, 256, "莫", 11, OCH)
+f.t(280, 298, "静定", 8, LG)
+for i, nm in enumerate(["明", "类", "长", "君", "顺", "比"]):
+    y = 170 + i * 34
+    f.rect(470, y, 46, 24, BR, P, 1.0)
+    f.t(493, y + 17, nm, 8.5, INK)
+    f.arr(316, 250, 466, y + 12, LINE, 0.7)
+f.t(380, 396, "缺一目，音便缺那一块", 8.5, LG)
+f.concl("莫其德音，其德克明")
+f.save(FIG)
+print("ok")
