@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">位格</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="130" width="160" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="140" y="118" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">旧位</text>
+<rect x="300" y="130" width="160" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="118" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一身</text>
+<rect x="540" y="130" width="160" height="120" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="620" y="118" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">新位</text>
+<text x="140" y="196" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">所服之君</text>
+<text x="620" y="196" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">所事之君</text>
+<text x="380" y="190" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一人</text>
+<text x="380" y="212" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不许兼</text>
+<line x1="300" y1="190" x2="224" y2="190" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="248" y1="190" x2="276" y2="190" stroke="#F7F4EE" stroke-width="9"/>
+<text x="262" y="176" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">断</text>
+<line x1="460" y1="190" x2="536" y2="190" stroke="#DCD5C8" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="498" y="176" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">随位</text>
+<text x="380" y="300" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一升一降，两个方向都断</text>
+<line x1="300" y1="330" x2="230" y2="330" stroke="#9A9186" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="460" y1="330" x2="530" y2="330" stroke="#9A9186" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="380" y="348" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">自尊适卑　／　自卑适尊</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">服随位立：位既换，旧的位立不起新的服</text>
+</svg>
