@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">数有等，次有序</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="150" cy="150" r="3" fill="#25211D"/>
+<circle cx="208" cy="150" r="3" fill="#25211D"/>
+<circle cx="266" cy="150" r="3" fill="#25211D"/>
+<circle cx="324" cy="150" r="3" fill="#25211D"/>
+<circle cx="382" cy="150" r="3" fill="#25211D"/>
+<circle cx="440" cy="150" r="3" fill="#25211D"/>
+<circle cx="498" cy="150" r="3" fill="#25211D"/>
+<text x="120" y="154" font-size="10" fill="#25211D" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">公</text>
+<circle cx="150" cy="210" r="3" fill="#7C6D5C"/>
+<circle cx="208" cy="210" r="3" fill="#7C6D5C"/>
+<circle cx="266" cy="210" r="3" fill="#7C6D5C"/>
+<circle cx="324" cy="210" r="3" fill="#7C6D5C"/>
+<circle cx="382" cy="210" r="3" fill="#7C6D5C"/>
+<text x="120" y="214" font-size="10" fill="#7C6D5C" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大夫</text>
+<circle cx="150" cy="270" r="3" fill="#9A9186"/>
+<circle cx="208" cy="270" r="3" fill="#9A9186"/>
+<circle cx="266" cy="270" r="3" fill="#9A9186"/>
+<text x="120" y="274" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">士</text>
+<line x1="120" y1="300" x2="640" y2="300" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="150" y="330" width="120" height="24" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="210" y="347" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">主人踊</text>
+<rect x="280" y="330" width="120" height="24" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="340" y="347" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妇人踊</text>
+<rect x="410" y="330" width="100" height="24" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="460" y="347" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">宾乃踊</text>
+<line x1="272" y1="342" x2="278" y2="342" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<line x1="402" y1="342" x2="408" y2="342" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="380" y="384" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妇人不在其列，居主与宾之间：踊必拾，不同时</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">数与序，哭声里也有位置</text>
+</svg>

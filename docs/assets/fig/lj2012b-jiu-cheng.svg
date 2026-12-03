@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">谁贴身，就显谁的分量</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="180" y="320" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="332" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">卷衣</text>
+<text x="168" y="332" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">1</text>
+<rect x="180" y="300" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="312" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玄端</text>
+<text x="168" y="312" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">2</text>
+<rect x="180" y="280" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="292" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朝服</text>
+<text x="168" y="292" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">3</text>
+<rect x="180" y="260" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="272" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">素积</text>
+<text x="168" y="272" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">4</text>
+<rect x="180" y="240" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="252" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">纁裳</text>
+<text x="168" y="252" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">5</text>
+<rect x="180" y="220" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="232" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵弁</text>
+<text x="168" y="232" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">6</text>
+<rect x="180" y="200" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="212" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爵弁</text>
+<text x="168" y="212" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">7</text>
+<rect x="180" y="180" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="192" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玄冕</text>
+<text x="168" y="192" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">8</text>
+<rect x="180" y="160" width="210" height="17" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="285" y="172" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">褒衣</text>
+<text x="168" y="172" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">9</text>
+<text x="408" y="320" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上服·亲身</text>
+<text x="408" y="172" font-size="9.5" fill="#994433" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">褒衣·最外</text>
+<line x1="180" y1="340" x2="180" y2="160" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="470" y="236" width="170" height="20" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="555" y="251" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朱绿小带·束衣</text>
+<rect x="470" y="268" width="170" height="20" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="555" y="283" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大带·重·象生</text>
+<text x="555" y="210" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">二带必备</text>
+<text x="380" y="372" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贵者上服亲身，贱者卑服亲身：同一叠衣，贴身者显其分</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">次序即尊卑</text>
+</svg>
