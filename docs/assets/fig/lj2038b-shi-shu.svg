@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一个「视」字定轻重</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="300" y1="110" x2="300" y2="356" stroke="#9A9186" stroke-width="1.0"/>
+<rect x="110" y="120" width="170" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="195" y="144" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妻</text>
+<text x="195" y="162" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服：期</text>
+<line x1="288" y1="146" x2="330" y2="146" stroke="#994433" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="420" y="151" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">视叔父母</text>
+<rect x="510" y="128" width="110" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8" stroke-dasharray="4,4"/>
+<text x="565" y="152" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">抑之</text>
+<rect x="110" y="205" width="170" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="195" y="229" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">姑姊妹出适</text>
+<text x="195" y="247" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服：降</text>
+<line x1="288" y1="231" x2="330" y2="231" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="420" y="236" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">视兄弟</text>
+<rect x="510" y="213" width="110" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8" stroke-dasharray="4,4"/>
+<text x="565" y="237" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">进之</text>
+<rect x="110" y="290" width="170" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="195" y="314" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">长中下殇</text>
+<text x="195" y="332" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服：最轻</text>
+<line x1="288" y1="316" x2="330" y2="316" stroke="#9A9186" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="420" y="321" font-size="10.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">视成人</text>
+<rect x="510" y="298" width="110" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.8" stroke-dasharray="4,4"/>
+<text x="565" y="322" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上从本亲</text>
+<line x1="60" y1="372" x2="700" y2="372" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="4,4"/>
+<text x="380" y="396" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">服给外人看，哀给自己守；服可升降，哀只照正亲</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">比一个正亲，哀就有了准</text>
+</svg>
