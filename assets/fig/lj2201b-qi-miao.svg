@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一级一级往外推：庙祧坛墠鬼</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="55" y="112" width="108" height="70" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="109" y="144" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">庙</text>
+<text x="109" y="166" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">月祭</text>
+<line x1="165" y1="148" x2="187" y2="148" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="193" y="112" width="108" height="70" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="247" y="144" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祧</text>
+<text x="247" y="166" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">享尝</text>
+<line x1="303" y1="148" x2="325" y2="148" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="331" y="112" width="108" height="70" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="385" y="144" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">坛</text>
+<text x="385" y="166" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有祷乃祭</text>
+<line x1="441" y1="148" x2="463" y2="148" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="469" y="112" width="108" height="70" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="523" y="144" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">墠</text>
+<text x="523" y="166" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有祷乃祭</text>
+<line x1="579" y1="148" x2="601" y2="148" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="607" y="112" width="108" height="70" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0" stroke-dasharray="4,3"/>
+<text x="661" y="144" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼</text>
+<text x="661" y="166" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无祭</text>
+<text x="380" y="208" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">王之七庙：五庙月祭 + 二祧享尝</text>
+<text x="380" y="230" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯五庙，大夫三庙二坛，適士二庙一坛，官师一庙</text>
+<line x1="70" y1="250" x2="690" y2="250" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="276" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">庙之言貌：让人看见祖先的样子</text>
+<text x="380" y="300" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祧之言超：让远祖超脱出去</text>
+<text x="380" y="332" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">等级不是歧视，是记忆的距离</text>
+<text x="380" y="364" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去墠曰鬼：推到没有地方放，就叫鬼</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">记得的人，能记到第几代</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">生曰命，物死曰折，人死曰鬼</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="90" y="116" width="160" height="80" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="170" y="148" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">命</text>
+<text x="170" y="174" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">受天之赋而生</text>
+<line x1="262" y1="156" x2="310" y2="156" stroke="#9A9186" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="320" y="100" width="150" height="62" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="395" y="126" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">折</text>
+<text x="395" y="148" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">弃败 · 万物</text>
+<rect x="320" y="182" width="150" height="62" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="395" y="208" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼</text>
+<text x="395" y="230" font-size="7.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">归 · 人</text>
+<line x1="395" y1="166" x2="395" y2="180" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="580" y="200" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼之言归也</text>
+<text x="580" y="224" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">死不是消失，是回去</text>
+<line x1="70" y1="270" x2="690" y2="270" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="296" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">异其名，嫌同也：不肯把人与草木混为一谈</text>
+<text x="380" y="330" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">此五代之所不变也</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">一个字，就是一部生死观</text>
+</svg>
