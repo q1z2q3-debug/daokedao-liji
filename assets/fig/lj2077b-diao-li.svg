@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五事一日：次序有由</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="140" width="84" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="138" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">吊</text>
+<text x="138" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">急宣君命</text>
+<line x1="180" y1="168" x2="206" y2="168" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="214" y="140" width="84" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="256" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">含</text>
+<text x="256" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">饮食为急</text>
+<line x1="298" y1="168" x2="324" y2="168" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="332" y="140" width="84" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="374" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">襚</text>
+<text x="374" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">食后须衣</text>
+<line x1="416" y1="168" x2="442" y2="168" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="450" y="140" width="84" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="492" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">赗</text>
+<text x="492" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">衣后车马</text>
+<line x1="534" y1="168" x2="560" y2="168" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="568" y="140" width="84" height="56" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="610" y="168" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">临</text>
+<text x="610" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君事毕而后私礼</text>
+<line x1="96" y1="246" x2="660" y2="246" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="274" font-size="10" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君事四，私礼一；五者同日毕</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">五事一日，不忍丧家久候</text>
+</svg>
