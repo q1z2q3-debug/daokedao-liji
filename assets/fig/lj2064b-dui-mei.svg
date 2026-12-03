@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">侈袂：一只袖子的等差</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M 120 170 L 250 170 L 250 270 L 120 270" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<path d="M 250 170 L 330 196 L 330 244 L 250 270" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="185" y="158" font-size="9.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">常服</text>
+<text x="340" y="302" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">袂二尺二寸</text>
+<path d="M 420 150 L 550 150 L 550 290 L 420 290" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<path d="M 550 150 L 670 176 L 670 264 L 550 290" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="485" y="138" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">吊服</text>
+<text x="680" y="322" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">袂三尺三寸</text>
+<text x="380" y="380" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">半而益一：多出的不是布，是「这不是常服」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">士不侈，故其礼服称端</text>
+</svg>
