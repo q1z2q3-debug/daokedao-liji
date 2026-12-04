@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">排位即伦理</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="380" y1="100" x2="380" y2="300" stroke="#DCD5C8" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="300" y="94" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">昭</text>
+<text x="460" y="94" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">穆</text>
+<rect x="160" y="106" width="200" height="34" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="260" y="128" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第一代</text>
+<rect x="400" y="106" width="200" height="34" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="500" y="128" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第一代</text>
+<rect x="160" y="154" width="200" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="260" y="176" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第二代</text>
+<rect x="400" y="154" width="200" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="500" y="176" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第二代</text>
+<rect x="160" y="202" width="200" height="34" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="260" y="224" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第三代</text>
+<rect x="400" y="202" width="200" height="34" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="500" y="224" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第三代</text>
+<rect x="160" y="250" width="200" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="260" y="272" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第四代</text>
+<rect x="400" y="250" width="200" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="500" y="272" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">第四代</text>
+<line x1="160" y1="320" x2="110" y2="320" stroke="#9A9186" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="104" y="324" font-size="7.6" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲</text>
+<line x1="600" y1="320" x2="650" y2="320" stroke="#9A9186" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="656" y="324" font-size="7.6" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏</text>
+<line x1="70" y1="336" x2="690" y2="336" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="360" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">父南面，子北面；亲者近，疏者远</text>
+<text x="380" y="386" font-size="8.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">杀，渐也：一层层减，减得有规矩，才不至于乱</text>
+<text x="380" y="412" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">唯大庙之祭，群昭群穆咸在</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我这一屋子人，位置说得清吗</text>
+</svg>
