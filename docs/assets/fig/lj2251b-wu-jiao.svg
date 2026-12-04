@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五场五材</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="50" y="100" width="118" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="109" y="122" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">明堂</text>
+<text x="109" y="140" font-size="6.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祀文王</text>
+<text x="109" y="158" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教孝</text>
+<rect x="184" y="100" width="118" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="243" y="122" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大学</text>
+<text x="243" y="140" font-size="6.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">食三老五更</text>
+<text x="243" y="158" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教弟</text>
+<rect x="318" y="100" width="118" height="66" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="377" y="122" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西学</text>
+<text x="377" y="140" font-size="6.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祀先贤</text>
+<text x="377" y="158" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教德</text>
+<rect x="452" y="100" width="118" height="66" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="511" y="122" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">藉田</text>
+<text x="511" y="140" font-size="6.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲耕</text>
+<text x="511" y="158" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教养</text>
+<rect x="586" y="100" width="118" height="66" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="645" y="122" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朝觐</text>
+<text x="645" y="140" font-size="6.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯朝</text>
+<text x="645" y="158" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教臣</text>
+<text x="380" y="190" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五个场地，就是五种教材</text>
+<line x1="70" y1="208" x2="690" y2="208" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="232" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西学在国之西郊，即虞庠</text>
+<text x="380" y="256" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三老五更本养老，属弟者：与上孝对文</text>
+<text x="380" y="282" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五者为周公制礼后事，不独论武王</text>
+<text x="380" y="314" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天下之大教，非一国之教</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我拿什么教人</text>
+</svg>

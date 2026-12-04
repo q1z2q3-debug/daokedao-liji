@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">礼数跟着「问」走</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="100" y="96" width="250" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="225" y="123" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同爵 → 尚齿：年长在前</text>
+<rect x="120" y="164" width="200" height="54" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="220" y="186" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">七十：杖于朝</text>
+<text x="220" y="206" font-size="7.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君问 → 布席堂上</text>
+<rect x="400" y="164" width="200" height="54" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="500" y="186" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">八十：不俟朝</text>
+<text x="500" y="206" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君揖即退</text>
+<line x1="500" y1="220" x2="500" y2="244" stroke="#9A9186" stroke-width="0.9"/>
+<text x="500" y="264" font-size="7.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君有问 → 就其家</text>
+<text x="225" y="244" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朝位本立于庭</text>
+<line x1="70" y1="284" x2="690" y2="284" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="308" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">弟达乎朝廷</text>
+<text x="380" y="334" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">许致仕则礼倒：七十不俟朝、八十杖于朝</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我这儿的老人，还站着吗</text>
+</svg>
