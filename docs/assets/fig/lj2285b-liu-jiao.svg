@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">德在上，失在下</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="52" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="100" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">温柔</text>
+<text x="100" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">敦厚</text>
+<text x="100" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诗</text>
+<line x1="100" y1="136" x2="100" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="52" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="100" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失愚</text>
+<rect x="164" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="212" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">疏通</text>
+<text x="212" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">知远</text>
+<text x="212" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">书</text>
+<line x1="212" y1="136" x2="212" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="164" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="212" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失诬</text>
+<rect x="276" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="324" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">广博</text>
+<text x="324" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">易良</text>
+<text x="324" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐</text>
+<line x1="324" y1="136" x2="324" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="276" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="324" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失奢</text>
+<rect x="388" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="436" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">絜静</text>
+<text x="436" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">精微</text>
+<text x="436" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">易</text>
+<line x1="436" y1="136" x2="436" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="388" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="436" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失贼</text>
+<rect x="500" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="548" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">恭俭</text>
+<text x="548" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">庄敬</text>
+<text x="548" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<line x1="548" y1="136" x2="548" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="500" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="548" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失烦</text>
+<rect x="612" y="96" width="96" height="40" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="660" y="113" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">属辞</text>
+<text x="660" y="129" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">比事</text>
+<text x="660" y="90" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">春秋</text>
+<line x1="660" y1="136" x2="660" y2="206" stroke="#DCD5C8" stroke-width="0.8" stroke-dasharray="3,3"/>
+<rect x="612" y="206" width="96" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="660" y="228" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">失乱</text>
+<line x1="70" y1="178" x2="690" y2="178" stroke="#7C6D5C" stroke-width="1.6"/>
+<text x="380" y="170" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">节</text>
+<text x="380" y="266" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">能节之，才叫「深」</text>
+<line x1="70" y1="286" x2="690" y2="286" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="310" font-size="8.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">六经各成一种人格，也各带一味副作用</text>
+<text x="380" y="336" font-size="8.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">入其国，观其风俗，则知其所以教</text>
+<text x="380" y="364" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「深」不是读得多，是用其长而防其偏</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我最信的那一套，它的副作用是什么</text>
+</svg>
