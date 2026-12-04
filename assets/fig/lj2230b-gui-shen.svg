@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">祭是把散开的两半合起来</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="100" width="130" height="54" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="175" y="122" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">气</text>
+<text x="175" y="142" font-size="7.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">神之盛</text>
+<rect x="520" y="100" width="130" height="54" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="585" y="122" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">魄</text>
+<text x="585" y="142" font-size="7.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼之盛</text>
+<line x1="175" y1="154" x2="175" y2="190" stroke="#9A9186" stroke-width="0.8"/>
+<line x1="585" y1="154" x2="585" y2="190" stroke="#9A9186" stroke-width="0.8"/>
+<text x="175" y="208" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">神上于天</text>
+<text x="585" y="208" font-size="7.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鬼降于地</text>
+<line x1="175" y1="220" x2="320" y2="258" stroke="#7C6D5C" stroke-width="0.9"/>
+<line x1="585" y1="220" x2="440" y2="258" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="330" y="250" width="100" height="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="380" y="274" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">合</text>
+<text x="380" y="302" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">人死，神与形分散各别</text>
+<text x="380" y="326" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">圣人聚而合之，似若生人而祭</text>
+<text x="380" y="352" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">教之至也</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">本来散了，祭把它重新合起来</text>
+</svg>
