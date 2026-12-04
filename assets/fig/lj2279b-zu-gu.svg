@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一副俎看一国的政</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="96" width="220" height="54" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="220" y="118" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">肩（周贵）</text>
+<text x="220" y="138" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">显於外</text>
+<rect x="430" y="96" width="220" height="54" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="540" y="118" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">髀（殷贵）</text>
+<text x="540" y="138" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">厚於内</text>
+<text x="380" y="126" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">各随所贵</text>
+<line x1="70" y1="166" x2="690" y2="166" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="190" font-size="8.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贵者取贵骨 · 贱者取贱骨</text>
+<rect x="110" y="206" width="240" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.3"/>
+<text x="230" y="233" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贵者不重（不使过厚）</text>
+<rect x="410" y="206" width="240" height="44" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.3"/>
+<text x="530" y="233" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贱者不虚（不使空无）</text>
+<line x1="70" y1="266" x2="690" y2="266" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<rect x="90" y="280" width="124" height="36" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="152" y="304" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">惠均</text>
+<line x1="216" y1="298" x2="236" y2="298" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="242" y="280" width="124" height="36" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="304" y="304" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">政行</text>
+<line x1="368" y1="298" x2="388" y2="298" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="394" y="280" width="124" height="36" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="456" y="304" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">事成</text>
+<line x1="520" y1="298" x2="540" y2="298" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="546" y="280" width="124" height="36" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="608" y="304" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">功立</text>
+<text x="380" y="344" font-size="9.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">均不是一样多，是各得其所</text>
+<text x="380" y="370" font-size="8.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">分肉不是后勤，是政务</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我分东西的时候，上头的够不够克制</text>
+</svg>

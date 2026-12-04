@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一称而上下皆得</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="290" y="88" width="180" height="96" fill="#F7F4EE" stroke="#25211D" stroke-width="1.6"/>
+<text x="380" y="110" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">鼎铭</text>
+<text x="380" y="132" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">称美</text>
+<text x="380" y="150" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不称恶</text>
+<text x="380" y="170" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">自名于下</text>
+<line x1="380" y1="184" x2="180" y2="206" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="100" y="206" width="160" height="42" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="180" y="224" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">先祖</text>
+<text x="180" y="240" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">得显</text>
+<line x1="380" y1="184" x2="376" y2="206" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="296" y="206" width="160" height="42" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="376" y="224" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">己身</text>
+<text x="376" y="240" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">得名</text>
+<line x1="380" y1="184" x2="572" y2="206" stroke="#DCD5C8" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="492" y="206" width="160" height="42" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="572" y="224" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">后世</text>
+<text x="572" y="240" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">得教</text>
+<text x="380" y="266" font-size="8.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">壹称而上下皆得</text>
+<line x1="70" y1="280" x2="690" y2="280" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="304" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">明足以见之　仁足以与之　知足以利之</text>
+<text x="380" y="330" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贤而勿伐，可谓恭矣</text>
+<text x="380" y="358" font-size="8.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诬 · 不明 · 不仁：三者为耻</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我为前人写的那几句，是称美还是记账</text>
+</svg>
