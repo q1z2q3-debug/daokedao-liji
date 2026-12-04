@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">礼要周流，不是条款</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="96" width="150" height="110" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="135" y="140" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">燕居</text>
+<text x="135" y="166" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三子侍</text>
+<line x1="216" y1="150" x2="266" y2="150" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="270" y="96" width="420" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="480" y="124" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">吾语女礼：以礼周流，无不遍也</text>
+<text x="320" y="164" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">居处</text>
+<text x="320" y="184" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有礼</text>
+<text x="402" y="164" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">闺门之内</text>
+<text x="402" y="184" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有礼</text>
+<text x="484" y="164" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">朝廷</text>
+<text x="484" y="184" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有礼</text>
+<text x="566" y="164" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">田猎</text>
+<text x="566" y="184" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有礼</text>
+<text x="648" y="164" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">军旅</text>
+<text x="648" y="184" font-size="7.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有礼</text>
+<line x1="70" y1="228" x2="690" y2="228" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="254" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼不是几条款目，是要转起来的东西</text>
+<text x="380" y="282" font-size="8.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「周流」：周旋流转，处处皆到</text>
+<text x="380" y="310" font-size="8.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「居」是特许：与尊者言，更端则起</text>
+<text x="380" y="340" font-size="8.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">燕居是退朝而处，最松的时刻；礼在此授</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我学的那套东西，能不能转到生活各处</text>
+</svg>

@@ -1,0 +1,9 @@
+# 源文清单 v0.1.290（仲尼燕居 二十八·一至七）
+
+- [LJ2305 LJ2305-仲尼燕居子张子贡言游侍纵言至於礼](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2305-%E4%BB%B2%E5%B0%BC%E7%87%95%E5%B1%85%E5%AD%90%E5%BC%A0%E5%AD%90%E8%B4%A1%E8%A8%80%E6%B8%B8%E4%BE%8D%E7%BA%B5%E8%A8%80%E8%87%B3%E6%96%BC%E7%A4%BC.md)
+- [LJ2306 LJ2306-子贡越席而对曰敢问何如子曰敬而不中礼谓之野](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2306-%E5%AD%90%E8%B4%A1%E8%B6%8A%E5%B8%AD%E8%80%8C%E5%AF%B9%E6%9B%B0%E6%95%A2%E9%97%AE%E4%BD%95%E5%A6%82%E5%AD%90%E6%9B%B0%E6%95%AC%E8%80%8C%E4%B8%8D%E4%B8%AD%E7%A4%BC%E8%B0%93%E4%B9%8B%E9%87%8E.md)
+- [LJ2307 LJ2307-子曰师尔过而商也不及子产犹众人之母也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2307-%E5%AD%90%E6%9B%B0%E5%B8%88%E5%B0%94%E8%BF%87%E8%80%8C%E5%95%86%E4%B9%9F%E4%B8%8D%E5%8F%8A%E5%AD%90%E4%BA%A7%E7%8A%B9%E4%BC%97%E4%BA%BA%E4%B9%8B%E6%AF%8D%E4%B9%9F.md)
+- [LJ2308 LJ2308-子贡越席而对曰敢问将何以为此中者也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2308-%E5%AD%90%E8%B4%A1%E8%B6%8A%E5%B8%AD%E8%80%8C%E5%AF%B9%E6%9B%B0%E6%95%A2%E9%97%AE%E5%B0%86%E4%BD%95%E4%BB%A5%E4%B8%BA%E6%AD%A4%E4%B8%AD%E8%80%85%E4%B9%9F.md)
+- [LJ2309 LJ2309-子贡退言游进曰敢问礼也者领恶而全好者与](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2309-%E5%AD%90%E8%B4%A1%E9%80%80%E8%A8%80%E6%B8%B8%E8%BF%9B%E6%9B%B0%E6%95%A2%E9%97%AE%E7%A4%BC%E4%B9%9F%E8%80%85%E9%A2%86%E6%81%B6%E8%80%8C%E5%85%A8%E5%A5%BD%E8%80%85%E4%B8%8E.md)
+- [LJ2310 LJ2310-子曰明乎郊社之义尝禘之礼治国其如指诸掌而已乎](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2310-%E5%AD%90%E6%9B%B0%E6%98%8E%E4%B9%8E%E9%83%8A%E7%A4%BE%E4%B9%8B%E4%B9%89%E5%B0%9D%E7%A6%98%E4%B9%8B%E7%A4%BC%E6%B2%BB%E5%9B%BD%E5%85%B6%E5%A6%82%E6%8C%87%E8%AF%B8%E6%8E%8C%E8%80%8C%E5%B7%B2%E4%B9%8E.md)
+- [LJ2311 LJ2311-子曰礼者何也即事之治也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2311-%E5%AD%90%E6%9B%B0%E7%A4%BC%E8%80%85%E4%BD%95%E4%B9%9F%E5%8D%B3%E4%BA%8B%E4%B9%8B%E6%B2%BB%E4%B9%9F.md)
