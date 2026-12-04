@@ -1,0 +1,10 @@
+# 源文清单 v0.1.293（坊记 三十·一至八）
+
+- [LJ2327 LJ2327-子言之君子之道辟则坊与坊民之所不足者也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2327-%E5%AD%90%E8%A8%80%E4%B9%8B%E5%90%9B%E5%AD%90%E4%B9%8B%E9%81%93%E8%BE%9F%E5%88%99%E5%9D%8A%E4%B8%8E%E5%9D%8A%E6%B0%91%E4%B9%8B%E6%89%80%E4%B8%8D%E8%B6%B3%E8%80%85%E4%B9%9F.md)
+- [LJ2328 LJ2328-子云小人贫斯约富斯骄约斯盗骄斯乱](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2328-%E5%AD%90%E4%BA%91%E5%B0%8F%E4%BA%BA%E8%B4%AB%E6%96%AF%E7%BA%A6%E5%AF%8C%E6%96%AF%E9%AA%84%E7%BA%A6%E6%96%AF%E7%9B%97%E9%AA%84%E6%96%AF%E4%B9%B1.md)
+- [LJ2329 LJ2329-子云贫而好乐富而好礼众而以宁者天下其几矣](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2329-%E5%AD%90%E4%BA%91%E8%B4%AB%E8%80%8C%E5%A5%BD%E4%B9%90%E5%AF%8C%E8%80%8C%E5%A5%BD%E7%A4%BC%E4%BC%97%E8%80%8C%E4%BB%A5%E5%AE%81%E8%80%85%E5%A4%A9%E4%B8%8B%E5%85%B6%E5%87%A0%E7%9F%A3.md)
+- [LJ2330 LJ2330-子云夫礼者所以章疑别微以为民坊者也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2330-%E5%AD%90%E4%BA%91%E5%A4%AB%E7%A4%BC%E8%80%85%E6%89%80%E4%BB%A5%E7%AB%A0%E7%96%91%E5%88%AB%E5%BE%AE%E4%BB%A5%E4%B8%BA%E6%B0%91%E5%9D%8A%E8%80%85%E4%B9%9F.md)
+- [LJ2331 LJ2331-子云君不与同姓同车与异姓同车不同服](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2331-%E5%AD%90%E4%BA%91%E5%90%9B%E4%B8%8D%E4%B8%8E%E5%90%8C%E5%A7%93%E5%90%8C%E8%BD%A6%E4%B8%8E%E5%BC%82%E5%A7%93%E5%90%8C%E8%BD%A6%E4%B8%8D%E5%90%8C%E6%9C%8D.md)
+- [LJ2332 LJ2332-子云觞酒豆肉让而受恶民犹犯齿](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2332-%E5%AD%90%E4%BA%91%E8%A7%9E%E9%85%92%E8%B1%86%E8%82%89%E8%AE%A9%E8%80%8C%E5%8F%97%E6%81%B6%E6%B0%91%E7%8A%B9%E7%8A%AF%E9%BD%BF.md)
+- [LJ2333 LJ2333-子云利禄先死者而后生者则民不偝](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2333-%E5%AD%90%E4%BA%91%E5%88%A9%E7%A6%84%E5%85%88%E6%AD%BB%E8%80%85%E8%80%8C%E5%90%8E%E7%94%9F%E8%80%85%E5%88%99%E6%B0%91%E4%B8%8D%E5%81%9D.md)
+- [LJ2334 LJ2334-子云有国家者贵人而贱禄则民兴让](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2334-%E5%AD%90%E4%BA%91%E6%9C%89%E5%9B%BD%E5%AE%B6%E8%80%85%E8%B4%B5%E4%BA%BA%E8%80%8C%E8%B4%B1%E7%A6%84%E5%88%99%E6%B0%91%E5%85%B4%E8%AE%A9.md)

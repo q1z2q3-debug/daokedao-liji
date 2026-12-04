@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">把说不清的地方说清</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="92" width="200" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="156" y="124" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">章疑：是非不决</text>
+<rect x="280" y="92" width="200" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="380" y="124" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">别微：幽隐不著</text>
+<rect x="504" y="92" width="200" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="604" y="124" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">以为民坊</text>
+<text x="380" y="164" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贵贱有等　衣服有别　朝廷有位，则民有所让</text>
+<line x1="70" y1="182" x2="690" y2="182" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<rect x="56" y="196" width="152" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="132" y="224" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天无二日</text>
+<rect x="224" y="196" width="152" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="300" y="224" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">土无二王</text>
+<rect x="392" y="196" width="152" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="468" y="224" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">家无二主</text>
+<rect x="560" y="196" width="152" height="44" fill="#F7F4EE" stroke="#9A9186" stroke-width="0.9"/>
+<text x="636" y="224" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">尊无二上</text>
+<text x="380" y="262" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">示民有君臣之别：一个不含糊的答案</text>
+<text x="380" y="290" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">《春秋》不称楚、越之王丧：一字之防</text>
+<text x="380" y="318" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君不称天，大夫不称君，恐民之惑</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我这一摊，谁是那个「二」</text>
+</svg>
