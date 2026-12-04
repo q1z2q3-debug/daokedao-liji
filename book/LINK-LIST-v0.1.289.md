@@ -1,0 +1,9 @@
+# 源文清单 v0.1.289（哀公问 二十七·八至十四）
+
+- [LJ2298 LJ2298-孔子遂言曰昔三代明王之政必敬其妻子也有道](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2298-%E5%AD%94%E5%AD%90%E9%81%82%E8%A8%80%E6%9B%B0%E6%98%94%E4%B8%89%E4%BB%A3%E6%98%8E%E7%8E%8B%E4%B9%8B%E6%94%BF%E5%BF%85%E6%95%AC%E5%85%B6%E5%A6%BB%E5%AD%90%E4%B9%9F%E6%9C%89%E9%81%93.md)
+- [LJ2299 LJ2299-公曰敢问何谓敬身孔子对曰君子过言则民作辞](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2299-%E5%85%AC%E6%9B%B0%E6%95%A2%E9%97%AE%E4%BD%95%E8%B0%93%E6%95%AC%E8%BA%AB%E5%AD%94%E5%AD%90%E5%AF%B9%E6%9B%B0%E5%90%9B%E5%AD%90%E8%BF%87%E8%A8%80%E5%88%99%E6%B0%91%E4%BD%9C%E8%BE%9E.md)
+- [LJ2300 LJ2300-公曰敢问何谓成亲孔子对曰君子也者人之成名也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2300-%E5%85%AC%E6%9B%B0%E6%95%A2%E9%97%AE%E4%BD%95%E8%B0%93%E6%88%90%E4%BA%B2%E5%AD%94%E5%AD%90%E5%AF%B9%E6%9B%B0%E5%90%9B%E5%AD%90%E4%B9%9F%E8%80%85%E4%BA%BA%E4%B9%8B%E6%88%90%E5%90%8D%E4%B9%9F.md)
+- [LJ2301 LJ2301-公曰敢问何谓成身孔子对曰不过乎物](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2301-%E5%85%AC%E6%9B%B0%E6%95%A2%E9%97%AE%E4%BD%95%E8%B0%93%E6%88%90%E8%BA%AB%E5%AD%94%E5%AD%90%E5%AF%B9%E6%9B%B0%E4%B8%8D%E8%BF%87%E4%B9%8E%E7%89%A9.md)
+- [LJ2302 LJ2302-公曰敢问君子何贵乎天道也孔子对曰贵其不已](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2302-%E5%85%AC%E6%9B%B0%E6%95%A2%E9%97%AE%E5%90%9B%E5%AD%90%E4%BD%95%E8%B4%B5%E4%B9%8E%E5%A4%A9%E9%81%93%E4%B9%9F%E5%AD%94%E5%AD%90%E5%AF%B9%E6%9B%B0%E8%B4%B5%E5%85%B6%E4%B8%8D%E5%B7%B2.md)
+- [LJ2303 LJ2303-公曰寡人憃愚冥烦子志之心也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2303-%E5%85%AC%E6%9B%B0%E5%AF%A1%E4%BA%BA%E6%86%83%E6%84%9A%E5%86%A5%E7%83%A6%E5%AD%90%E5%BF%97%E4%B9%8B%E5%BF%83%E4%B9%9F.md)
+- [LJ2304 LJ2304-公曰寡人既闻此言也无如后罪何](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2304-%E5%85%AC%E6%9B%B0%E5%AF%A1%E4%BA%BA%E6%97%A2%E9%97%BB%E6%AD%A4%E8%A8%80%E4%B9%9F%E6%97%A0%E5%A6%82%E5%90%8E%E7%BD%AA%E4%BD%95.md)

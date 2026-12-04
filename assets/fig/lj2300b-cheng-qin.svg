@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">五连不能</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="54" y="100" width="116" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="112" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爱人</text>
+<text x="112" y="138" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">本</text>
+<line x1="174" y1="123" x2="186" y2="123" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="190" y="100" width="116" height="46" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="248" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有身</text>
+<text x="248" y="138" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">保</text>
+<line x1="310" y1="123" x2="322" y2="123" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="326" y="100" width="116" height="46" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="384" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">安土</text>
+<text x="384" y="138" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">居</text>
+<line x1="446" y1="123" x2="458" y2="123" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="462" y="100" width="116" height="46" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="520" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐天</text>
+<text x="520" y="138" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">安命</text>
+<line x1="582" y1="123" x2="594" y2="123" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="598" y="100" width="116" height="46" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.1"/>
+<text x="656" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">成身</text>
+<text x="656" y="138" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">终</text>
+<line x1="70" y1="168" x2="690" y2="168" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="194" font-size="8.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不能爱人 → 人将害之 → 不能有其身</text>
+<text x="380" y="220" font-size="8.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不能有其身 → 流移失业 → 不能安土</text>
+<text x="380" y="246" font-size="8.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不能安土 → 不知己过而怨天 → 不能乐天</text>
+<text x="380" y="272" font-size="8.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不能乐天 → 不能成其身</text>
+<rect x="150" y="290" width="460" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.4"/>
+<text x="380" y="315" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">百姓归之名，谓之「君子之子」：成亲</text>
+<text x="380" y="352" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名声不是自称，是百姓给的</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我父母的脸面，是我挣的还是我要的</text>
+</svg>

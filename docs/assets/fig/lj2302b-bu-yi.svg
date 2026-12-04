@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">贵其不已</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="80" y1="130" x2="680" y2="130" stroke="#DCD5C8" stroke-width="1.2"/>
+<circle cx="150" cy="130" r="5" fill="#7C6D5C"/>
+<text x="150" y="112" font-size="8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">日</text>
+<circle cx="560" cy="130" r="5" fill="#9A9186"/>
+<text x="560" y="112" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">月</text>
+<line x1="164" y1="146" x2="546" y2="146" stroke="#7C6D5C" stroke-width="0.8" marker-end="url(#ah)"/>
+<text x="355" y="164" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东西相从，往来不息</text>
+<rect x="60" y="186" width="140" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="130" y="208" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不已</text>
+<text x="130" y="226" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">时间：不止</text>
+<rect x="220" y="186" width="140" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="290" y="208" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不闭</text>
+<text x="290" y="226" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">空间：不塞</text>
+<rect x="380" y="186" width="140" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="450" y="208" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无为</text>
+<text x="450" y="226" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">方法：不烦</text>
+<rect x="540" y="186" width="140" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="610" y="208" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">已成而明</text>
+<text x="610" y="226" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">结果：昭著</text>
+<text x="380" y="262" font-size="8.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四者皆「是天道也」，人君法之</text>
+<line x1="70" y1="280" x2="690" y2="280" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="306" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天道之可贵，不在高远，在不停</text>
+<text x="380" y="334" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一时的不过不难，难在不已</text>
+<text x="380" y="362" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">无为的对立面不是「勤」，是「烦」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我做的事，能不能不停</text>
+</svg>
