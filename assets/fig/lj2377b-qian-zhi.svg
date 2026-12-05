@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">不是他能算，是天瞒不住他</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="76" width="270" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="191" y="100" font-size="9.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祯祥</text>
+<text x="191" y="120" font-size="6.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">本有今异曰祯，本无今有曰祥</text>
+<rect x="434" y="76" width="270" height="56" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="569" y="100" font-size="9.0" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">妖孽</text>
+<text x="569" y="120" font-size="6.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">凶恶之萌兆</text>
+<text x="380" y="156" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">见乎蓍龟，动乎四体</text>
+<text x="380" y="180" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">四体，龟之四足：春秋冬夏各占一足</text>
+<line x1="70" y1="198" x2="690" y2="198" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="224" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天不欺至诚</text>
+<text x="380" y="250" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">祸福将至，善必先知，不善必先知</text>
+<text x="380" y="278" font-size="8.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">故至诚如神：像神，不是神</text>
+<text x="380" y="306" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不是通灵，是不被瞒</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我是不知，还是不肯看</text>
+</svg>
