@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">同一条链，往回走一遍</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<circle cx="380.0" cy="143.4" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380.0" y="131.4" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天下</text>
+<circle cx="471.9238815542512" cy="174.62241712551406" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="471.9238815542512" y="162.62241712551406" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">国</text>
+<circle cx="510.0" cy="250.0" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="510.0" y="238.0" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">家</text>
+<circle cx="471.9238815542512" cy="325.37758287448594" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="471.9238815542512" y="313.37758287448594" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">身</text>
+<circle cx="380.0" cy="356.6" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380.0" y="344.6" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">心</text>
+<circle cx="288.0761184457488" cy="325.37758287448594" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="288.0761184457488" y="313.37758287448594" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">意</text>
+<circle cx="250.0" cy="250.0" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="250.0" y="238.0" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">知</text>
+<circle cx="288.0761184457488" cy="174.62241712551406" r="5" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="288.0761184457488" y="162.62241712551406" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">物</text>
+<path d="M380,143 Q483,46 472,175" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M472,175 Q629,166 510,250" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M510,250 Q629,334 472,325" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M472,325 Q483,454 380,357" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M380,357 Q277,454 288,325" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M288,325 Q131,334 250,250" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M250,250 Q131,166 288,175" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<path d="M288,175 Q277,46 380,143" fill="none" stroke="#9A9186" stroke-width="0.8"/>
+<text x="380" y="246" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而后</text>
+<text x="380" y="268" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">七环皆可断</text>
+<text x="380" y="400" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">逆读教人谦，顺读教人信——不是自动扶梯</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">任何一环虚了，后面都落空</text>
+</svg>
