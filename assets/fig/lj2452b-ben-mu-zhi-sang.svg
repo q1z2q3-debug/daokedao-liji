@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">轻重只在一个动作上</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="200" y="108" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奔父</text>
+<text x="560" y="108" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">奔母</text>
+<text x="120" y="140" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">初至哭、袒</text>
+<text x="280" y="140" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="560" y="140" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<line x1="70" y1="152" x2="690" y2="152" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="120" y="172" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">降即位、成踊</text>
+<text x="280" y="172" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="560" y="172" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<line x1="70" y1="184" x2="690" y2="184" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="120" y="204" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">袭、绖于序东</text>
+<text x="280" y="204" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="560" y="204" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<line x1="70" y1="216" x2="690" y2="216" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="120" y="236" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">拜宾、送宾</text>
+<text x="280" y="236" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="560" y="236" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<line x1="70" y1="248" x2="690" y2="248" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="120" y="268" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">又哭</text>
+<text x="280" y="268" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">仍括发袒</text>
+<text x="560" y="268" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">改而免</text>
+<line x1="70" y1="280" x2="690" y2="280" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="120" y="300" font-size="10.5" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">三日成服</text>
+<text x="280" y="300" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<text x="560" y="300" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同</text>
+<line x1="70" y1="312" x2="690" y2="312" stroke="#DCD5C8" stroke-width="0.7" stroke-dasharray="2,5"/>
+<text x="380" y="330" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">郑注：轻于父也，其他则同</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">同处九分，异处一分——礼之轻重，精确到一格</text>
+</svg>
