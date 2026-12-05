@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">四样都没用力，四样都成了</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="36" y="80" width="160" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="116" y="102" font-size="8.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">身隐</text>
+<text x="116" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而德显</text>
+<rect x="218" y="80" width="160" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="298" y="102" font-size="8.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不矜</text>
+<text x="298" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而庄</text>
+<rect x="400" y="80" width="160" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="480" y="102" font-size="8.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不厉</text>
+<text x="480" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而威</text>
+<rect x="582" y="80" width="160" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="662" y="102" font-size="8.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不言</text>
+<text x="662" y="122" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而信</text>
+<line x1="70" y1="148" x2="690" y2="148" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="172" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">前一半是「没做什么」，后一半是「却成了」</text>
+<text x="380" y="200" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">仪表不是做出来的，是德积在里面透出来的</text>
+<text x="380" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">「归乎」：走遍天下，没人用他</text>
+<text x="380" y="256" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">此孔子应聘诸侯，莫能用己，心厌倦之辞</text>
+<text x="380" y="284" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">他一生不矜不厉不言，诸侯就是不用他</text>
+<text x="380" y="312" font-size="7.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而这句话本身，正是「隐而显」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我这四样，哪一样是在用力</text>
+</svg>

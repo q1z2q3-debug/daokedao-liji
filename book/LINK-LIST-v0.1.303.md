@@ -1,0 +1,8 @@
+# 源文清单 v0.1.303（表记 三十二·一至六）
+
+- [LJ2395 LJ2395-子言之归乎君子隐而显不矜而庄不厉而威不言而信](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2395-%E5%AD%90%E8%A8%80%E4%B9%8B%E5%BD%92%E4%B9%8E%E5%90%9B%E5%AD%90%E9%9A%90%E8%80%8C%E6%98%BE%E4%B8%8D%E7%9F%9C%E8%80%8C%E5%BA%84%E4%B8%8D%E5%8E%89%E8%80%8C%E5%A8%81%E4%B8%8D%E8%A8%80%E8%80%8C%E4%BF%A1.md)
+- [LJ2396 LJ2396-子曰君子不失足于人不失色于人不失口于人](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2396-%E5%AD%90%E6%9B%B0%E5%90%9B%E5%AD%90%E4%B8%8D%E5%A4%B1%E8%B6%B3%E4%BA%8E%E4%BA%BA%E4%B8%8D%E5%A4%B1%E8%89%B2%E4%BA%8E%E4%BA%BA%E4%B8%8D%E5%A4%B1%E5%8F%A3%E4%BA%8E%E4%BA%BA.md)
+- [LJ2397 LJ2397-子曰裼袭之不相因也欲民之毋相渎也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2397-%E5%AD%90%E6%9B%B0%E8%A3%BC%E8%A2%AD%E4%B9%8B%E4%B8%8D%E7%9B%B8%E5%9B%A0%E4%B9%9F%E6%AC%B2%E6%B0%91%E4%B9%8B%E6%AF%8B%E7%9B%B8%E6%B8%8E%E4%B9%9F.md)
+- [LJ2398 LJ2398-子曰君子慎以辟祸笃以不掩恭以远耻](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2398-%E5%AD%90%E6%9B%B0%E5%90%9B%E5%AD%90%E6%85%8E%E4%BB%A5%E8%BE%9F%E7%A5%B8%E7%AC%83%E4%BB%A5%E4%B8%8D%E6%8E%A9%E6%81%AD%E4%BB%A5%E8%BF%9C%E8%80%BB.md)
+- [LJ2399 LJ2399-子曰君子庄敬日强安肆日偷](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2399-%E5%AD%90%E6%9B%B0%E5%90%9B%E5%AD%90%E5%BA%84%E6%95%AC%E6%97%A5%E5%BC%BA%E5%AE%89%E8%82%86%E6%97%A5%E5%81%B7.md)
+- [LJ2400 LJ2400-子曰无辞不相接也无礼不相见也欲民之毋相亵也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2400-%E5%AD%90%E6%9B%B0%E6%97%A0%E8%BE%9E%E4%B8%8D%E7%9B%B8%E6%8E%A5%E4%B9%9F%E6%97%A0%E7%A4%BC%E4%B8%8D%E7%9B%B8%E8%A7%81%E4%B9%9F%E6%AC%B2%E6%B0%91%E4%B9%8B%E6%AF%8B%E7%9B%B8%E4%BA%B5%E4%B9%9F.md)
