@@ -1,0 +1,10 @@
+# 源文清单 v0.1.296（中庸 三十一·一至八）
+
+- [LJ2351 LJ2351-天命之谓性率性之谓道修道之谓教](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2351-%E5%A4%A9%E5%91%BD%E4%B9%8B%E8%B0%93%E6%80%A7%E7%8E%87%E6%80%A7%E4%B9%8B%E8%B0%93%E9%81%93%E4%BF%AE%E9%81%93%E4%B9%8B%E8%B0%93%E6%95%99.md)
+- [LJ2352 LJ2352-道也者不可须臾离也故君子慎其独也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2352-%E9%81%93%E4%B9%9F%E8%80%85%E4%B8%8D%E5%8F%AF%E9%A1%BB%E8%87%BE%E7%A6%BB%E4%B9%9F%E6%95%85%E5%90%9B%E5%AD%90%E6%85%8E%E5%85%B6%E7%8B%AC%E4%B9%9F.md)
+- [LJ2353 LJ2353-仲尼曰君子中庸小人反中庸](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2353-%E4%BB%B2%E5%B0%BC%E6%9B%B0%E5%90%9B%E5%AD%90%E4%B8%AD%E5%BA%B8%E5%B0%8F%E4%BA%BA%E5%8F%8D%E4%B8%AD%E5%BA%B8.md)
+- [LJ2354 LJ2354-子曰舜其大知也与执其两端用其中于民](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2354-%E5%AD%90%E6%9B%B0%E8%88%9C%E5%85%B6%E5%A4%A7%E7%9F%A5%E4%B9%9F%E4%B8%8E%E6%89%A7%E5%85%B6%E4%B8%A4%E7%AB%AF%E7%94%A8%E5%85%B6%E4%B8%AD%E4%BA%8E%E6%B0%91.md)
+- [LJ2355 LJ2355-子曰人皆曰予知驱而纳诸罟擭陷阱之中](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2355-%E5%AD%90%E6%9B%B0%E4%BA%BA%E7%9A%86%E6%9B%B0%E4%BA%88%E7%9F%A5%E9%A9%B1%E8%80%8C%E7%BA%B3%E8%AF%B8%E7%BD%9F%E6%93%AD%E9%99%B7%E9%98%B1%E4%B9%8B%E4%B8%AD.md)
+- [LJ2356 LJ2356-子曰回之为人也择乎中庸得一善则拳拳服膺](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2356-%E5%AD%90%E6%9B%B0%E5%9B%9E%E4%B9%8B%E4%B8%BA%E4%BA%BA%E4%B9%9F%E6%8B%A9%E4%B9%8E%E4%B8%AD%E5%BA%B8%E5%BE%97%E4%B8%80%E5%96%84%E5%88%99%E6%8B%B3%E6%8B%B3%E6%9C%8D%E8%86%BA.md)
+- [LJ2357 LJ2357-子路问强子曰南方之强与北方之强与抑而强与](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2357-%E5%AD%90%E8%B7%AF%E9%97%AE%E5%BC%BA%E5%AD%90%E6%9B%B0%E5%8D%97%E6%96%B9%E4%B9%8B%E5%BC%BA%E4%B8%8E%E5%8C%97%E6%96%B9%E4%B9%8B%E5%BC%BA%E4%B8%8E%E6%8A%91%E8%80%8C%E5%BC%BA%E4%B8%8E.md)
+- [LJ2358 LJ2358-子曰素隐行怪后世有述焉吾弗为之矣](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2358-%E5%AD%90%E6%9B%B0%E7%B4%A0%E9%9A%90%E8%A1%8C%E6%80%AA%E5%90%8E%E4%B8%96%E6%9C%89%E8%BF%B0%E7%84%89%E5%90%BE%E5%BC%97%E4%B8%BA%E4%B9%8B%E7%9F%A3.md)
