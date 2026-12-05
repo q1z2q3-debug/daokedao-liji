@@ -1,0 +1,10 @@
+# 源文清单 v0.1.297（中庸 三十一·九至十六）
+
+- [LJ2359 LJ2359-子曰道不远人人之为道而远人不可以为道](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2359-%E5%AD%90%E6%9B%B0%E9%81%93%E4%B8%8D%E8%BF%9C%E4%BA%BA%E4%BA%BA%E4%B9%8B%E4%B8%BA%E9%81%93%E8%80%8C%E8%BF%9C%E4%BA%BA%E4%B8%8D%E5%8F%AF%E4%BB%A5%E4%B8%BA%E9%81%93.md)
+- [LJ2360 LJ2360-君子素其位而行不愿乎其外](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2360-%E5%90%9B%E5%AD%90%E7%B4%A0%E5%85%B6%E4%BD%8D%E8%80%8C%E8%A1%8C%E4%B8%8D%E6%84%BF%E4%B9%8E%E5%85%B6%E5%A4%96.md)
+- [LJ2361 LJ2361-子曰射有似乎君子失诸正鹄反求诸其身](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2361-%E5%AD%90%E6%9B%B0%E5%B0%84%E6%9C%89%E4%BC%BC%E4%B9%8E%E5%90%9B%E5%AD%90%E5%A4%B1%E8%AF%B8%E6%AD%A3%E9%B9%84%E5%8F%8D%E6%B1%82%E8%AF%B8%E5%85%B6%E8%BA%AB.md)
+- [LJ2362 LJ2362-子曰鬼神之为德其盛矣乎](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2362-%E5%AD%90%E6%9B%B0%E9%AC%BC%E7%A5%9E%E4%B9%8B%E4%B8%BA%E5%BE%B7%E5%85%B6%E7%9B%9B%E7%9F%A3%E4%B9%8E.md)
+- [LJ2363 LJ2363-子曰舜其大孝也与德为圣人尊为天子](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2363-%E5%AD%90%E6%9B%B0%E8%88%9C%E5%85%B6%E5%A4%A7%E5%AD%9D%E4%B9%9F%E4%B8%8E%E5%BE%B7%E4%B8%BA%E5%9C%A3%E4%BA%BA%E5%B0%8A%E4%B8%BA%E5%A4%A9%E5%AD%90.md)
+- [LJ2364 LJ2364-子曰无忧者其唯文王乎以王季为父以武王为子](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2364-%E5%AD%90%E6%9B%B0%E6%97%A0%E5%BF%A7%E8%80%85%E5%85%B6%E5%94%AF%E6%96%87%E7%8E%8B%E4%B9%8E%E4%BB%A5%E7%8E%8B%E5%AD%A3%E4%B8%BA%E7%88%B6%E4%BB%A5%E6%AD%A6%E7%8E%8B%E4%B8%BA%E5%AD%90.md)
+- [LJ2365 LJ2365-子曰武王周公其达孝矣乎夫孝者善继人之志善述人之事者也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2365-%E5%AD%90%E6%9B%B0%E6%AD%A6%E7%8E%8B%E5%91%A8%E5%85%AC%E5%85%B6%E8%BE%BE%E5%AD%9D%E7%9F%A3%E4%B9%8E%E5%A4%AB%E5%AD%9D%E8%80%85%E5%96%84%E7%BB%A7%E4%BA%BA%E4%B9%8B%E5%BF%97%E5%96%84%E8%BF%B0%E4%BA%BA%E4%B9%8B%E4%BA%8B%E8%80%85%E4%B9%9F.md)
+- [LJ2366 LJ2366-哀公问政子曰文武之政布在方策](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2366-%E5%93%80%E5%85%AC%E9%97%AE%E6%94%BF%E5%AD%90%E6%9B%B0%E6%96%87%E6%AD%A6%E4%B9%8B%E6%94%BF%E5%B8%83%E5%9C%A8%E6%96%B9%E7%AD%96.md)

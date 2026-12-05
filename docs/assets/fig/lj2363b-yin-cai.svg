@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">天道只是把你的本加厚一层</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="80" width="120" height="42" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="120" y="106" font-size="10.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">位</text>
+<rect x="210" y="80" width="120" height="42" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="270" y="106" font-size="10.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">禄</text>
+<rect x="360" y="80" width="120" height="42" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="420" y="106" font-size="10.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名</text>
+<rect x="510" y="80" width="120" height="42" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="570" y="106" font-size="10.0" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">寿</text>
+<text x="380" y="140" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大德必得此四者</text>
+<line x1="70" y1="156" x2="690" y2="156" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<line x1="180" y1="214" x2="180" y2="266" stroke="#7C6D5C" stroke-width="1.6"/>
+<text x="150" y="206" font-size="7.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">栽者培之</text>
+<text x="120" y="246" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">善者厚其福</text>
+<line x1="180" y1="290" x2="180" y2="342" stroke="#9A9186" stroke-width="1.6"/>
+<text x="150" y="352" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">倾者覆之</text>
+<text x="120" y="318" font-size="6.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">恶者厚其毒</text>
+<text x="460" y="222" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天生物，必因其材而笃焉</text>
+<text x="460" y="250" font-size="7.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不平均地给，各因其质性而加厚</text>
+<text x="460" y="278" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">孔夫子有大德而无位、不寿，是例外</text>
+<text x="460" y="306" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而例外也在「因其材」里</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我在培自己的材，还是在等天掉下来</text>
+</svg>
