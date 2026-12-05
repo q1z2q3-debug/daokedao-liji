@@ -1,0 +1,9 @@
+# 源文清单 v0.1.304（表记 三十二·七至十三）
+
+- [LJ2401 LJ2401-子言之仁者天下之表也义者天下之制也报者天下之利也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2401-%E5%AD%90%E8%A8%80%E4%B9%8B%E4%BB%81%E8%80%85%E5%A4%A9%E4%B8%8B%E4%B9%8B%E8%A1%A8%E4%B9%9F%E4%B9%89%E8%80%85%E5%A4%A9%E4%B8%8B%E4%B9%8B%E5%88%B6%E4%B9%9F%E6%8A%A5%E8%80%85%E5%A4%A9%E4%B8%8B%E4%B9%8B%E5%88%A9%E4%B9%9F.md)
+- [LJ2402 LJ2402-子言之仁有数义有长短小大中心憯怛爱人之仁也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2402-%E5%AD%90%E8%A8%80%E4%B9%8B%E4%BB%81%E6%9C%89%E6%95%B0%E4%B9%89%E6%9C%89%E9%95%BF%E7%9F%AD%E5%B0%8F%E5%A4%A7%E4%B8%AD%E5%BF%83%E6%86%AF%E6%80%9B%E7%88%B1%E4%BA%BA%E4%B9%8B%E4%BB%81%E4%B9%9F.md)
+- [LJ2403 LJ2403-子曰仁之为器重其为道远举者莫能胜也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2403-%E5%AD%90%E6%9B%B0%E4%BB%81%E4%B9%8B%E4%B8%BA%E5%99%A8%E9%87%8D%E5%85%B6%E4%B8%BA%E9%81%93%E8%BF%9C%E4%B8%BE%E8%80%85%E8%8E%AB%E8%83%BD%E8%83%9C%E4%B9%9F.md)
+- [LJ2404 LJ2404-子曰仁之难成久矣人人失其所好故仁者之过易辞也](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2404-%E5%AD%90%E6%9B%B0%E4%BB%81%E4%B9%8B%E9%9A%BE%E6%88%90%E4%B9%85%E7%9F%A3%E4%BA%BA%E4%BA%BA%E5%A4%B1%E5%85%B6%E6%89%80%E5%A5%BD%E6%95%85%E4%BB%81%E8%80%85%E4%B9%8B%E8%BF%87%E6%98%93%E8%BE%9E%E4%B9%9F.md)
+- [LJ2405 LJ2405-子言之君子之所谓义者贵贱皆有事于天下](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2405-%E5%AD%90%E8%A8%80%E4%B9%8B%E5%90%9B%E5%AD%90%E4%B9%8B%E6%89%80%E8%B0%93%E4%B9%89%E8%80%85%E8%B4%B5%E8%B4%B1%E7%9A%86%E6%9C%89%E4%BA%8B%E4%BA%8E%E5%A4%A9%E4%B8%8B.md)
+- [LJ2406 LJ2406-子言之君子之所谓仁者其难乎](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2406-%E5%AD%90%E8%A8%80%E4%B9%8B%E5%90%9B%E5%AD%90%E4%B9%8B%E6%89%80%E8%B0%93%E4%BB%81%E8%80%85%E5%85%B6%E9%9A%BE%E4%B9%8E.md)
+- [LJ2407 LJ2407-今父之亲子也亲贤而下无能](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ2407-%E4%BB%8A%E7%88%B6%E4%B9%8B%E4%BA%B2%E5%AD%90%E4%B9%9F%E4%BA%B2%E8%B4%A4%E8%80%8C%E4%B8%8B%E6%97%A0%E8%83%BD.md)
