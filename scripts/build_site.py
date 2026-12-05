@@ -78,7 +78,8 @@ def main():
     shutil.copytree(os.path.join(ROOT, "assets", "fig"), dst)
 
     ver = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
-    files = sorted(f for f in os.listdir(BOOK) if re.match(r"LJ\d{3,4}-.+\.md$", f))
+    files = sorted((f for f in os.listdir(BOOK) if re.match(r"LJ\d{3,4}-.+\.md$", f)),
+                   key=lambda f: int(re.match(r"LJ(\d{3,4})", f).group(1)))
     entries = []
     for f in files:
         num = int(re.match(r"LJ(\d{3,4})", f).group(1))
@@ -97,7 +98,7 @@ def main():
             foot_head="润泽说　道可道之礼记　·　%s　·　v%s" % (pian or "礼记", ver),
             foot_extra='<a href="../index.html">全书目录</a>')
         open(os.path.join(K, key + ".html"), "w", encoding="utf-8").write(page)
-        entries.append({"no": num, "key": key, "title": title, "pian": pian})
+        entries.append({"no": num, "key": key, "title": title, "pian": pian, "file": f})
 
     intro = os.path.join(BOOK, "前言.md")
     if os.path.exists(intro):
@@ -115,7 +116,8 @@ def main():
                 '<div style="text-align:center;color:#7C6D5C;font-size:13px;letter-spacing:1.5px">'
                 '润泽说　·　四十九篇　·　v%s</div>'
                 '<p style="text-align:center;font-size:14px"><a href="intro.html">前言</a>　·　'
-                '已刊 <em>%d</em> 课　·　曲礼上起、曲礼下续</p><hr><div class="toc">' % (ver, len(entries)))
+                '<a href="mulu.html">四十九篇总目</a>　·　<a href="daihu.html">图一待补</a>　·　'
+                '已刊 <em>%d</em> 课　·　四十九篇全帙已毕</p><hr><div class="toc">' % (ver, len(entries)))
         for e in entries:
             body += '<p><a href="k/%s.html">第%03d课　%s</a></p>' % (e["key"], e["no"], e["title"])
         body += "</div>"
@@ -123,6 +125,75 @@ def main():
             SHELL.format(title="道可道之礼记", desc="《礼记》四十九篇逐节通释，曲礼上起。",
                          canonical=SITE + "/", css=CSS, body=body,
                          foot_head="润泽说　道可道之礼记　·　v%s" % ver, foot_extra=""))
+
+    # 图一待补清单（以 md 中「待供/留空」标记为据）
+    pend = []
+    for e in entries:
+        raw = open(os.path.join(BOOK, e["file"]), encoding="utf-8").read()
+        if '<div class="ph">图一' in raw or "留空待供图" in raw:
+            m = re.search(r"图一提示词[^\n]*</summary>\s*\n\s*\n?(.{0,60})", raw, re.S)
+            tip = (m.group(1).strip().replace("\n", " ") if m else "")
+            pend.append((e, tip))
+    if pend:
+        rows = []
+        for e, tip in pend:
+            rows.append('<tr><td style="width:64px"><a href="k/%s.html">第%d课</a></td>'
+                        '<td style="width:80px">%s</td>'
+                        '<td>%s…</td></tr>' % (e["key"], e["no"], e["pian"] or "—", tip))
+        body = ('<h1>图一待补清单</h1>'
+                '<div style="text-align:center;color:#7C6D5C;font-size:13px;letter-spacing:1.5px">'
+                '共 %d 课　·　v%s</div>' % (len(pend), ver)
+                + '<p style="font-size:14px;color:#7C6D5C">全帙 2642 课中，图二（义理图）已全备；'
+                  '图一（故事图）此 %d 课仍为「待供」，课页内均留提示词原文，可按批补绘。'
+                  '依课号排列，建议每批 40 课。</p><hr>' % len(pend)
+                + '<table><tr><th>课次</th><th>篇</th><th>图一提示词（首句）</th></tr>'
+                + "".join(rows) + "</table>")
+        open(os.path.join(DOCS, "daihu.html"), "w", encoding="utf-8").write(
+            SHELL.format(title="图一待补清单 · 道可道之礼记",
+                         desc="《礼记》图一故事图待补清单与提示词。",
+                         canonical=SITE + "/daihu.html", css=CSS, body=body,
+                         foot_head="润泽说　道可道之礼记　·　图一待补　·　v%s" % ver,
+                         foot_extra='<a href="index.html">全书课次</a>'))
+        print("pending fig1:", len(pend))
+
+    # 四十九篇总目（按课号块归篇，篇序＝课号序，符合《礼记》篇第）
+    seen = {}
+    for e in entries:
+        seen.setdefault(e["pian"] or "未标篇", []).append(e)
+    rows = []
+    for i, (pn, es) in enumerate(seen.items(), 1):
+        runs = []
+        cur = [es[0]]
+        for e in es[1:]:
+            if e["no"] == cur[-1]["no"] + 1:
+                cur.append(e)
+            else:
+                runs.append(cur)
+                cur = [e]
+        runs.append(cur)
+        span = "、".join("第%d–%d课" % (r[0]["no"], r[-1]["no"]) if len(r) > 1
+                        else "第%d课" % r[0]["no"] for r in runs)
+        ln = sum(len(r) for r in runs)
+        rows.append('<tr><td style="width:44px;text-align:center">%d</td>'
+                    '<td style="width:120px"><a href="k/%s.html">%s</a></td>'
+                    '<td style="text-align:right;width:56px">%d</td>'
+                    '<td>%s</td></tr>'
+                    % (i, runs[0][0]["key"], pn, ln, span))
+    body = ('<h1>道可道之礼记</h1>'
+            '<div style="text-align:center;color:#7C6D5C;font-size:13px;letter-spacing:1.5px">'
+            '四十九篇总目　·　%d 课　·　v%s</div>' % (len(entries), ver)
+            + '<p style="text-align:center;font-size:14px"><a href="index.html">全书课次</a>　·　'
+              '<a href="intro.html">前言</a></p>'
+            + '<p style="font-size:14px;color:#7C6D5C">依《礼记正义》篇第为序；课号自曲礼上一路至丧服四制。'
+              '第 2492 课为《问丧》补课，附于服问之后，故《问丧》得两段。</p><hr>'
+            + '<table><tr><th>篇序</th><th>篇名</th><th>课数</th><th>课号</th></tr>'
+            + "".join(rows) + "</table>")
+    open(os.path.join(DOCS, "mulu.html"), "w", encoding="utf-8").write(
+        SHELL.format(title="四十九篇总目 · 道可道之礼记",
+                     desc="《礼记》四十九篇总目：篇序、篇名、课数与课号区间。",
+                     canonical=SITE + "/mulu.html", css=CSS, body=body,
+                     foot_head="润泽说　道可道之礼记　·　四十九篇总目　·　v%s" % ver,
+                     foot_extra='<a href="index.html">全书课次</a>'))
 
     json.dump({"version": ver, "total_pian": TOTAL_PIAN, "count": len(entries),
                "chapters": entries},
