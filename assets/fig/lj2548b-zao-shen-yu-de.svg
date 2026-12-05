@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">话要说到，但不能催——急则轻其事</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="110" y1="180" x2="660" y2="180" stroke="#7C6D5C" stroke-width="1.0"/>
+<circle cx="120" cy="180" r="4" fill="#7C6D5C"/>
+<text x="120" y="166" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">陈言</text>
+<circle cx="250" cy="180" r="4" fill="#7C6D5C"/>
+<text x="250" y="166" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">而伏</text>
+<circle cx="380" cy="180" r="4" fill="#7C6D5C"/>
+<text x="380" y="166" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">上弗知</text>
+<circle cx="510" cy="180" r="4" fill="#7C6D5C"/>
+<text x="510" y="166" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">微翘</text>
+<circle cx="640" cy="180" r="4" fill="#7C6D5C"/>
+<text x="640" y="166" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君自纳</text>
+<text x="380" y="208" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不求速，不求必</text>
+<rect x="220" y="250" width="320" height="60" fill="#F7F4EE" stroke="#994433" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="380" y="278" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不急为</text>
+<text x="380" y="298" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">己为之疾，则君纳之速——纳之速则己亦不仁</text>
+<text x="380" y="340" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">世治不轻　世乱不沮　同弗与　异弗非</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">催得急，君就答得快；答得快，是把大事当小事办</text>
+</svg>

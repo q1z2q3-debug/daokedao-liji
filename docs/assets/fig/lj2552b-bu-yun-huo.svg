@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">儒这个字，写在五个「不」上</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="380" y1="100" x2="380" y2="356" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="362" y="112" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贫贱</text>
+<line x1="375" y1="103" x2="385" y2="113" stroke="#994433" stroke-width="1.1"/>
+<line x1="375" y1="113" x2="385" y2="103" stroke="#994433" stroke-width="1.1"/>
+<text x="400" y="112" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不陨穫</text>
+<text x="400" y="130" font-size="8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">穷不失志</text>
+<text x="362" y="160" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">富贵</text>
+<line x1="375" y1="151" x2="385" y2="161" stroke="#994433" stroke-width="1.1"/>
+<line x1="375" y1="161" x2="385" y2="151" stroke="#994433" stroke-width="1.1"/>
+<text x="400" y="160" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不充诎</text>
+<text x="400" y="178" font-size="8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">达不失节</text>
+<text x="362" y="208" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君王</text>
+<line x1="375" y1="199" x2="385" y2="209" stroke="#994433" stroke-width="1.1"/>
+<line x1="375" y1="209" x2="385" y2="199" stroke="#994433" stroke-width="1.1"/>
+<text x="400" y="208" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不慁</text>
+<text x="400" y="226" font-size="8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不因受辱而违道</text>
+<text x="362" y="256" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">长上</text>
+<line x1="375" y1="247" x2="385" y2="257" stroke="#994433" stroke-width="1.1"/>
+<line x1="375" y1="257" x2="385" y2="247" stroke="#994433" stroke-width="1.1"/>
+<text x="400" y="256" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不累</text>
+<text x="400" y="274" font-size="8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不因系累而违道</text>
+<text x="362" y="304" font-size="10" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">有司</text>
+<line x1="375" y1="295" x2="385" y2="305" stroke="#994433" stroke-width="1.1"/>
+<line x1="375" y1="305" x2="385" y2="295" stroke="#994433" stroke-width="1.1"/>
+<text x="400" y="304" font-size="11" fill="#25211D" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不闵</text>
+<text x="400" y="322" font-size="8" fill="#9A9186" text-anchor="start" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不因病苦而违道</text>
+<text x="380" y="336" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">五者皆是不违道</text>
+<text x="380" y="92" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">故曰儒</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">儒不是身份，是一条不肯为外物挪动的线</text>
+</svg>

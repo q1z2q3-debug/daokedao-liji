@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">方留着，圭角削掉——这才叫合</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M120,120 L240,120 L240,240 L120,240 Z" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<line x1="120" y1="120" x2="96" y2="110" stroke="#994433" stroke-width="1.4"/>
+<line x1="120" y1="120" x2="110" y2="96" stroke="#994433" stroke-width="1.4"/>
+<line x1="240" y1="120" x2="264" y2="110" stroke="#994433" stroke-width="1.4"/>
+<line x1="240" y1="120" x2="250" y2="96" stroke="#994433" stroke-width="1.4"/>
+<line x1="120" y1="240" x2="96" y2="250" stroke="#994433" stroke-width="1.4"/>
+<line x1="120" y1="240" x2="110" y2="264" stroke="#994433" stroke-width="1.4"/>
+<line x1="240" y1="240" x2="264" y2="250" stroke="#994433" stroke-width="1.4"/>
+<line x1="240" y1="240" x2="250" y2="264" stroke="#994433" stroke-width="1.4"/>
+<text x="180" y="110" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">方 · 四圭角</text>
+<text x="180" y="262" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">去其大圭角</text>
+<line x1="272" y1="180" x2="330" y2="180" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<path d="M360,158 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M426,158 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M492,158 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M558,158 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M360,198 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M426,198 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M492,198 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M558,198 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M360,238 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M426,238 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M492,238 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<path d="M558,238 a 33,33 0 0,1 66,0" fill="none" stroke="#9A9186" stroke-width="1.0"/>
+<text x="560" y="116" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">瓦合 · 相入</text>
+<text x="380" y="300" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">博学不穷　笃行不倦　幽居不淫　上通不困</text>
+<text x="380" y="326" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼以和为贵　举贤而容众</text>
+<text x="380" y="360" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">原则留在里面，棱角留在外面</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">去的是大圭角，合的是小合——原则处仍是方的</text>
+</svg>
