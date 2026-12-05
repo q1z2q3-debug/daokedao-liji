@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">玉可以磨，话不能改</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="100" width="280" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="210" y="126" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">言 → 行</text>
+<text x="210" y="150" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">话说了就做，话不可饰</text>
+<rect x="410" y="100" width="280" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="550" y="126" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">行 → 言</text>
+<text x="550" y="150" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">做了再说，行不可饰</text>
+<line x1="60" y1="196" x2="700" y2="196" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="222" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">君子寡言而行（寡当作顾）</text>
+<text x="380" y="248" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">说一句，回头看一句，看它能不能兑现</text>
+<line x1="120" y1="272" x2="640" y2="272" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="3,3"/>
+<text x="380" y="300" font-size="12" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">白圭之玷，尚可磨也</text>
+<text x="380" y="328" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">斯言之玷，不可为也</text>
+<text x="380" y="356" font-size="11" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">玉缺了能磨平，话缺了没法办</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">民不得大其美而小其恶——因为都有行为作证</text>
+</svg>
