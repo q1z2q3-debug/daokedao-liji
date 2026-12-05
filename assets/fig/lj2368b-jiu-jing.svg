@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">治国的地图，是一个人往外推的同心圆</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="22" y="80" width="68" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="56" y="118" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">身</text>
+<rect x="102" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="136" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">贤</text>
+<rect x="182" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="216" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">亲</text>
+<rect x="262" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="296" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">大臣</text>
+<rect x="342" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="376" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">群臣</text>
+<rect x="422" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="456" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">民</text>
+<rect x="502" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="536" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">工</text>
+<rect x="582" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="616" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">远人</text>
+<rect x="662" y="80" width="68" height="64" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="696" y="118" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诸侯</text>
+<text x="380" y="162" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">修身·尊贤·亲亲·敬大臣·体群臣·子庶民·来百工·柔远人·怀诸侯</text>
+<line x1="70" y1="178" x2="690" y2="178" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="202" font-size="7.8" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">道立　不惑　不怨　不眩　报礼重　劝　足　归　畏</text>
+<text x="380" y="228" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">九个字，九种政治成效</text>
+<text x="380" y="256" font-size="8.4" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">一条不许跳过：跳一层，上面就空</text>
+<text x="380" y="284" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">体者，接纳而与之同体</text>
+<text x="380" y="310" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">圆心是身，最外一圈是诸侯</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">我这九条，断在哪一条</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一切往上追，追到明善</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="26" y="82" width="100" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.3"/>
+<text x="76" y="112" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">明善</text>
+<text x="136" y="112" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">›</text>
+<rect x="144" y="82" width="100" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="194" y="112" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">诚身</text>
+<text x="254" y="112" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">›</text>
+<rect x="262" y="82" width="100" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="312" y="112" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">顺亲</text>
+<text x="372" y="112" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">›</text>
+<rect x="380" y="82" width="100" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="430" y="112" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">信友</text>
+<text x="490" y="112" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">›</text>
+<rect x="498" y="82" width="100" height="50" fill="#F7F4EE" stroke="#9A9186" stroke-width="1.0"/>
+<text x="548" y="112" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">获上</text>
+<text x="608" y="112" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">›</text>
+<rect x="616" y="82" width="100" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="666" y="112" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">治民</text>
+<text x="380" y="154" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">由果推因，一路折回自身</text>
+<line x1="70" y1="172" x2="690" y2="172" stroke="#DCD5C8" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="380" y="196" font-size="8.6" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">看起来最远的事，根子在最内的一念</text>
+<text x="380" y="224" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">反诸身不诚，则不顺乎亲</text>
+<text x="380" y="250" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不明乎善，则不诚乎身</text>
+<text x="380" y="278" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不问外面为什么不成，只问里面哪一环断了</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">这一环断了，断在哪一层</text>
+</svg>
