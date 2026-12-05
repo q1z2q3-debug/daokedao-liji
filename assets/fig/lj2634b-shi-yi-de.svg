@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">一块玉，十一种德</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="62" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="110" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">仁</text>
+<rect x="170" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="218" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">知</text>
+<rect x="278" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="326" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">义</text>
+<rect x="386" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="434" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">礼</text>
+<rect x="494" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="542" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">乐</text>
+<rect x="602" y="175" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="650" y="205" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">忠</text>
+<rect x="62" y="239" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="110" y="269" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">信</text>
+<rect x="170" y="239" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="218" y="269" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">天</text>
+<rect x="278" y="239" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="326" y="269" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">地</text>
+<rect x="386" y="239" width="96" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="434" y="269" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">德</text>
+<rect x="494" y="239" width="96" height="48" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="542" y="269" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">道</text>
+<text x="380" y="330" font-size="8.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">从手感走到天道：温润 → 纹理 → 声音 → 天地</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">聘礼用玉，是因为人想成为玉</text>
+</svg>
