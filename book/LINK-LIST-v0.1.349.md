@@ -1,0 +1,22 @@
+# v0.1.349 图一补绘第十五批（课 214–225）
+
+站址 https://q1z2q3-debug.github.io/daokedao-liji　｜　分库 https://github.com/q1z2q3-debug/daokedao-liji
+
+| 课 | 课页 | 图二 | 图一源文 |
+|---|---|---|---|
+| 214 有虞氏瓦棺，夏后氏堲周 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj214.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj214.html) | [lj214b-wu-guan](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj214b-wu-guan.svg) | [lj214a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj214a-tu1.html) |
+| 215 夏后氏尚黑 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj215.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj215.html) | [lj215b-san-zheng](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj215b-san-zheng.svg) | [lj215a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj215a-tu1.html) |
+| 216 穆公之母卒 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj216.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj216.html) | [lj216b-tong-yi](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj216b-tong-yi.svg) | [lj216a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj216a-tu1.html) |
+| 217 晋献公将杀其世子申生 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj217.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj217.html) | [lj217b-shen-sheng](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj217b-shen-sheng.svg) | [lj217a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj217a-tu1.html) |
+| 218 鲁人有朝祥而莫歌者 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj218.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj218.html) | [lj218b-xiang-er-ge](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj218b-xiang-er-ge.svg) | [lj218a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj218a-tu1.html) |
+| 219 鲁庄公及宋人战于乘丘 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj219.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj219.html) | [lj219b-shi-you-lei](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj219b-shi-you-lei.svg) | [lj219a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj219a-tu1.html) |
+| 220 曾子寝疾 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj220.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj220.html) | [lj220b-yi-ze](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj220b-yi-ze.svg) | [lj220a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj220a-tu1.html) |
+| 221 始死充充如有穷 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj221.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj221.html) | [lj221b-wu-duan](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj221b-wu-duan.svg) | [lj221a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj221a-tu1.html) |
+| 222 邾娄复之以矢 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj222.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj222.html) | [lj222b-er-shi](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj222b-er-shi.svg) | [lj222a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj222a-tu1.html) |
+| 223 南宫縚之妻之姑之丧 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj223.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj223.html) | [lj223b-zi](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj223b-zi.svg) | [lj223a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj223a-tu1.html) |
+| 224 孟献子禫，县而不乐，比御而不入 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj224.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj224.html) | [lj224b-jia-yi-deng](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj224b-jia-yi-deng.svg) | [lj224a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj224a-tu1.html) |
+| 225 孔子既祥，五日弹琴而不成声 | [https://q1z2q3-debug.github.io/daokedao-liji/k/lj225.html](https://q1z2q3-debug.github.io/daokedao-liji/k/lj225.html) | [lj225b-wu-ri-shi-ri](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj225b-wu-ri-shi-ri.svg) | [lj225a-tu1](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/story/lj225a-tu1.html) |
+
+- 图一待补：251 → 239 课
+- 台账：[图一补绘-台账.md](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/%E5%9B%BE%E4%B8%80%E8%A1%A5%E7%BB%98-%E5%8F%B0%E8%B4%A6.md)
+- 待补清单：[daihu.html](https://q1z2q3-debug.github.io/daokedao-liji/daihu.html)
