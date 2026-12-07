@@ -1,3 +1,10 @@
+## v0.1.370　2026-12-07（APK 发布）
+- 出包：`daokedao-liji-v0.1.370.apk`（31.5 MB，33,015,918 B，sha256 `84a01e19…944a5`），package `com.runze.daokedaoliji`，versionCode 1370，minSdk 21 / targetSdk 35，零权限。
+- 字体：宋体两档（400 1.6 MB、700 1.7 MB）随包内嵌；2642 课页全部入包，dex 占位符自查 0 处。
+- 签名：改用系列统一 `runze-release` 证书（SHA-256 `ab46bead…`），v1/v2/v3 三 scheme 全 true，`zipalign` 通过。
+- 发布三挂齐：书库 `docs/dl/` 收包＋`SHA256SUMS.txt`＋首页下载块；总站 `APK_BOOKS` 收条目＋二维码（编码 Release 直链）＋`SHA256SUMS`；GitHub Release `apk-v0.1.370` 挂 33,015,918 B 资产。
+- 七门回归审计（`scripts/apk_audit.py --only liji`）1/1 PASS：清单 / 版本 / 签名 / 权限与字体 / 断链 / 校验与二维码 / 线上 200。
+
 ## v0.1.370　2026-12-07
 - 清站内孤儿页 99 个：前 99 课曾用 `lj%03d.html` 命名，改 `lj%d.html` 后旧页残留（内容陈旧、含「待供」），一并删除；`build_site.py` 增 prune 逻辑防再生。
 - 历史清单 v0.1.336–339 内 42 条 `k/lj0NN.html` 链接同步改为新名，不断链。
