@@ -78,7 +78,7 @@ def build(n):
     d.line([sx + 12, sy + ss / 2, sx + ss - 12, sy + ss / 2], fill=(247, 242, 229, 200), width=3)
 
     os.makedirs(OUT, exist_ok=True)
-    p = os.path.join(OUT, "lj%03da.jpg" % n)
+    p = os.path.join(OUT, "lj%03da-tu1.jpg" % n)
     canvas.convert("RGB").save(p, quality=90, optimize=True)
     return p
 

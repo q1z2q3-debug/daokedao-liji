@@ -1,3 +1,11 @@
+## v0.1.361　2026-12-07
+
+- 图一第 27 批（课 358–369，十二幅）落地：改用 `scripts/frames/lj1.py` 直接以 Pillow 分层作画，
+  不再经 SVG；画具与白描同源，纸底／纸纹／淡彩／压旧／朱印同第 26 批。待补 107 → 95。
+- 图一产物统一命名为 `<key>.jpg`（`ljNNNa-tu1.jpg`），故课页 `<img>` 分支真正生效；346–357 十二幅同步改名，
+  仍以白描 SVG 作底、设色上纸。
+- `lj1.py` 新增画具：`fig_front／fig_side／fig_back／kneel_side／bendfig／small_fig／bowl／case_／cart／meat`。
+
 ## v0.1.360　2026-12-07
 
 第 26 批图一（课 346–357，十二幅），**图一改「设色上纸」**：
