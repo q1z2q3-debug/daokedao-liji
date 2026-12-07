@@ -1,0 +1,51 @@
+{
+  "slug": "liji",
+  "out": "daokedao-liji",
+  "package": "com.runze.daokedaoliji",
+  "app_name": "润泽说 道可道之礼记",
+  "version_code": 1370,
+  "version_name": "0.1.370",
+  "docs": "docs",
+  "entry": "index.html",
+  "copy_files": [
+    "index.html",
+    "mulu.html",
+    "daihu.html",
+    "intro.html"
+  ],
+  "copy_dirs": [
+    [
+      "k",
+      []
+    ],
+    [
+      "assets",
+      []
+    ]
+  ],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-liji/",
+    "https://q1z2q3-debug.github.io/daokedao-liji",
+    "/daokedao-liji/"
+  ],
+  "bare_index_fix": true,
+  "strip_blocks": [
+    "<!-- apk-dl:start -->",
+    "<!-- apk-dl:end -->"
+  ],
+  "strip_hrefs": [],
+  "strip_link_regex": [],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+        2
+      ],
+      "700": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+        2
+      ]
+    }
+  }
+}

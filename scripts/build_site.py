@@ -50,6 +50,19 @@ SHELL = """<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
 """
 
 
+def apk_block(ver):
+    """首页安卓离线包下载块；包不存在时不出块（灌资产前会被 strip_blocks 剥除）。"""
+    import os as _os
+    name = "daokedao-liji-v%s.apk" % ver
+    p = os.path.join(DOCS, "dl", name)
+    if not _os.path.exists(p):
+        return ""
+    mb = _os.path.getsize(p) / 1048576.0
+    return ('<!-- apk-dl:start --><div class="apkdl" style="text-align:center;font-size:14px;'
+            'margin:10px 0 2px"><b>安卓离线包</b>　<a href="dl/%s">道可道之礼记 v%s（%.1f MB）</a>　·　'
+            '<a href="dl/SHA256SUMS.txt">校验</a></div><!-- apk-dl:end -->' % (name, ver, mb))
+
+
 def conv(md_text):
     def story(m):
         key, cap = m.group(1).strip(), m.group(2).strip()
@@ -136,7 +149,8 @@ def main():
                 '润泽说　·　四十九篇　·　v%s</div>'
                 '<p style="text-align:center;font-size:14px"><a href="intro.html">前言</a>　·　'
                 '<a href="mulu.html">四十九篇总目</a>　·　<a href="daihu.html">图一待补</a>　·　'
-                '已刊 <em>%d</em> 课　·　四十九篇全帙已毕</p><hr><div class="toc">' % (ver, len(entries)))
+                '已刊 <em>%d</em> 课　·　四十九篇全帙已毕</p>' % (ver, len(entries))
+        + apk_block(ver) + '<hr><div class="toc">')
         for e in entries:
             body += '<p><a href="k/%s.html">第%03d课　%s</a></p>' % (e["key"], e["no"], e["title"])
         body += "</div>"

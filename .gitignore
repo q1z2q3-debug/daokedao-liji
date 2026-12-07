@@ -1,1 +1,6 @@
 .DS_Store
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+dist/apk-*/.gradle/
+*.idsig
+*.debug.keystore
