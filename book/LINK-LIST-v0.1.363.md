@@ -1,0 +1,26 @@
+# LINK-LIST v0.1.363　图一第 29 批（课 382–393，Pillow 分层作画）
+
+分库 `5fda5063ef`，总站 `7da6287`。图一待补 83 → 71。
+
+| 课 | 题 | 课页 | 图二 SVG | 图一纸本 | 源文 |
+|---:|---|---|---|---|---|
+| 382 | 季康子之母死公输若方小 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj382.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj382b-feng-bei-huan-ying.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj382a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ382-%E5%AD%A3%E5%BA%B7%E5%AD%90%E4%B9%8B%E6%AF%8D%E6%AD%BB%E5%85%AC%E8%BE%93%E8%8B%A5%E6%96%B9%E5%B0%8F.md) |
+| 383 | 战于郎 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj383.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj383b-tong-wang-yi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj383a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ383-%E6%88%98%E4%BA%8E%E9%83%8E.md) |
+| 384 | 子路去鲁谓颜渊曰 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj384.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj384b-qu-guo-fan-guo.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj384a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ384-%E5%AD%90%E8%B7%AF%E5%8E%BB%E9%B2%81%E8%B0%93%E9%A2%9C%E6%B8%8A%E6%9B%B0.md) |
+| 385 | 工尹商阳与陈弃疾追吴师 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj385.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj385b-sha-zhong-zhi-li.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj385a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ385-%E5%B7%A5%E5%B0%B9%E5%95%86%E9%98%B3%E4%B8%8E%E9%99%88%E5%BC%83%E7%96%BE%E8%BF%BD%E5%90%B4%E5%B8%88.md) |
+| 386 | 诸侯伐秦曹桓公卒于会 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj386.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj386b-han-yu-xi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj386a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ386-%E8%AF%B8%E4%BE%AF%E4%BC%90%E7%A7%A6%E6%9B%B9%E6%A1%93%E5%85%AC%E5%8D%92%E4%BA%8E%E4%BC%9A.md) |
+| 387 | 滕成公之丧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj387.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj387b-zheng-ye-sui-ru.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj387a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ387-%E6%BB%95%E6%88%90%E5%85%AC%E4%B9%8B%E4%B8%A7.md) |
+| 388 | 哀公使人吊蕢尚 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj388.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj388b-hua-gong.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj388a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ388-%E5%93%80%E5%85%AC%E4%BD%BF%E4%BA%BA%E5%90%8A%E8%95%A2%E5%B0%9A.md) |
+| 389 | 孺子之丧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj389.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj389b-she-bo.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj389a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ389-%E5%AD%BA%E5%AD%90%E4%B9%8B%E4%B8%A7.md) |
+| 390 | 悼公之母死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj390.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj390b-qie-qi-cui.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj390a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ390-%E6%82%BC%E5%85%AC%E4%B9%8B%E6%AF%8D%E6%AD%BB.md) |
+| 391 | 季子皋葬其妻犯人之禾 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj391.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj391b-fan-he.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj391a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ391-%E5%AD%A3%E5%AD%90%E7%9A%8B%E8%91%AC%E5%85%B6%E5%A6%BB.md) |
+| 392 | 仕而未有禄者 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj392.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj392b-wei-er-wu-lu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj392a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ392-%E4%BB%95%E8%80%8C%E6%9C%AA%E6%9C%89%E7%A6%84%E8%80%85.md) |
+| 393 | 虞而立尸 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj393.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj393b-shi-sheng-gui-shi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj393a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ393-%E8%99%9E%E8%80%8C%E7%AB%8B%E5%B0%B8.md) |
+
+## 清单与台账
+
+- [待补清单](https://q1z2q3-debug.github.io/daokedao-liji/daihu.html)
+- [总目](https://q1z2q3-debug.github.io/daokedao-liji/mulu.html)
+- [台账](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/%E5%9B%BE%E4%B8%80%E8%A1%A5%E7%BB%98-%E5%8F%B0%E8%B4%A6.md)
+- [本批引擎 lj1c.py](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/scripts/frames/lj1c.py)
+- [CHANGELOG](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/CHANGELOG.md)
