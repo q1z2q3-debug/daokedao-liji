@@ -43,6 +43,7 @@ BOOKS = [
     ('qixinlun', 'daokedao-qixinlun', '起信论'),
     ('sunzi', 'daokedao-sunzi', '孙子兵法'),
     ('tangshi', 'daokedao-tangshi', '唐诗'),
+    ('liji', 'daokedao-liji', '礼记'),
 ]
 REMOTE = {'yijing': 'daokedao-yijing', 'xiaojing': 'daokedao-xiaojing'}
 
