@@ -111,6 +111,14 @@ def main():
         open(os.path.join(K, key + ".html"), "w", encoding="utf-8").write(page)
         entries.append({"no": num, "key": key, "title": title, "pian": pian, "file": f})
 
+    keep = set("lj%d.html" % e["no"] for e in entries)   # 清旧键名孤儿页（前 99 课曾用 lj%03d）
+    pruned = 0
+    for fn in os.listdir(K):
+        if re.fullmatch(r"lj\d+\.html", fn) and fn not in keep:
+            os.remove(os.path.join(K, fn)); pruned += 1
+    if pruned:
+        print("pruned stale ke pages:", pruned)
+
     intro = os.path.join(BOOK, "前言.md")
     if os.path.exists(intro):
         page = SHELL.format(
