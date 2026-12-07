@@ -1,0 +1,26 @@
+# LINK-LIST v0.1.364　图一第 30 批（课 394–405，精描）
+
+分库 `7f34e0850d`，总站 `c4bd3ce`。图一待补 71 → 59。本批起超采样 3 倍＋`refine()`（洇墨·淡影·角压）。
+
+| 课 | 题 | 课页 | 图二 SVG | 图一纸本 | 源文 |
+|---:|---|---|---|---|---|
+| 394 | 二名不偏讳 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj394.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj394b-er-ming-bu-pian.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj394a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ394-%E4%BA%8C%E5%90%8D%E4%B8%8D%E5%81%8F%E8%AE%B3.md) |
+| 395 | 军有忧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj395.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj395b-su-fu-ku-men.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj395a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ395-%E5%86%9B%E6%9C%89%E5%BF%A7.md) |
+| 396 | 有焚其先人之室 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj396.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj396b-huo-yue-ren-huo.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj396a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ396-%E6%9C%89%E7%84%9A%E5%85%B6%E5%85%88%E4%BA%BA%E4%B9%8B%E5%AE%A4.md) |
+| 397 | 孔子过泰山侧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj397.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj397b-ke-zheng-meng-yu-hu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj397a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ397-%E5%AD%94%E5%AD%90%E8%BF%87%E6%B3%B0%E5%B1%B1%E4%BE%A7.md) |
+| 398 | 鲁人有周丰 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj398.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj398b-xu-mu-zhi-jian.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj398a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ398-%E9%B2%81%E4%BA%BA%E6%9C%89%E5%91%A8%E4%B8%B0.md) |
+| 399 | 丧不虑居 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj399.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj399b-bu-mai-zhai.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj399a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ399-%E4%B8%A7%E4%B8%8D%E8%99%91%E5%B1%85.md) |
+| 400 | 延陵季子适齐 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj400.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj400b-kan-bu-zhi-quan.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj400a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ400-%E5%BB%B6%E9%99%B5%E5%AD%A3%E5%AD%90%E9%80%82%E9%BD%90.md) |
+| 401 | 邾娄考公之丧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj401.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj401b-yi-ze-yi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj401a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ401-%E9%82%BE%E5%A8%84%E8%80%83%E5%85%AC%E4%B9%8B%E4%B8%A7.md) |
+| 402 | 子思之母死于卫 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj402.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj402b-ku-yu-ta-shi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj402a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ402-%E5%AD%90%E6%80%9D%E4%B9%8B%E6%AF%8D%E6%AD%BB%E4%BA%8E%E5%8D%AB.md) |
+| 403 | 天子崩，三日，祝先服 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj403.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj403b-si-ri-zhi-xu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj403a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ403-%E5%A4%A9%E5%AD%90%E5%B4%A9%E4%B8%89%E6%97%A5%E7%A5%9D%E5%85%88%E6%9C%8D.md) |
+| 404 | 齐大饥，黔敖为食于路 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj404.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj404b-jie-lai-zhi-shi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj404a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ404-%E9%BD%90%E5%A4%A7%E9%A5%A5%E9%BB%94%E6%95%96%E4%B8%BA%E9%A3%9F%E4%BA%8E%E8%B7%AF.md) |
+| 405 | 邾娄定公之时 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj405.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj405b-huai-shi-er-zhu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj405a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ405-%E9%82%BE%E5%A8%84%E5%AE%9A%E5%85%AC%E4%B9%8B%E6%97%B6.md) |
+
+## 清单与台账
+
+- [待补清单](https://q1z2q3-debug.github.io/daokedao-liji/daihu.html)
+- [总目](https://q1z2q3-debug.github.io/daokedao-liji/mulu.html)
+- [台账](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/%E5%9B%BE%E4%B8%80%E8%A1%A5%E7%BB%98-%E5%8F%B0%E8%B4%A6.md)
+- [本批引擎 lj1d.py](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/scripts/frames/lj1d.py)
+- [CHANGELOG](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/CHANGELOG.md)
