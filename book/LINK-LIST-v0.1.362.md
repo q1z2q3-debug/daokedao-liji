@@ -1,0 +1,26 @@
+# LINK-LIST v0.1.362　图一第 28 批（课 370–381，Pillow 分层作画）
+
+分库 `2ef71232d6`，总站 `7f4d049`。图一待补 95 → 83。
+
+| 课 | 题 | 课页 | 图二 SVG | 图一纸本 | 源文 |
+|---:|---|---|---|---|---|
+| 370 | 吴侵陈，斩祀杀厉 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj370.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj370b-san-bu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj370a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ370-%E5%90%B4%E4%BE%B5%E9%99%88%E6%96%A9%E7%A5%80%E6%9D%80%E5%8E%89.md) |
+| 371 | 颜丁善居丧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj371.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj371b-huang-wang-kai.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj371a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ371-%E9%A2%9C%E4%B8%81%E5%96%84%E5%B1%85%E4%B8%A7.md) |
+| 372 | 子张问曰：《书》云「高宗三年不言」 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj372.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj372b-ting-yu-zhong-zai.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj372a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ372-%E5%AD%90%E5%BC%A0%E9%97%AE%E6%9B%B0%E4%B9%A6%E4%BA%91%E9%AB%98%E5%AE%97%E4%B8%89%E5%B9%B4%E4%B8%8D%E8%A8%80.md) |
+| 373 | 知悼子卒，未葬 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj373.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj373b-san-zhuo.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj373a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ373-%E7%9F%A5%E6%82%BC%E5%AD%90%E5%8D%92%E6%9C%AA%E8%91%AC.md) |
+| 374 | 公叔文子卒 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj374.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj374b-yi-zi-cheng-shi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj374a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ374-%E5%85%AC%E5%8F%94%E6%96%87%E5%AD%90%E5%8D%92.md) |
+| 375 | 石骀仲卒 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj375.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj375b-liu-ren-yi-mu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj375a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ375-%E7%9F%B3%E9%AA%80%E4%BB%B2%E5%8D%92.md) |
+| 376 | 陈子车死于卫 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj376.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj376b-er-zi-zhi-yan.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj376a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ376-%E9%99%88%E5%AD%90%E8%BD%A6%E6%AD%BB%E4%BA%8E%E5%8D%AB.md) |
+| 377 | 子路曰伤哉贫也 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj377.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj377b-chuo-shu-cheng-cai.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj377a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ377-%E5%AD%90%E8%B7%AF%E6%9B%B0%E4%BC%A4%E5%93%89%E8%B4%AB%E4%B9%9F.md) |
+| 378 | 卫献公出奔反于卫 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj378.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj378b-cong-yu-shou.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj378a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ378-%E5%8D%AB%E7%8C%AE%E5%85%AC%E5%87%BA%E5%A5%94%E5%8F%8D%E4%BA%8E%E5%8D%AB.md) |
+| 379 | 卫有大史曰柳庄 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj379.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj379b-bu-shi-fu.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj379a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ379-%E5%8D%AB%E6%9C%89%E5%A4%A7%E5%8F%B2%E6%9B%B0%E6%9F%B3%E5%BA%84.md) |
+| 380 | 陈乾昔寝疾 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj380.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj380b-er-bi-jia-wo.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj380a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ380-%E9%99%88%E4%B9%BE%E6%98%94%E5%AF%9D%E7%96%BE.md) |
+| 381 | 仲遂卒于垂 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj381.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj381b-wan-ru-qu-yue.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj381a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ381-%E4%BB%B2%E9%81%82%E5%8D%92%E4%BA%8E%E5%9E%82.md) |
+
+## 清单与台账
+
+- [待补清单](https://q1z2q3-debug.github.io/daokedao-liji/daihu.html)
+- [总目](https://q1z2q3-debug.github.io/daokedao-liji/mulu.html)
+- [台账](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/%E5%9B%BE%E4%B8%80%E8%A1%A5%E7%BB%98-%E5%8F%B0%E8%B4%A6.md)
+- [本批引擎 lj1b.py](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/scripts/frames/lj1b.py)
+- [CHANGELOG](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/CHANGELOG.md)
