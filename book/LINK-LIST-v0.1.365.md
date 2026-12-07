@@ -1,0 +1,26 @@
+# LINK-LIST v0.1.365　图一第 31 批（课 406–417，精描）
+
+分库 `3c33d4efa1`，总站 `43489c4`。图一待补 59 → 47。
+
+| 课 | 题 | 课页 | 图二 SVG | 图一纸本 | 源文 |
+|---:|---|---|---|---|---|
+| 406 | 晋献文子成室 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj406.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj406b-lun-yan-shan-song.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj406a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ406-%E6%99%8B%E7%8C%AE%E6%96%87%E5%AD%90%E6%88%90%E5%AE%A4.md) |
+| 407 | 仲尼之畜狗死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj407.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj407b-bi-wei-bu-qi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj407a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ407-%E4%BB%B2%E5%B0%BC%E4%B9%8B%E7%95%9C%E7%8B%97%E6%AD%BB.md) |
+| 408 | 季孙之母死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj408.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj408b-jin-shi-zhi-dao.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj408a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ408-%E5%AD%A3%E5%AD%99%E4%B9%8B%E6%AF%8D%E6%AD%BB.md) |
+| 409 | 阳门之介夫死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj409.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj409b-yi-gui-ku-jian.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj409a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ409-%E9%98%B3%E9%97%A8%E4%B9%8B%E4%BB%8B%E5%A4%AB%E6%AD%BB.md) |
+| 410 | 鲁庄公之丧 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj410.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj410b-gui-bu-ru-ku.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj410a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ410-%E9%B2%81%E5%BA%84%E5%85%AC%E4%B9%8B%E4%B8%A7.md) |
+| 411 | 孔子之故人曰原壤 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj411.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj411b-deng-mu-er-ge.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj411a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ411-%E5%AD%94%E5%AD%90%E4%B9%8B%E6%95%85%E4%BA%BA%E5%8E%9F%E5%A3%A4.md) |
+| 412 | 赵文子与叔誉观乎九原 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj412.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj412b-shui-yu-gui.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj412a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ412-%E8%B5%B5%E6%96%87%E5%AD%90%E4%B8%8E%E5%8F%94%E8%AA%89%E8%A7%82%E4%B9%8E%E4%B9%9D%E5%8E%9F.md) |
+| 413 | 叔仲皮学子柳 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj413.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj413b-shi-li-sheng-xue.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj413a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ413-%E5%8F%94%E4%BB%B2%E7%9A%AE%E5%AD%A6%E5%AD%90%E6%9F%B3.md) |
+| 414 | 成人有其兄死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj414.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj414b-xie-kuang-chan-rui.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj414a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ414-%E6%88%90%E4%BA%BA%E6%9C%89%E5%85%B6%E5%85%84%E6%AD%BB.md) |
+| 415 | 乐正子春之母死 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj415.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj415b-wu-ri-bu-shi.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj415a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ415-%E4%B9%90%E6%AD%A3%E5%AD%90%E6%98%A5%E4%B9%8B%E6%AF%8D%E6%AD%BB.md) |
+| 416 | 岁旱，穆公召县子 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj416.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj416b-san-wen-san-da.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj416a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ416-%E5%B2%81%E6%97%B1%E7%A9%86%E5%85%AC%E5%8F%AC%E5%8E%BF%E5%AD%90.md) |
+| 417 | 卫人之祔也离之 | [课页](https://q1z2q3-debug.github.io/daokedao-liji/k/lj417.html) | [图二](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig/lj417b-li-yu-he.svg) | [纸本](https://q1z2q3-debug.github.io/daokedao-liji/assets/fig1/lj417a-tu1.jpg) | [源文](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/LJ417-%E5%8D%AB%E4%BA%BA%E4%B9%8B%E7%A5%94%E4%B9%9F%E7%A6%BB%E4%B9%8B.md) |
+
+## 清单与台账
+
+- [待补清单](https://q1z2q3-debug.github.io/daokedao-liji/daihu.html)
+- [总目](https://q1z2q3-debug.github.io/daokedao-liji/mulu.html)
+- [台账](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/book/%E5%9B%BE%E4%B8%80%E8%A1%A5%E7%BB%98-%E5%8F%B0%E8%B4%A6.md)
+- [本批引擎 lj1e.py](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/scripts/frames/lj1e.py)
+- [CHANGELOG](https://github.com/q1z2q3-debug/daokedao-liji/blob/main/CHANGELOG.md)
