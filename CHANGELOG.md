@@ -1,3 +1,9 @@
+## v0.1.369　2026-12-07
+- 图一收满：第 35 批补 454–458 五课，并重绘 047/048/054–057 六幅存疑样张（原白描稿留 `book/_draft/tu1-v1/` 不销毁）。
+- 新增引擎 `lj1i.py`（器物特写：门限、院门空阶、案上两物、五牌、冠架、俎豆）与 `lj1j.py`（王制图谱：四时祭、三层祭祀、犆礿祫祭、大牢少牢、公田藉而不税）。
+- 全帙 **2642 课 × 2642 幅图二 × 2642 幅图一**，待补 0。
+- 新增画具 `table/leaf/slips/seal/reed/yarn/shoe/glume/plaque/crownrack/crown/pin/hairlock/silk/zu/gui/soup` 与 `leafveg/ding/graindots/stone/flood/oxhead/bladeclump/egg/fish/pig/goose/box_/guiform/tinyfig/field9/glume2`。
+
 ## v0.1.368　2026-12-07
 - 图一第 34 批（课 442–453，十二幅纸本精描）上线：律管十二辰、四罚一赏、四岳归告、三告二告、出征旗鼓、无事之朝、授器、国用量入为出、殡葬之期、三年之丧、丧祭两支、七庙昭穆。
 - 新增画具 `tube/dial/cloud/soil/temple/citywall/halberd/ox/flag/drum/balance/granary/coffin/pit_grave/bed/shrine`，入 `scripts/frames/lj1h.py`；`peak3` 加 `scale` 参数。
