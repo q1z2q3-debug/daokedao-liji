@@ -28,6 +28,7 @@ figure img{width:100%;max-width:760px;border:1px solid var(--line);background:#F
 figcaption{color:var(--brown);font-size:12.5px;letter-spacing:1px;margin-top:8px}
 .s1box{border:1px solid var(--line);background:#FCFAF6;padding:8px 10px 4px}
 .s1box svg{width:100%;height:auto;display:block}
+.s1box img{width:100%;height:auto;display:block}
 hr{border:none;border-top:1px solid var(--line);margin:36px 0}
 .foot{color:var(--brown);font-size:12px;text-align:center;margin-top:60px;letter-spacing:1px}
 a{color:var(--red);text-decoration:none}
@@ -52,6 +53,11 @@ SHELL = """<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
 def conv(md_text):
     def story(m):
         key, cap = m.group(1).strip(), m.group(2).strip()
+        paint = os.path.join(ROOT, "assets", "fig1", key + ".jpg")
+        if os.path.exists(paint):
+            return ('<figure class="s1"><div class="s1box"><img src="../assets/fig1/%s.jpg" '
+                    'alt="%s" loading="lazy"></div><figcaption>%s</figcaption></figure>'
+                    % (key, cap, cap))
         p = os.path.join(BOOK, "story", key + ".html")
         if not os.path.exists(p):
             return '<div class="ph">图一 · 待绘 · %s</div>' % key
@@ -76,6 +82,11 @@ def main():
     if os.path.isdir(dst):
         shutil.rmtree(dst)
     shutil.copytree(os.path.join(ROOT, "assets", "fig"), dst)
+    d1 = os.path.join(DOCS, "assets", "fig1")
+    if os.path.isdir(d1):
+        shutil.rmtree(d1)
+    if os.path.isdir(os.path.join(ROOT, "assets", "fig1")):
+        shutil.copytree(os.path.join(ROOT, "assets", "fig1"), d1)
 
     ver = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
     files = sorted((f for f in os.listdir(BOOK) if re.match(r"LJ\d{3,4}-.+\.md$", f)),
